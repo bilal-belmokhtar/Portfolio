@@ -10,7 +10,7 @@ export default function Pricing() {
   return (
     <section className="section section-alt" id="pricing">
       <div className="container">
-        <SectionHeading index="03" title={p.title} subtitle={p.subtitle} />
+        <SectionHeading index="04" title={p.title} subtitle={p.subtitle} />
         <div className="pricing">
           <div className="pricing-rate">
             <p className="mono-label">{p.rangeLabel}</p>

@@ -2,6 +2,7 @@ import Header from './components/Header'
 import Hero from './components/Hero'
 import Approach from './components/Approach'
 import Services from './components/Services'
+import AiSection from './components/AiSection'
 import Pricing from './components/Pricing'
 import Projects from './components/Projects'
 import Experience from './components/Experience'
@@ -23,6 +24,7 @@ export default function App() {
             <Hero />
             <Approach />
             <Services />
+            <AiSection />
             <Pricing />
             <Projects />
             <Experience />

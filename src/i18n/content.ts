@@ -36,13 +36,21 @@ export interface Pillar {
 }
 
 export interface Content {
-  nav: { approach: string; services: string; pricing: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
+  nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
-  contact: { title: string; subtitle: string; emailLabel: string; cta: string }
+  contact: { title: string; subtitle: string; emailLabel: string; cta: string; area: string }
+  ai: {
+    title: string
+    subtitle: string
+    items: Pillar[]
+    pipelineTitle: string
+    pipeline: { step: string; detail: string }[]
+    cta: string
+  }
   pricing: {
     title: string
     subtitle: string
@@ -60,14 +68,14 @@ export interface Content {
 }
 
 const fr: Content = {
-  nav: { approach: 'Approche', services: 'Services', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
+  nav: { approach: 'Approche', services: 'Services', ai: 'IA', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
     hello: 'Bonjour, je suis Bilal, développeur freelance',
-    badge: 'Disponible pour de nouvelles missions',
+    badge: 'Disponible en Charente-Maritime et à distance',
     title: 'Je conçois des applications',
     highlight: 'fiables, testées et sur mesure.',
     subtitle:
-      "Développeur full-stack depuis 6 ans, j'accompagne entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, conseil et expertise technique.",
+      "Développeur full-stack depuis 6 ans et basé en Charente-Maritime, j'accompagne entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, agents IA et automatisation, conseil et expertise technique.",
     ctaPrimary: 'Discutons de votre projet',
     ctaSecondary: 'Voir mes réalisations',
     stats: [
@@ -250,6 +258,46 @@ const fr: Content = {
     subtitle: 'Parlez-moi de votre besoin : je vous réponds sous 48 h avec une première estimation, sans engagement.',
     emailLabel: 'Écrivez-moi :',
     cta: 'Envoyer un email',
+    area: "Basé en Charente-Maritime, j'interviens à La Rochelle, Rochefort, Saintes, Royan et alentours, et à distance partout en France.",
+  },
+  ai: {
+    title: 'Agents IA & automatisation',
+    subtitle:
+      "L'IA est utile quand elle est fiable, rapide et maîtrisée en coût. Je conçois des agents et des automatisations qui s'intègrent à vos outils et travaillent pour vous, de bout en bout.",
+    items: [
+      {
+        icon: 'bot',
+        title: 'Agents IA sur mesure',
+        description:
+          "Des assistants capables de comprendre une demande, d'utiliser vos outils (API, bases de données, emails, documents) et d'agir. Un seul agent ou plusieurs qui collaborent, selon le besoin.",
+      },
+      {
+        icon: 'coins',
+        title: 'Optimisation des tokens',
+        description:
+          "Moins de tokens consommés, c'est une facture plus légère et des réponses plus rapides : le bon modèle pour chaque tâche, mise en cache des prompts, contexte réduit à l'essentiel, traitements par lots.",
+      },
+      {
+        icon: 'target',
+        title: 'Des réponses pertinentes',
+        description:
+          'Des réponses fondées sur vos propres documents (RAG), des consignes précises, des garde-fous et des jeux de tests pour mesurer la qualité avant la mise en production.',
+      },
+      {
+        icon: 'workflow',
+        title: 'Automatisation de bout en bout',
+        description:
+          'Les tâches répétitives disparaissent : traitement de documents, synchronisation entre vos outils, rapports, notifications. Des systèmes surveillés, documentés et faciles à faire évoluer.',
+      },
+    ],
+    pipelineTitle: 'Exemple : un agent qui traite vos demandes',
+    pipeline: [
+      { step: 'comprendre', detail: 'modèle léger, rapide et économique' },
+      { step: 'rechercher', detail: 'dans vos documents (RAG)' },
+      { step: 'agir', detail: 'API, email, base de données' },
+      { step: 'vérifier', detail: 'garde-fous et tests' },
+    ],
+    cta: 'Parlons de votre projet IA',
   },
   pricing: {
     title: 'Tarifs',
@@ -278,14 +326,14 @@ const fr: Content = {
 }
 
 const en: Content = {
-  nav: { approach: 'Approach', services: 'Services', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
+  nav: { approach: 'Approach', services: 'Services', ai: 'AI', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
     hello: "Hello, I'm Bilal, freelance developer",
-    badge: 'Available for new projects',
+    badge: 'Available in Charente-Maritime and remotely',
     title: 'I build applications that are',
     highlight: 'reliable, tested and tailor-made.',
     subtitle:
-      'A full-stack developer for 6 years, I help companies and independents go from idea to production: web, mobile and desktop applications, showcase websites, consulting and technical expertise.',
+      'A full-stack developer for 6 years based in Charente-Maritime, France, I help companies and independents go from idea to production: web, mobile and desktop applications, showcase websites, AI agents and automation, consulting and technical expertise.',
     ctaPrimary: "Let's talk about your project",
     ctaSecondary: 'See my work',
     stats: [
@@ -467,6 +515,46 @@ const en: Content = {
     subtitle: "Tell me about your needs: I'll get back to you within 48 hours with a first estimate, no strings attached.",
     emailLabel: 'Write to me:',
     cta: 'Send an email',
+    area: 'Based in Charente-Maritime, France, I work on site in La Rochelle, Rochefort, Saintes, Royan and nearby, and remotely anywhere.',
+  },
+  ai: {
+    title: 'AI agents & automation',
+    subtitle:
+      'AI is useful when it is reliable, fast and cost-controlled. I build agents and automations that plug into your tools and work for you, end to end.',
+    items: [
+      {
+        icon: 'bot',
+        title: 'Custom AI agents',
+        description:
+          'Assistants that understand a request, use your tools (APIs, databases, email, documents) and take action. A single agent or several working together, depending on the need.',
+      },
+      {
+        icon: 'coins',
+        title: 'Token optimization',
+        description:
+          'Fewer tokens means a lighter bill and faster answers: the right model for each task, prompt caching, context trimmed to what matters, batch processing.',
+      },
+      {
+        icon: 'target',
+        title: 'Relevant answers',
+        description:
+          'Answers grounded in your own documents (RAG), precise instructions, guardrails and test sets to measure quality before going to production.',
+      },
+      {
+        icon: 'workflow',
+        title: 'End-to-end automation',
+        description:
+          'Repetitive tasks disappear: document processing, syncing your tools, reports, notifications. Systems that are monitored, documented and easy to evolve.',
+      },
+    ],
+    pipelineTitle: 'Example: an agent that handles your requests',
+    pipeline: [
+      { step: 'understand', detail: 'light, fast, low-cost model' },
+      { step: 'search', detail: 'in your documents (RAG)' },
+      { step: 'act', detail: 'API, email, database' },
+      { step: 'check', detail: 'guardrails and tests' },
+    ],
+    cta: "Let's talk about your AI project",
   },
   pricing: {
     title: 'Pricing',
