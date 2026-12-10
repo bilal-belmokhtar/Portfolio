@@ -57,7 +57,7 @@ const fr: Content = {
     stats: [
       { value: '6+', label: "années d'expérience" },
       { value: '80 %', label: 'de couverture de tests minimum' },
-      { value: '3', label: 'OS livrés : Windows, macOS, Linux' },
+      { value: '48 h', label: 'pour vous répondre, au maximum' },
     ],
   },
   approach: {
@@ -101,7 +101,7 @@ const fr: Content = {
         icon: '🤝',
         title: 'Un accompagnement de proximité',
         description:
-          'Un interlocuteur unique, disponible et réactif, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
+          'Un interlocuteur unique et réactif, avec une réponse sous 48 h, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
       },
     ],
   },
@@ -243,7 +243,7 @@ const en: Content = {
     stats: [
       { value: '6+', label: 'years of experience' },
       { value: '80%', label: 'minimum test coverage' },
-      { value: '3', label: 'OSes shipped: Windows, macOS, Linux' },
+      { value: '48h', label: 'maximum response time' },
     ],
   },
   approach: {
@@ -287,7 +287,7 @@ const en: Content = {
         icon: '🤝',
         title: 'Close, personal support',
         description:
-          'A single point of contact, available and responsive, who takes the time to understand your business and supports you over time.',
+          'A single, responsive point of contact, with a reply within 48 hours, who takes the time to understand your business and supports you over time.',
       },
     ],
   },
