@@ -394,6 +394,61 @@ h4 {
   display: none;
 }
 
+/* Bloc « Pour qui ? » de la section Services */
+.audience {
+  margin: -1.2rem 0 3rem;
+}
+
+.audience-title {
+  margin: 0 0 1rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--walnut-light);
+}
+
+.audience-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.audience-list li {
+  display: flex;
+  gap: 0.9rem;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--oak);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.audience-icon {
+  flex: none;
+  color: var(--walnut-light);
+  padding-top: 0.1rem;
+}
+
+.audience-list strong {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.audience-list p {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--muted);
+}
+
 .grid {
   display: grid;
 }
@@ -1440,6 +1495,19 @@ h4 {
 
   .section-subtitle {
     font-size: 0.97rem;
+  }
+
+  .audience {
+    margin: -0.6rem 0 2rem;
+  }
+
+  .audience-list {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .audience-list li {
+    padding: 1rem 1.1rem;
   }
 
   .swipe-hint {
