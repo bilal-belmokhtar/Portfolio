@@ -1,12 +1,11 @@
 import { ArrowRight } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
-import { Enso, Hanko } from './Zen'
 
 export default function Hero() {
   const { t } = useLanguage()
   return (
     <section className="hero" id="top">
-      <div className="container hero-grid">
+      <div className="container">
         <div className="hero-text">
           <p className="mono-label">
             <span className="dot" /> {t.hero.badge}
@@ -24,12 +23,6 @@ export default function Hero() {
             </a>
             <a href="#projects" className="btn btn-ghost">{t.hero.ctaSecondary}</a>
           </div>
-        </div>
-        <div className="hero-art" aria-hidden="true">
-          <div className="wood-panel">
-            <Enso />
-          </div>
-          <Hanko size={64} className="hero-hanko" />
         </div>
       </div>
       <div className="container">
