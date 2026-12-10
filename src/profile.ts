@@ -15,7 +15,7 @@ export const profile = {
     phone: '', // TODO : numéro de téléphone professionnel
     mediator: '', // TODO : nom et site du médiateur de la consommation choisi
   },
-  // Tarifs horaires (en euros, TVA non applicable)
+  // Prix d'une prestation complète, du plus simple au plus complexe (en euros, TVA non applicable)
   rates: { min: 15, max: 50 },
   links: {
     github: 'https://github.com/bilal-belmokhtar',

@@ -253,12 +253,12 @@ const fr: Content = {
   },
   pricing: {
     title: 'Tarifs',
-    subtitle: 'Un tarif horaire juste, adapté à l\'ampleur de votre demande, et toujours annoncé avant de commencer.',
-    rangeLabel: 'Tarif horaire',
-    unit: '/ heure',
+    subtitle: 'Un prix juste pour l\'ensemble de la prestation, adapté à l\'ampleur de votre demande et toujours annoncé avant de commencer.',
+    rangeLabel: 'Prix de la prestation complète',
+    unit: '',
     scaleLow: 'Demande simple',
     scaleHigh: 'Projet complexe',
-    factorsTitle: 'Ce qui fait varier le tarif',
+    factorsTitle: 'Ce qui fait varier le prix',
     factors: [
       'L\'ampleur et la complexité technique du projet',
       'Le niveau d\'expertise requis (architecture, sécurité, agents IA…)',
@@ -269,7 +269,7 @@ const fr: Content = {
     included: [
       'Devis gratuit et détaillé sous 48 h',
       'Prix validé ensemble avant le moindre travail',
-      'Au temps passé ou au forfait, selon ce qui vous convient',
+      'Un prix global et fixe : pas de facturation à l\'heure',
       'Pas de frais cachés',
     ],
     vat: 'TVA non applicable, art. 293 B du CGI.',
@@ -470,12 +470,12 @@ const en: Content = {
   },
   pricing: {
     title: 'Pricing',
-    subtitle: 'A fair hourly rate, matched to the scope of your request, and always agreed before any work starts.',
-    rangeLabel: 'Hourly rate',
-    unit: '/ hour',
+    subtitle: 'A fair price for the whole job, matched to the scope of your request and always agreed before any work starts.',
+    rangeLabel: 'Price for the whole job',
+    unit: '',
     scaleLow: 'Simple request',
     scaleHigh: 'Complex project',
-    factorsTitle: 'What the rate depends on',
+    factorsTitle: 'What the price depends on',
     factors: [
       'The scope and technical complexity of the project',
       'The expertise required (architecture, security, AI agents…)',
@@ -486,7 +486,7 @@ const en: Content = {
     included: [
       'Free, detailed quote within 48 hours',
       'Price agreed together before any work starts',
-      'Time-based or fixed price, whichever suits you',
+      'One fixed, all-in price: no hourly billing',
       'No hidden fees',
     ],
     vat: 'VAT not applicable, article 293 B of the French tax code.',

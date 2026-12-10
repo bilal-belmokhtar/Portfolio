@@ -15,7 +15,7 @@ export default function Pricing() {
           <div className="pricing-rate">
             <p className="mono-label">{p.rangeLabel}</p>
             <p className="pricing-amount">
-              {min} € <span className="pricing-dash">—</span> {max} € <span className="pricing-unit">{p.unit}</span>
+              {min} € <span className="pricing-dash">—</span> {max} €{p.unit && <span className="pricing-unit"> {p.unit}</span>}
             </p>
             <div className="pricing-scale" aria-hidden="true">
               <span className="pricing-bar" />
