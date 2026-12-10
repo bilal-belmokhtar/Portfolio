@@ -1,6 +1,6 @@
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
-import { Wave } from './Doodles'
+import { Hanko } from './Zen'
 
 export default function Footer() {
   const { t } = useLanguage()
@@ -19,37 +19,39 @@ export default function Footer() {
 
   return (
     <footer className="footer">
-      <Wave />
-      <div className="footer-inner">
-        <div className="container">
-          <p className="footer-tagline">{t.footer.tagline}</p>
-          <div className="footer-grid">
+      <div className="container">
+        <p className="footer-tagline">{t.footer.tagline}</p>
+        <div className="footer-grid">
+          <div className="footer-brand">
+            <Hanko size={44} />
             <div>
               <p className="footer-logo">{profile.name}</p>
               <p className="footer-copy">
-                © {new Date().getFullYear()} {profile.name}. {t.footer.rights}
+                © {new Date().getFullYear()} · {t.footer.rights}
               </p>
             </div>
-            <div>
-              <h4>{t.footer.navTitle}</h4>
-              <ul>
-                {nav.map((n) => (
-                  <li key={n.href}>
-                    <a href={n.href}>{n.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h4>{t.footer.followTitle}</h4>
-              <ul className="footer-socials">
-                {socials.map((s) => (
-                  <li key={s.label}>
-                    <a href={s.href} target="_blank" rel="noreferrer">{s.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          </div>
+          <div>
+            <h4>{t.footer.navTitle}</h4>
+            <ul>
+              {nav.map((n) => (
+                <li key={n.href}>
+                  <a href={n.href}>{n.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4>{t.footer.followTitle}</h4>
+            <ul>
+              {socials.map((s) => (
+                <li key={s.label}>
+                  <a href={s.href} target="_blank" rel="noreferrer">
+                    {s.label} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

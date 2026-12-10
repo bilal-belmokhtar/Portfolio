@@ -49,7 +49,7 @@ export interface Content {
 const fr: Content = {
   nav: { approach: 'Approche', services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
-    hello: 'Bonjour !',
+    hello: 'Bonjour, je suis Bilal',
     badge: 'Disponible pour de nouvelles missions',
     title: 'Je conçois des applications',
     highlight: 'fiables, testées et sur mesure.',
@@ -64,7 +64,7 @@ const fr: Content = {
     ],
   },
   approach: {
-    title: 'Pourquoi moi ?',
+    title: 'Pourquoi travailler avec moi',
     intro: [
       "Avec l'IA, créer soi-même son site ou ses outils n'a jamais semblé aussi accessible. Pourtant, beaucoup se retrouvent bloqués à une étape clé, ou obtiennent un résultat générique qui ne reflète ni leur métier ni leur savoir-faire. Et un système qui fonctionne aujourd'hui peut se mettre à casser dès la première modification.",
       "Mon rôle : prendre le relais avec l'expertise d'un développeur expérimenté, pour construire des outils qui vous ressemblent, qui mettent en valeur votre cœur d'activité et qui restent solides dans le temps.",
@@ -158,13 +158,13 @@ const fr: Content = {
     ],
   },
   projects: {
-    title: 'Mes réalisations',
+    title: 'Réalisations',
     subtitle: 'Une sélection de projets personnels, conçus avec les mêmes exigences que pour un client.',
     viewProject: 'Voir le projet',
     items: [
       {
         title: 'Groot',
-        cover: '#CFE5C3',
+        cover: '#CDD3C4',
         icon: 'trees',
         type: 'Application desktop',
         description:
@@ -178,7 +178,7 @@ const fr: Content = {
       },
       {
         title: 'CheckPoint',
-        cover: '#D9CCF0',
+        cover: '#D9D3C9',
         icon: 'gamepad',
         type: 'Application web',
         description:
@@ -188,7 +188,7 @@ const fr: Content = {
       },
       {
         title: 'Picsou',
-        cover: '#F7DFA0',
+        cover: '#E7DCC8',
         icon: 'piggy',
         type: 'Application web',
         description:
@@ -198,7 +198,7 @@ const fr: Content = {
       },
       {
         title: "Socle d'applications",
-        cover: '#BFE0F0',
+        cover: '#DCC9B8',
         icon: 'layers',
         type: 'Industrialisation',
         description:
@@ -238,13 +238,13 @@ const fr: Content = {
     emailLabel: 'Écrivez-moi :',
     cta: 'Envoyer un email',
   },
-  footer: { rights: 'Tous droits réservés.', tagline: 'Construisons ensemble votre projet !', navTitle: 'Navigation', followTitle: 'Me suivre' },
+  footer: { rights: 'Tous droits réservés.', tagline: 'Construisons ensemble votre projet.', navTitle: 'Navigation', followTitle: 'Me suivre' },
 }
 
 const en: Content = {
   nav: { approach: 'Approach', services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
-    hello: 'Hello!',
+    hello: "Hello, I'm Bilal",
     badge: 'Available for new projects',
     title: 'I build applications that are',
     highlight: 'reliable, tested and tailor-made.',
@@ -259,7 +259,7 @@ const en: Content = {
     ],
   },
   approach: {
-    title: 'Why me?',
+    title: 'Why work with me',
     intro: [
       'With AI, building your own website or tools has never seemed so accessible. Yet many people get stuck at a key step, or end up with a generic result that reflects neither their trade nor their expertise. And a system that works today can start breaking at the very first change.',
       'My role: take over with the expertise of an experienced developer, to build tools that look like you, showcase your core business and stay solid over time.',
@@ -359,7 +359,7 @@ const en: Content = {
     items: [
       {
         title: 'Groot',
-        cover: '#CFE5C3',
+        cover: '#CDD3C4',
         icon: 'trees',
         type: 'Desktop application',
         description:
@@ -373,7 +373,7 @@ const en: Content = {
       },
       {
         title: 'CheckPoint',
-        cover: '#D9CCF0',
+        cover: '#D9D3C9',
         icon: 'gamepad',
         type: 'Web application',
         description:
@@ -383,7 +383,7 @@ const en: Content = {
       },
       {
         title: 'Picsou',
-        cover: '#F7DFA0',
+        cover: '#E7DCC8',
         icon: 'piggy',
         type: 'Web application',
         description:
@@ -393,7 +393,7 @@ const en: Content = {
       },
       {
         title: 'Application foundation',
-        cover: '#BFE0F0',
+        cover: '#DCC9B8',
         icon: 'layers',
         type: 'Industrialization',
         description:
@@ -432,7 +432,7 @@ const en: Content = {
     emailLabel: 'Write to me:',
     cta: 'Send an email',
   },
-  footer: { rights: 'All rights reserved.', tagline: "Let's build your project together!", navTitle: 'Navigation', followTitle: 'Follow me' },
+  footer: { rights: 'All rights reserved.', tagline: "Let's build your project together.", navTitle: 'Navigation', followTitle: 'Follow me' },
 }
 
 export const content: Record<Lang, Content> = { fr, en }

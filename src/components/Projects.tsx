@@ -7,16 +7,16 @@ export default function Projects() {
   return (
     <section className="section section-alt" id="projects">
       <div className="container">
-        <SectionHeading title={t.projects.title} subtitle={t.projects.subtitle} swipe />
+        <SectionHeading index="03" title={t.projects.title} subtitle={t.projects.subtitle} swipe />
         <div className="grid grid-projects carousel">
-          {t.projects.items.map((p) => (
+          {t.projects.items.map((p, i) => (
             <article key={p.title} className="project">
               <div className="project-cover" style={{ backgroundColor: p.cover }}>
                 <span className="project-type">{p.type}</span>
+                <span className="project-num">{String(i + 1).padStart(2, '0')}</span>
                 <span className="project-cover-icon">
-                  <Icon name={p.icon} size={44} />
+                  <Icon name={p.icon} size={56} />
                 </span>
-                <span className="project-cover-title">{p.title}</span>
               </div>
               <div className="project-body">
                 <h3>{p.title}</h3>

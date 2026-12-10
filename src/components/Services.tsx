@@ -7,12 +7,15 @@ export default function Services() {
   return (
     <section className="section" id="services">
       <div className="container">
-        <SectionHeading title={t.services.title} subtitle={t.services.subtitle} swipe />
+        <SectionHeading index="02" title={t.services.title} subtitle={t.services.subtitle} swipe />
         <div className="grid grid-services carousel">
-          {t.services.items.map((s) => (
+          {t.services.items.map((s, i) => (
             <article key={s.title} className={`card${s.featured ? ' card-featured' : ''}`}>
-              <div className="card-icon">
-                <Icon name={s.icon} />
+              <div className="card-top">
+                <span className="card-icon">
+                  <Icon name={s.icon} size={22} />
+                </span>
+                <span className="card-num">{String(i + 1).padStart(2, '0')}</span>
               </div>
               <h3>{s.title}</h3>
               <p>{s.description}</p>
