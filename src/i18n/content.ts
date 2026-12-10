@@ -214,7 +214,7 @@ const fr: Content = {
         description: "Création d'applications web, mobile et desktop, sites vitrines, conseil et expertise.",
       },
       {
-        period: '2020 — 2026',
+        period: "2020 — aujourd'hui",
         role: 'Développeur logiciel',
         company: 'Entreprise (à compléter)',
         description: "Conception et développement d'applications, participation aux choix d'architecture, encadrement technique.",
@@ -399,7 +399,7 @@ const en: Content = {
         description: 'Building web, mobile and desktop applications and showcase websites; consulting and expertise.',
       },
       {
-        period: '2020 — 2026',
+        period: '2020 — present',
         role: 'Software developer',
         company: 'Company (to be completed)',
         description: 'Designed and developed applications, contributed to architecture decisions, technical leadership.',
