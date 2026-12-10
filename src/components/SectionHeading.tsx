@@ -4,7 +4,7 @@ export default function SectionHeading({ title, subtitle, swipe = false }: { tit
   const { t } = useLanguage()
   return (
     <div className="section-heading">
-      <h2>{title}</h2>
+      <h2 className="script-title">{title}</h2>
       <p>{subtitle}</p>
       {swipe && <p className="swipe-hint">{t.nav.swipeHint}</p>}
     </div>

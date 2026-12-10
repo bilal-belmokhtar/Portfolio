@@ -1,4 +1,5 @@
 import { useLanguage } from '../i18n/LanguageContext'
+import Icon from './Icon'
 import SectionHeading from './SectionHeading'
 
 export default function Services() {
@@ -10,7 +11,9 @@ export default function Services() {
         <div className="grid grid-services carousel">
           {t.services.items.map((s) => (
             <article key={s.title} className={`card${s.featured ? ' card-featured' : ''}`}>
-              <div className="card-icon" aria-hidden="true">{s.icon}</div>
+              <div className="card-icon">
+                <Icon name={s.icon} />
+              </div>
               <h3>{s.title}</h3>
               <p>{s.description}</p>
               <ul className="checklist">

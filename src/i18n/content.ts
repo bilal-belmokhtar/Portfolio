@@ -17,6 +17,8 @@ export interface Project {
   description: string
   highlights: string[]
   stack: string[]
+  cover: string
+  icon: string
   link?: string
 }
 
@@ -35,18 +37,19 @@ export interface Pillar {
 
 export interface Content {
   nav: { approach: string; services: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
-  hero: { badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
+  hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
   contact: { title: string; subtitle: string; emailLabel: string; cta: string }
-  footer: { rights: string }
+  footer: { rights: string; tagline: string; navTitle: string; followTitle: string }
 }
 
 const fr: Content = {
   nav: { approach: 'Approche', services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
+    hello: 'Bonjour !',
     badge: 'Disponible pour de nouvelles missions',
     title: 'Je conçois des applications',
     highlight: 'fiables, testées et sur mesure.',
@@ -61,44 +64,44 @@ const fr: Content = {
     ],
   },
   approach: {
-    title: 'Pourquoi travailler avec moi ?',
+    title: 'Pourquoi moi ?',
     intro: [
       "Avec l'IA, créer soi-même son site ou ses outils n'a jamais semblé aussi accessible. Pourtant, beaucoup se retrouvent bloqués à une étape clé, ou obtiennent un résultat générique qui ne reflète ni leur métier ni leur savoir-faire. Et un système qui fonctionne aujourd'hui peut se mettre à casser dès la première modification.",
       "Mon rôle : prendre le relais avec l'expertise d'un développeur expérimenté, pour construire des outils qui vous ressemblent, qui mettent en valeur votre cœur d'activité et qui restent solides dans le temps.",
     ],
     items: [
       {
-        icon: '🎨',
+        icon: 'palette',
         title: 'Une identité qui vous ressemble',
         description:
           "Agencement, design et palette de couleurs pensés pour votre métier : l'essentiel se voit en un coup d'œil, et l'image reflète la nature de vos prestations.",
       },
       {
-        icon: '🔎',
+        icon: 'search',
         title: 'Visible sur Google',
         description:
           'Référencement naturel intégré dès la conception (structure, performances, contenus) pour que vos futurs clients vous trouvent.',
       },
       {
-        icon: '🧱',
+        icon: 'blocks',
         title: 'Solide et évolutif',
         description:
           'Un code structuré, testé et documenté : votre site et vos outils évoluent avec votre activité, sans tout casser à chaque modification.',
       },
       {
-        icon: '🔒',
+        icon: 'shield',
         title: 'Sécurisé et conforme',
         description:
           'Bonnes pratiques de sécurité et protection des données. Je vous accompagne sur les obligations du web : RGPD, mentions légales, cookies.',
       },
       {
-        icon: '⚡',
+        icon: 'zap',
         title: 'Rapide, du simple au complexe',
         description:
           "Du site vitrine à l'application métier sur mesure, des délais de réalisation courts grâce à des méthodes et des outils éprouvés.",
       },
       {
-        icon: '🤝',
+        icon: 'handshake',
         title: 'Un accompagnement de proximité',
         description:
           'Un interlocuteur unique et réactif, avec une réponse sous 48 h, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
@@ -110,31 +113,31 @@ const fr: Content = {
     subtitle: 'Une offre complète pour donner vie à vos projets numériques.',
     items: [
       {
-        icon: '🌐',
+        icon: 'globe',
         title: 'Applications web',
         description: 'Applications métier, plateformes communautaires, tableaux de bord et API REST robustes.',
         points: ['Vue.js / React', 'Spring Boot, FastAPI, Node.js', 'Authentification & sécurité'],
       },
       {
-        icon: '📱',
+        icon: 'smartphone',
         title: 'Applications mobiles',
         description: 'Applications installables sur smartphone, utilisables hors-ligne, sans passer par les stores.',
         points: ['Progressive Web Apps (PWA)', 'Interface responsive', 'Mode hors-ligne'],
       },
       {
-        icon: '🖥️',
+        icon: 'monitor',
         title: 'Applications desktop',
         description: 'Logiciels Windows, macOS et Linux livrés en un exécutable : rien à installer pour vos utilisateurs.',
         points: ['Java embarqué (jpackage)', 'Python (NiceGUI / pywebview)', 'Données conservées sur le poste'],
       },
       {
-        icon: '✨',
+        icon: 'sparkles',
         title: 'Sites vitrines',
         description: 'Des sites rapides et bien référencés pour présenter votre activité.',
         points: ['Design soigné', 'SEO optimisé', 'Hébergement à coût réduit'],
       },
       {
-        icon: '🤖',
+        icon: 'bot',
         title: 'Agents IA & automatisation',
         description:
           "Mise en place d'agents IA intégrés à vos outils et automatisation de vos processus de bout en bout : des réponses pertinentes, rapides et maîtrisées en coût.",
@@ -147,7 +150,7 @@ const fr: Content = {
         featured: true,
       },
       {
-        icon: '🧭',
+        icon: 'compass',
         title: 'Conseil & expertise',
         description: "Architecture, qualité logicielle et industrialisation de vos projets.",
         points: ['Architecture & audit de code', 'Tests, CI/CD, Docker, Kubernetes', 'Revue de code & mentorat'],
@@ -155,12 +158,14 @@ const fr: Content = {
     ],
   },
   projects: {
-    title: 'Réalisations',
+    title: 'Mes réalisations',
     subtitle: 'Une sélection de projets personnels, conçus avec les mêmes exigences que pour un client.',
     viewProject: 'Voir le projet',
     items: [
       {
         title: 'Groot',
+        cover: '#CFE5C3',
+        icon: 'trees',
         type: 'Application desktop',
         description:
           "Outil de prospection pour l'immobilier commercial : il produit un annuaire Excel d'enseignes qualifiées (identité légale, interlocuteur, coordonnées), à partir de sources publiques gratuites.",
@@ -173,6 +178,8 @@ const fr: Content = {
       },
       {
         title: 'CheckPoint',
+        cover: '#D9CCF0',
+        icon: 'gamepad',
         type: 'Application web',
         description:
           'Plateforme communautaire de critiques de jeux vidéo : notes, backlog, abonnements entre joueurs, forum, articles et calendrier des sorties.',
@@ -181,6 +188,8 @@ const fr: Content = {
       },
       {
         title: 'Picsou',
+        cover: '#F7DFA0',
+        icon: 'piggy',
         type: 'Application web',
         description:
           'Gestion budgétaire personnelle : revenus, charges fixes et variables, projection du reste à vivre sur les mois à venir.',
@@ -189,6 +198,8 @@ const fr: Content = {
       },
       {
         title: "Socle d'applications",
+        cover: '#BFE0F0',
+        icon: 'layers',
         type: 'Industrialisation',
         description:
           "Squelette prêt pour la production à partir duquel je démarre chaque projet : en une commande, on obtient une application qui compile, testée, documentée et déployable.",
@@ -227,12 +238,13 @@ const fr: Content = {
     emailLabel: 'Écrivez-moi :',
     cta: 'Envoyer un email',
   },
-  footer: { rights: 'Tous droits réservés.' },
+  footer: { rights: 'Tous droits réservés.', tagline: 'Construisons ensemble votre projet !', navTitle: 'Navigation', followTitle: 'Me suivre' },
 }
 
 const en: Content = {
   nav: { approach: 'Approach', services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
+    hello: 'Hello!',
     badge: 'Available for new projects',
     title: 'I build applications that are',
     highlight: 'reliable, tested and tailor-made.',
@@ -247,44 +259,44 @@ const en: Content = {
     ],
   },
   approach: {
-    title: 'Why work with me?',
+    title: 'Why me?',
     intro: [
       'With AI, building your own website or tools has never seemed so accessible. Yet many people get stuck at a key step, or end up with a generic result that reflects neither their trade nor their expertise. And a system that works today can start breaking at the very first change.',
       'My role: take over with the expertise of an experienced developer, to build tools that look like you, showcase your core business and stay solid over time.',
     ],
     items: [
       {
-        icon: '🎨',
+        icon: 'palette',
         title: 'An identity that fits you',
         description:
           'Layout, design and color palette tailored to your trade: the essentials are visible at a glance, and the look reflects the nature of your services.',
       },
       {
-        icon: '🔎',
+        icon: 'search',
         title: 'Found on Google',
         description:
           'SEO built in from the start (structure, performance, content) so your future clients can find you.',
       },
       {
-        icon: '🧱',
+        icon: 'blocks',
         title: 'Solid and scalable',
         description:
           'Structured, tested and documented code: your website and tools grow with your business without breaking at every change.',
       },
       {
-        icon: '🔒',
+        icon: 'shield',
         title: 'Secure and compliant',
         description:
           'Security best practices and data protection. I guide you through web obligations: GDPR, legal notices, cookies.',
       },
       {
-        icon: '⚡',
+        icon: 'zap',
         title: 'Fast, from simple to complex',
         description:
           'From a showcase website to a custom business application, short delivery times thanks to proven methods and tools.',
       },
       {
-        icon: '🤝',
+        icon: 'handshake',
         title: 'Close, personal support',
         description:
           'A single, responsive point of contact, with a reply within 48 hours, who takes the time to understand your business and supports you over time.',
@@ -296,31 +308,31 @@ const en: Content = {
     subtitle: 'A complete offer to bring your digital projects to life.',
     items: [
       {
-        icon: '🌐',
+        icon: 'globe',
         title: 'Web applications',
         description: 'Business apps, community platforms, dashboards and robust REST APIs.',
         points: ['Vue.js / React', 'Spring Boot, FastAPI, Node.js', 'Authentication & security'],
       },
       {
-        icon: '📱',
+        icon: 'smartphone',
         title: 'Mobile applications',
         description: 'Apps your users install on their phone and use offline, without going through the stores.',
         points: ['Progressive Web Apps (PWA)', 'Responsive interface', 'Offline support'],
       },
       {
-        icon: '🖥️',
+        icon: 'monitor',
         title: 'Desktop applications',
         description: 'Windows, macOS and Linux software shipped as a single executable: nothing for your users to install.',
         points: ['Bundled Java runtime (jpackage)', 'Python (NiceGUI / pywebview)', 'Data stays on the machine'],
       },
       {
-        icon: '✨',
+        icon: 'sparkles',
         title: 'Showcase websites',
         description: 'Fast, well-ranked websites to present your business.',
         points: ['Polished design', 'SEO-optimized', 'Low-cost hosting'],
       },
       {
-        icon: '🤖',
+        icon: 'bot',
         title: 'AI agents & automation',
         description:
           'AI agents built into your tools and end-to-end automation of your processes: relevant, fast and cost-controlled answers.',
@@ -333,7 +345,7 @@ const en: Content = {
         featured: true,
       },
       {
-        icon: '🧭',
+        icon: 'compass',
         title: 'Consulting & expertise',
         description: 'Architecture, software quality and project industrialization.',
         points: ['Architecture & code audits', 'Testing, CI/CD, Docker, Kubernetes', 'Code review & mentoring'],
@@ -347,6 +359,8 @@ const en: Content = {
     items: [
       {
         title: 'Groot',
+        cover: '#CFE5C3',
+        icon: 'trees',
         type: 'Desktop application',
         description:
           'Prospecting tool for commercial real estate: it produces an Excel directory of qualified retail brands (legal identity, contact person, contact details) from free public data sources.',
@@ -359,6 +373,8 @@ const en: Content = {
       },
       {
         title: 'CheckPoint',
+        cover: '#D9CCF0',
+        icon: 'gamepad',
         type: 'Web application',
         description:
           'Community platform for video game reviews: ratings, backlog, following other players, forum, editorial articles and release calendar.',
@@ -367,6 +383,8 @@ const en: Content = {
       },
       {
         title: 'Picsou',
+        cover: '#F7DFA0',
+        icon: 'piggy',
         type: 'Web application',
         description:
           'Personal budgeting: income, fixed and variable expenses, and a projection of the remaining budget over the coming months.',
@@ -375,6 +393,8 @@ const en: Content = {
       },
       {
         title: 'Application foundation',
+        cover: '#BFE0F0',
+        icon: 'layers',
         type: 'Industrialization',
         description:
           'A production-ready skeleton I start every project from: one command gives an application that compiles, is tested, documented and deployable.',
@@ -412,7 +432,7 @@ const en: Content = {
     emailLabel: 'Write to me:',
     cta: 'Send an email',
   },
-  footer: { rights: 'All rights reserved.' },
+  footer: { rights: 'All rights reserved.', tagline: "Let's build your project together!", navTitle: 'Navigation', followTitle: 'Follow me' },
 }
 
 export const content: Record<Lang, Content> = { fr, en }

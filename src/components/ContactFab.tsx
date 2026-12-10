@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Mail } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
 
 // Bouton « Me contacter » fixé en bas d'écran sur mobile, à portée de pouce.
@@ -10,12 +11,19 @@ export default function ContactFab() {
 
   useEffect(() => {
     const hero = document.getElementById('top')
-    const contact = document.getElementById('contact')
-    if (!hero || !contact) return
+    const targets = [document.getElementById('contact'), document.querySelector('.footer')].filter((el): el is HTMLElement => !!el)
+    if (!hero || !targets.length) return
+    const seen = new Set<Element>()
     const heroObs = new IntersectionObserver(([e]) => setPastHero(!e.isIntersecting))
-    const contactObs = new IntersectionObserver(([e]) => setContactVisible(e.isIntersecting), { threshold: 0.2 })
+    const contactObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)))
+        setContactVisible(seen.size > 0)
+      },
+      { threshold: 0.15 },
+    )
     heroObs.observe(hero)
-    contactObs.observe(contact)
+    targets.forEach((t) => contactObs.observe(t))
     return () => {
       heroObs.disconnect()
       contactObs.disconnect()
@@ -25,7 +33,8 @@ export default function ContactFab() {
   const visible = pastHero && !contactVisible
   return (
     <a href="#contact" className={`contact-fab ${visible ? 'is-visible' : ''}`} aria-hidden={!visible} tabIndex={visible ? 0 : -1}>
-      ✉️ {t.nav.cta}
+      <Mail size={16} strokeWidth={2} aria-hidden="true" style={{ verticalAlign: '-3px', marginRight: '0.45rem' }} />
+      {t.nav.cta}
     </a>
   )
 }

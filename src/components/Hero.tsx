@@ -1,15 +1,23 @@
 import { useLanguage } from '../i18n/LanguageContext'
+import { DoodleCode, DoodleSparkles, Squiggle } from './Doodles'
 
 export default function Hero() {
   const { t } = useLanguage()
   return (
     <section className="hero" id="top">
-      <div className="container">
+      <DoodleCode className="hero-doodle hero-doodle-left" />
+      <DoodleSparkles className="hero-doodle hero-doodle-right" />
+      <div className="container hero-inner">
         <span className="badge">
           <span className="dot" /> {t.hero.badge}
         </span>
+        <p className="hello">{t.hero.hello}</p>
         <h1>
-          {t.hero.title} <span className="gradient">{t.hero.highlight}</span>
+          {t.hero.title}{' '}
+          <span className="highlight">
+            {t.hero.highlight}
+            <Squiggle />
+          </span>
         </h1>
         <p className="lead">{t.hero.subtitle}</p>
         <div className="hero-ctas">
