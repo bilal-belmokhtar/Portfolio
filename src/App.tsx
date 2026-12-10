@@ -11,6 +11,7 @@ import Footer from './components/Footer'
 import ContactFab from './components/ContactFab'
 import LegalPage from './components/LegalPage'
 import NotFound from './components/NotFound'
+import BackToTop from './components/BackToTop'
 import { useLanguage } from './i18n/LanguageContext'
 
 export default function App() {
@@ -38,6 +39,7 @@ export default function App() {
         <LegalPage page={page} />
       )}
       <Footer />
+      <BackToTop />
     </>
   )
 }

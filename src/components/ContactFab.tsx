@@ -33,6 +33,10 @@ export default function ContactFab() {
   }, [])
 
   const visible = pastHero && !contactVisible
+  // Permet au bouton « Revenir en haut » de se placer au-dessus de la barre quand elle est affichée.
+  useEffect(() => {
+    document.documentElement.classList.toggle('fab-visible', visible)
+  }, [visible])
   return (
     <div className={`contact-fab ${visible ? 'is-visible' : ''}`} aria-hidden={!visible}>
       <a href={`tel:${profile.phoneIntl}`} tabIndex={visible ? 0 : -1}>
