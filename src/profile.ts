@@ -4,6 +4,9 @@ export const profile = {
   name: 'Bilal Belmokhtar',
   initials: 'BB',
   email: 'contact@example.com', // TODO : votre adresse pro
+  // Téléphone : affiché tel quel, et au format international pour les liens « tel: »
+  phone: '06 51 82 61 79',
+  phoneIntl: '+33651826179',
   location: 'Charente-Maritime, France',
   // Zone d'intervention (référencement local)
   region: 'Charente-Maritime',
@@ -20,7 +23,7 @@ export const profile = {
     statusEn: 'Sole proprietorship (French "micro-entreprise" scheme)',
     siret: '', // TODO : n° SIRET reçu après l'immatriculation
     address: '', // TODO : adresse professionnelle (ou de domiciliation)
-    phone: '', // TODO : numéro de téléphone professionnel
+    phone: '06 51 82 61 79',
     mediator: '', // TODO : nom et site du médiateur de la consommation choisi
   },
   // Prix d'une prestation complète, du plus simple au plus complexe (en euros, TVA non applicable)

@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
-import { Mail } from 'lucide-react'
+import { Mail, Phone } from 'lucide-react'
+import { profile } from '../profile'
 import { useLanguage } from '../i18n/LanguageContext'
 
-// Bouton « Me contacter » fixé en bas d'écran sur mobile, à portée de pouce.
+// Boutons « M'appeler » et « Me contacter » fixés en bas d'écran sur mobile, à portée de pouce.
 // Il apparaît une fois l'accueil dépassé et disparaît quand la section Contact est visible.
 export default function ContactFab() {
   const { t } = useLanguage()
@@ -32,9 +33,15 @@ export default function ContactFab() {
 
   const visible = pastHero && !contactVisible
   return (
-    <a href="#contact" className={`contact-fab ${visible ? 'is-visible' : ''}`} aria-hidden={!visible} tabIndex={visible ? 0 : -1}>
-      <Mail size={16} strokeWidth={2} aria-hidden="true" style={{ verticalAlign: '-3px', marginRight: '0.45rem' }} />
-      {t.nav.cta}
-    </a>
+    <div className={`contact-fab ${visible ? 'is-visible' : ''}`} aria-hidden={!visible}>
+      <a href={`tel:${profile.phoneIntl}`} tabIndex={visible ? 0 : -1}>
+        <Phone size={16} strokeWidth={2} aria-hidden="true" />
+        {t.nav.call}
+      </a>
+      <a href="#contact" tabIndex={visible ? 0 : -1}>
+        <Mail size={16} strokeWidth={2} aria-hidden="true" />
+        {t.nav.cta}
+      </a>
+    </div>
   )
 }

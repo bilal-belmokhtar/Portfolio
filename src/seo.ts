@@ -95,7 +95,7 @@ function structuredData(lang: Lang) {
         availableLanguage: ['French', 'English'],
         priceRange: `${profile.rates.min} € – ${profile.rates.max} €`,
         currenciesAccepted: 'EUR',
-        ...(profile.legal.phone ? { telephone: profile.legal.phone } : {}),
+        telephone: profile.phoneIntl,
         ...(isReal(profile.email) ? { email: profile.email } : {}),
         sameAs,
         hasOfferCatalog: {

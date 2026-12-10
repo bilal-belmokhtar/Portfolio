@@ -36,13 +36,13 @@ export interface Pillar {
 }
 
 export interface Content {
-  nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
+  nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
-  contact: { title: string; subtitle: string; emailLabel: string; cta: string; area: string }
+  contact: { title: string; subtitle: string; emailLabel: string; phoneLabel: string; cta: string; call: string; area: string }
   ai: {
     title: string
     subtitle: string
@@ -68,7 +68,7 @@ export interface Content {
 }
 
 const fr: Content = {
-  nav: { approach: 'Approche', services: 'Services', ai: 'IA', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
+  nav: { approach: 'Approche', services: 'Services', ai: 'IA', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', call: "M'appeler", swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
     hello: 'Bonjour, je suis Bilal, développeur freelance',
     badge: 'Disponible partout en France, à distance ou sur site',
@@ -255,9 +255,11 @@ const fr: Content = {
   },
   contact: {
     title: 'Un projet en tête ?',
-    subtitle: 'Parlez-moi de votre besoin : je vous réponds sous 48 h avec une première estimation, sans engagement.',
+    subtitle: 'Parlez-moi de votre besoin, par téléphone ou par email : je vous réponds sous 48 h avec une première estimation, sans engagement.',
     emailLabel: 'Écrivez-moi :',
+    phoneLabel: 'Appelez-moi :',
     cta: 'Envoyer un email',
+    call: "M'appeler",
     area: "J'interviens partout en France, à distance ou sur site. Basé en Charente-Maritime, je me déplace aussi chez vous à La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort et alentours.",
   },
   ai: {
@@ -326,7 +328,7 @@ const fr: Content = {
 }
 
 const en: Content = {
-  nav: { approach: 'Approach', services: 'Services', ai: 'AI', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
+  nav: { approach: 'Approach', services: 'Services', ai: 'AI', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', call: 'Call me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
     hello: "Hello, I'm Bilal, freelance developer",
     badge: 'Available across France, remotely or on site',
@@ -512,9 +514,11 @@ const en: Content = {
   },
   contact: {
     title: 'Have a project in mind?',
-    subtitle: "Tell me about your needs: I'll get back to you within 48 hours with a first estimate, no strings attached.",
+    subtitle: "Tell me about your needs, by phone or email: I'll get back to you within 48 hours with a first estimate, no strings attached.",
     emailLabel: 'Write to me:',
+    phoneLabel: 'Call me:',
     cta: 'Send an email',
+    call: 'Call me',
     area: 'I work with clients anywhere in France and abroad, remotely or on site. Based in Charente-Maritime, I can also meet you in person in La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort and nearby.',
   },
   ai: {
