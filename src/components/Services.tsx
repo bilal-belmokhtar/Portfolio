@@ -9,7 +9,7 @@ export default function Services() {
         <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
         <div className="grid grid-services">
           {t.services.items.map((s) => (
-            <article key={s.title} className="card">
+            <article key={s.title} className={`card${s.featured ? ' card-featured' : ''}`}>
               <div className="card-icon" aria-hidden="true">{s.icon}</div>
               <h3>{s.title}</h3>
               <p>{s.description}</p>

@@ -8,6 +8,7 @@ export interface Service {
   title: string
   description: string
   points: string[]
+  featured?: boolean
 }
 
 export interface Project {
@@ -81,10 +82,23 @@ const fr: Content = {
         points: ['Design soigné', 'SEO optimisé', 'Hébergement à coût réduit'],
       },
       {
+        icon: '🤖',
+        title: 'Agents IA & automatisation',
+        description:
+          "Mise en place d'agents IA intégrés à vos outils et automatisation de vos processus de bout en bout : des réponses pertinentes, rapides et maîtrisées en coût.",
+        points: [
+          "Conception d'agents IA sur mesure",
+          'Optimisation des tokens et des coûts',
+          'Pertinence et rapidité des réponses',
+          'Automatisation des systèmes de bout en bout',
+        ],
+        featured: true,
+      },
+      {
         icon: '🧭',
         title: 'Conseil & expertise',
-        description: "Architecture, qualité logicielle, industrialisation des projets et intégration de l'IA.",
-        points: ['Architecture & audit de code', 'Tests, CI/CD, Docker, Kubernetes', 'Agents IA & automatisation'],
+        description: "Architecture, qualité logicielle et industrialisation de vos projets.",
+        points: ['Architecture & audit de code', 'Tests, CI/CD, Docker, Kubernetes', 'Revue de code & mentorat'],
       },
     ],
   },
@@ -120,26 +134,6 @@ const fr: Content = {
           'Gestion budgétaire personnelle : revenus, charges fixes et variables, projection du reste à vivre sur les mois à venir.',
         highlights: ['Déploiement GitOps sur Kubernetes (ArgoCD)', 'Tests de bout en bout Playwright', 'Seuils de couverture bloquants en CI'],
         stack: ['Spring Boot 4', 'Java 21', 'PostgreSQL', 'Vue 3', 'Vuetify', 'ArgoCD'],
-      },
-      {
-        title: "Socle d'applications",
-        type: 'Industrialisation',
-        description:
-          "Squelette prêt pour la production à partir duquel je démarre chaque projet : en une commande, on obtient une application qui compile, testée, documentée et déployable.",
-        highlights: [
-          'Authentification JWT, rôles, sécurité testée',
-          '200+ tests automatisés, CI/CD et analyse Sonar',
-          'Kubernetes dev/prod, secrets scellés',
-        ],
-        stack: ['Spring Boot', 'Vue 3', 'GitHub Actions', 'Kustomize', 'ArgoCD', 'SonarQube'],
-      },
-      {
-        title: 'AI Dev Team',
-        type: 'Intelligence artificielle',
-        description:
-          "Équipe de développement virtuelle : un orchestrateur pilote des agents IA spécialisés (architecte, back-end, front-end, tests, sécurité, DevOps, revue de code) pour transformer un besoin en application.",
-        highlights: ['Architecture multi-agents', 'Outils Git, GitHub et shell pour les agents', 'Organisation en sprints'],
-        stack: ['Python', 'Claude API', 'Pydantic', 'GitHub API'],
       },
     ],
   },
@@ -217,10 +211,23 @@ const en: Content = {
         points: ['Polished design', 'SEO-optimized', 'Low-cost hosting'],
       },
       {
+        icon: '🤖',
+        title: 'AI agents & automation',
+        description:
+          'AI agents built into your tools and end-to-end automation of your processes: relevant, fast and cost-controlled answers.',
+        points: [
+          'Custom AI agent design',
+          'Token and cost optimization',
+          'Answer relevance and speed',
+          'End-to-end system automation',
+        ],
+        featured: true,
+      },
+      {
         icon: '🧭',
         title: 'Consulting & expertise',
-        description: 'Architecture, software quality, project industrialization and AI integration.',
-        points: ['Architecture & code audits', 'Testing, CI/CD, Docker, Kubernetes', 'AI agents & automation'],
+        description: 'Architecture, software quality and project industrialization.',
+        points: ['Architecture & code audits', 'Testing, CI/CD, Docker, Kubernetes', 'Code review & mentoring'],
       },
     ],
   },
@@ -256,26 +263,6 @@ const en: Content = {
           'Personal budgeting: income, fixed and variable expenses, and a projection of the remaining budget over the coming months.',
         highlights: ['GitOps deployment on Kubernetes (ArgoCD)', 'Playwright end-to-end tests', 'Blocking coverage thresholds in CI'],
         stack: ['Spring Boot 4', 'Java 21', 'PostgreSQL', 'Vue 3', 'Vuetify', 'ArgoCD'],
-      },
-      {
-        title: 'Application foundation',
-        type: 'Industrialization',
-        description:
-          'A production-ready skeleton I start every project from: one command gives an application that compiles, is tested, documented and deployable.',
-        highlights: [
-          'JWT authentication, roles, tested security',
-          '200+ automated tests, CI/CD and Sonar analysis',
-          'Kubernetes dev/prod, sealed secrets',
-        ],
-        stack: ['Spring Boot', 'Vue 3', 'GitHub Actions', 'Kustomize', 'ArgoCD', 'SonarQube'],
-      },
-      {
-        title: 'AI Dev Team',
-        type: 'Artificial intelligence',
-        description:
-          'A virtual development team: an orchestrator drives specialized AI agents (architect, back-end, front-end, testing, security, DevOps, code review) to turn a request into an application.',
-        highlights: ['Multi-agent architecture', 'Git, GitHub and shell tools for agents', 'Sprint-based organization'],
-        stack: ['Python', 'Claude API', 'Pydantic', 'GitHub API'],
       },
     ],
   },
