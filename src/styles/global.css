@@ -545,3 +545,62 @@ h4 {
     linear-gradient(var(--surface), var(--surface)) padding-box,
     linear-gradient(135deg, var(--primary), var(--primary-2)) border-box;
 }
+
+/* ---------- Approach ---------- */
+.approach-intro {
+  max-width: 760px;
+  margin-bottom: 3rem;
+}
+
+.approach-intro h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  letter-spacing: -0.01em;
+  margin-bottom: 1.25rem;
+}
+
+.approach-intro p {
+  color: var(--muted);
+  font-size: 1.08rem;
+  margin: 0 0 1rem;
+}
+
+.approach-intro .approach-promise {
+  color: var(--text);
+  font-weight: 500;
+  padding-left: 1rem;
+  border-left: 3px solid var(--primary);
+}
+
+.pillar {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.pillar-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 1.4rem;
+}
+
+.pillar h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+
+.pillar p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.grid-pillars {
+  row-gap: 2.25rem;
+  column-gap: 2rem;
+}

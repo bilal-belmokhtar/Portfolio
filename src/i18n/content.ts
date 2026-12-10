@@ -27,9 +27,16 @@ export interface Experience {
   description: string
 }
 
+export interface Pillar {
+  icon: string
+  title: string
+  description: string
+}
+
 export interface Content {
-  nav: { services: string; projects: string; experience: string; contact: string }
+  nav: { approach: string; services: string; projects: string; experience: string; contact: string }
   hero: { badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
+  approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
@@ -38,7 +45,7 @@ export interface Content {
 }
 
 const fr: Content = {
-  nav: { services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact' },
+  nav: { approach: 'Approche', services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact' },
   hero: {
     badge: 'Disponible pour de nouvelles missions',
     title: 'Je conçois des applications',
@@ -51,6 +58,51 @@ const fr: Content = {
       { value: '6+', label: "années d'expérience" },
       { value: '80 %', label: 'de couverture de tests minimum' },
       { value: '3', label: 'OS livrés : Windows, macOS, Linux' },
+    ],
+  },
+  approach: {
+    title: 'Pourquoi travailler avec moi ?',
+    intro: [
+      "Avec l'IA, créer soi-même son site ou ses outils n'a jamais semblé aussi accessible. Pourtant, beaucoup se retrouvent bloqués à une étape clé, ou obtiennent un résultat générique qui ne reflète ni leur métier ni leur savoir-faire. Et un système qui fonctionne aujourd'hui peut se mettre à casser dès la première modification.",
+      "Mon rôle : prendre le relais avec l'expertise d'un développeur expérimenté, pour construire des outils qui vous ressemblent, qui mettent en valeur votre cœur d'activité et qui restent solides dans le temps.",
+    ],
+    items: [
+      {
+        icon: '🎨',
+        title: 'Une identité qui vous ressemble',
+        description:
+          "Agencement, design et palette de couleurs pensés pour votre métier : l'essentiel se voit en un coup d'œil, et l'image reflète la nature de vos prestations.",
+      },
+      {
+        icon: '🔎',
+        title: 'Visible sur Google',
+        description:
+          'Référencement naturel intégré dès la conception (structure, performances, contenus) pour que vos futurs clients vous trouvent.',
+      },
+      {
+        icon: '🧱',
+        title: 'Solide et évolutif',
+        description:
+          'Un code structuré, testé et documenté : votre site et vos outils évoluent avec votre activité, sans tout casser à chaque modification.',
+      },
+      {
+        icon: '🔒',
+        title: 'Sécurisé et conforme',
+        description:
+          'Bonnes pratiques de sécurité et protection des données. Je vous accompagne sur les obligations du web : RGPD, mentions légales, cookies.',
+      },
+      {
+        icon: '⚡',
+        title: 'Rapide, du simple au complexe',
+        description:
+          "Du site vitrine à l'application métier sur mesure, des délais de réalisation courts grâce à des méthodes et des outils éprouvés.",
+      },
+      {
+        icon: '🤝',
+        title: 'Un accompagnement de proximité',
+        description:
+          'Un interlocuteur unique, disponible et réactif, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
+      },
     ],
   },
   services: {
@@ -179,7 +231,7 @@ const fr: Content = {
 }
 
 const en: Content = {
-  nav: { services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact' },
+  nav: { approach: 'Approach', services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact' },
   hero: {
     badge: 'Available for new projects',
     title: 'I build applications that are',
@@ -192,6 +244,51 @@ const en: Content = {
       { value: '6+', label: 'years of experience' },
       { value: '80%', label: 'minimum test coverage' },
       { value: '3', label: 'OSes shipped: Windows, macOS, Linux' },
+    ],
+  },
+  approach: {
+    title: 'Why work with me?',
+    intro: [
+      'With AI, building your own website or tools has never seemed so accessible. Yet many people get stuck at a key step, or end up with a generic result that reflects neither their trade nor their expertise. And a system that works today can start breaking at the very first change.',
+      'My role: take over with the expertise of an experienced developer, to build tools that look like you, showcase your core business and stay solid over time.',
+    ],
+    items: [
+      {
+        icon: '🎨',
+        title: 'An identity that fits you',
+        description:
+          'Layout, design and color palette tailored to your trade: the essentials are visible at a glance, and the look reflects the nature of your services.',
+      },
+      {
+        icon: '🔎',
+        title: 'Found on Google',
+        description:
+          'SEO built in from the start (structure, performance, content) so your future clients can find you.',
+      },
+      {
+        icon: '🧱',
+        title: 'Solid and scalable',
+        description:
+          'Structured, tested and documented code: your website and tools grow with your business without breaking at every change.',
+      },
+      {
+        icon: '🔒',
+        title: 'Secure and compliant',
+        description:
+          'Security best practices and data protection. I guide you through web obligations: GDPR, legal notices, cookies.',
+      },
+      {
+        icon: '⚡',
+        title: 'Fast, from simple to complex',
+        description:
+          'From a showcase website to a custom business application, short delivery times thanks to proven methods and tools.',
+      },
+      {
+        icon: '🤝',
+        title: 'Close, personal support',
+        description:
+          'A single point of contact, available and responsive, who takes the time to understand your business and supports you over time.',
+      },
     ],
   },
   services: {

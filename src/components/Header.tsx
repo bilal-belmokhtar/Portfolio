@@ -6,6 +6,7 @@ export default function Header() {
   const { lang, t, toggle } = useLanguage()
   const [open, setOpen] = useState(false)
   const links = [
+    { href: '#approach', label: t.nav.approach },
     { href: '#services', label: t.nav.services },
     { href: '#projects', label: t.nav.projects },
     { href: '#experience', label: t.nav.experience },
