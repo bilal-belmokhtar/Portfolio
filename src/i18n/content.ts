@@ -71,11 +71,11 @@ const fr: Content = {
   nav: { approach: 'Approche', services: 'Services', ai: 'IA', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
     hello: 'Bonjour, je suis Bilal, développeur freelance',
-    badge: 'Disponible en Charente-Maritime et à distance',
+    badge: 'Disponible partout en France, à distance ou sur site',
     title: 'Je conçois des applications',
     highlight: 'fiables, testées et sur mesure.',
     subtitle:
-      "Développeur full-stack depuis 6 ans et basé en Charente-Maritime, j'accompagne entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, agents IA et automatisation, conseil et expertise technique.",
+      "Développeur full-stack depuis 6 ans, basé en Charente-Maritime, j'accompagne partout en France entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, agents IA et automatisation, conseil et expertise technique.",
     ctaPrimary: 'Discutons de votre projet',
     ctaSecondary: 'Voir mes réalisations',
     stats: [
@@ -258,7 +258,7 @@ const fr: Content = {
     subtitle: 'Parlez-moi de votre besoin : je vous réponds sous 48 h avec une première estimation, sans engagement.',
     emailLabel: 'Écrivez-moi :',
     cta: 'Envoyer un email',
-    area: "Basé en Charente-Maritime, j'interviens à La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort et alentours, et à distance partout en France.",
+    area: "J'interviens partout en France, à distance ou sur site. Basé en Charente-Maritime, je me déplace aussi chez vous à La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort et alentours.",
   },
   ai: {
     title: 'Agents IA & automatisation',
@@ -329,11 +329,11 @@ const en: Content = {
   nav: { approach: 'Approach', services: 'Services', ai: 'AI', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
     hello: "Hello, I'm Bilal, freelance developer",
-    badge: 'Available in Charente-Maritime and remotely',
+    badge: 'Available across France, remotely or on site',
     title: 'I build applications that are',
     highlight: 'reliable, tested and tailor-made.',
     subtitle:
-      'A full-stack developer for 6 years based in Charente-Maritime, France, I help companies and independents go from idea to production: web, mobile and desktop applications, showcase websites, AI agents and automation, consulting and technical expertise.',
+      'A full-stack developer for 6 years, based in Charente-Maritime, I help companies across France and independents go from idea to production: web, mobile and desktop applications, showcase websites, AI agents and automation, consulting and technical expertise.',
     ctaPrimary: "Let's talk about your project",
     ctaSecondary: 'See my work',
     stats: [
@@ -515,7 +515,7 @@ const en: Content = {
     subtitle: "Tell me about your needs: I'll get back to you within 48 hours with a first estimate, no strings attached.",
     emailLabel: 'Write to me:',
     cta: 'Send an email',
-    area: 'Based in Charente-Maritime, France, I work on site in La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort and nearby, and remotely anywhere.',
+    area: 'I work with clients anywhere in France and abroad, remotely or on site. Based in Charente-Maritime, I can also meet you in person in La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort and nearby.',
   },
   ai: {
     title: 'AI agents & automation',

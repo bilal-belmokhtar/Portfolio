@@ -7,17 +7,17 @@ import { INDEXED_PAGES, LANGS, pathFor, type PageId } from './routes'
 
 const SEO: Record<Lang, { title: string; description: string; jobTitle: string; locale: string; imageAlt: string }> = {
   fr: {
-    title: 'Développeur freelance La Rochelle, Charente-Maritime : web, mobile & IA | Bilal Belmokhtar',
+    title: 'Développeur freelance en France et à La Rochelle : web, mobile & IA | Bilal Belmokhtar',
     description:
-      "Développeur freelance à La Rochelle, Périgny, Aytré, Châtelaillon et Rochefort : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 48 h.",
+      "Développeur freelance partout en France, à distance ou sur site depuis La Rochelle : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 48 h.",
     jobTitle: 'Développeur full-stack freelance',
     locale: 'fr_FR',
     imageAlt: 'Bilal Belmokhtar, développeur freelance : applications web, mobile, desktop et IA',
   },
   en: {
-    title: 'Freelance developer in La Rochelle, France: web, mobile & AI | Bilal Belmokhtar',
+    title: 'Freelance developer in France (La Rochelle): web, mobile & AI | Bilal Belmokhtar',
     description:
-      'Freelance developer in La Rochelle and Rochefort (Charente-Maritime, France) and remote: web and mobile apps, websites, AI agents and automation. Quote within 48 hours.',
+      'Freelance developer working across France and remotely, based near La Rochelle: web and mobile apps, websites, AI agents and automation. Quote within 48 hours.',
     jobTitle: 'Freelance full-stack developer',
     locale: 'en_US',
     imageAlt: 'Bilal Belmokhtar, freelance developer: web, mobile, desktop and AI applications',
@@ -76,9 +76,9 @@ function structuredData(lang: Lang) {
         image: absolute(`${pathFor('fr', 'home')}og-image.png`),
         founder: { '@id': `${root}#person` },
         areaServed: [
+          { '@type': 'Country', name: 'France' },
           { '@type': 'AdministrativeArea', name: profile.region },
           ...profile.cities.map((name) => ({ '@type': 'City', name })),
-          { '@type': 'Country', name: 'France' },
         ],
         address: { '@type': 'PostalAddress', addressRegion: profile.region, addressCountry: 'FR' },
         knowsAbout: [
