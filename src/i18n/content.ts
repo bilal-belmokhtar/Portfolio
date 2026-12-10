@@ -35,6 +35,16 @@ export interface Pillar {
   description: string
 }
 
+export interface PriceOffer {
+  icon: string
+  title: string
+  // Clé du prix « à partir de » dans profile.prices ; absent = sur devis
+  price?: 'small' | 'showcase' | 'shop'
+  description: string
+  points: string[]
+  featured?: boolean
+}
+
 export interface Content {
   nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; write: string; backToTop: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
@@ -54,10 +64,10 @@ export interface Content {
   pricing: {
     title: string
     subtitle: string
-    rangeLabel: string
-    unit: string
-    scaleLow: string
-    scaleHigh: string
+    from: string
+    onQuote: string
+    popular: string
+    offers: PriceOffer[]
     factorsTitle: string
     factors: string[]
     includedTitle: string
@@ -326,11 +336,40 @@ const fr: Content = {
   },
   pricing: {
     title: 'Tarifs',
-    subtitle: 'Un prix juste pour l\'ensemble de la prestation, adapté à l\'ampleur de votre demande et toujours annoncé avant de commencer.',
-    rangeLabel: 'Prix de la prestation complète',
-    unit: '',
-    scaleLow: 'Demande simple',
-    scaleHigh: 'Projet complexe',
+    subtitle: 'Des prix clairs et adaptés aux petites structures : un prix global pour l\'ensemble de la prestation, toujours annoncé avant de commencer.',
+    from: 'À partir de',
+    onQuote: 'Sur devis',
+    popular: 'Le plus demandé',
+    offers: [
+      {
+        icon: 'zap',
+        title: 'Petite intervention',
+        price: 'small',
+        description: 'Une correction ou une évolution ponctuelle sur un site ou un outil existant.',
+        points: ['Correction de bug', 'Mise à jour de contenu', 'Petit ajustement de design'],
+      },
+      {
+        icon: 'sparkles',
+        title: 'Site vitrine',
+        price: 'showcase',
+        description: 'Un site professionnel pour présenter votre activité et être trouvé sur Google.',
+        points: ["Jusqu'à 5 pages", 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales'],
+        featured: true,
+      },
+      {
+        icon: 'cart',
+        title: 'Boutique en ligne',
+        price: 'shop',
+        description: 'Vendre vos produits ou prendre des réservations en ligne, simplement.',
+        points: ['Catalogue produits', 'Paiement sécurisé', 'Gestion des commandes et des stocks', 'Click & collect ou réservation'],
+      },
+      {
+        icon: 'bot',
+        title: 'Application, agent IA & automatisation',
+        description: 'Un outil sur mesure, une application web ou mobile, ou un agent IA intégré à vos outils.',
+        points: ['Étude de votre besoin', 'Chiffrage détaillé et gratuit', 'Livraison par étapes'],
+      },
+    ],
     factorsTitle: 'Ce qui fait varier le prix',
     factors: [
       'L\'ampleur et la complexité technique du projet',
@@ -605,11 +644,40 @@ const en: Content = {
   },
   pricing: {
     title: 'Pricing',
-    subtitle: 'A fair price for the whole job, matched to the scope of your request and always agreed before any work starts.',
-    rangeLabel: 'Price for the whole job',
-    unit: '',
-    scaleLow: 'Simple request',
-    scaleHigh: 'Complex project',
+    subtitle: 'Clear prices suited to small businesses: one all-in price for the whole job, always agreed before any work starts.',
+    from: 'From',
+    onQuote: 'Custom quote',
+    popular: 'Most popular',
+    offers: [
+      {
+        icon: 'zap',
+        title: 'Small job',
+        price: 'small',
+        description: 'A one-off fix or improvement to an existing website or tool.',
+        points: ['Bug fix', 'Content update', 'Small design adjustment'],
+      },
+      {
+        icon: 'sparkles',
+        title: 'Showcase website',
+        price: 'showcase',
+        description: 'A professional website to present your business and get found on Google.',
+        points: ['Up to 5 pages', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice'],
+        featured: true,
+      },
+      {
+        icon: 'cart',
+        title: 'Online store',
+        price: 'shop',
+        description: 'Sell your products or take bookings online, simply.',
+        points: ['Product catalog', 'Secure payment', 'Order and stock management', 'Click & collect or booking'],
+      },
+      {
+        icon: 'bot',
+        title: 'Application, AI agent & automation',
+        description: 'A custom tool, a web or mobile app, or an AI agent built into your tools.',
+        points: ['Needs analysis', 'Free, detailed estimate', 'Delivered in stages'],
+      },
+    ],
     factorsTitle: 'What the price depends on',
     factors: [
       'The scope and technical complexity of the project',
