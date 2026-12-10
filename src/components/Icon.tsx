@@ -21,5 +21,5 @@ const icons: Record<string, LucideIcon> = {
 
 export default function Icon({ name, size = 24 }: { name: string; size?: number }) {
   const Cmp = icons[name] ?? Sparkles
-  return <Cmp size={size} strokeWidth={1.6} aria-hidden="true" />
+  return <Cmp size={size} strokeWidth={1.25} aria-hidden="true" />
 }

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
+import { Hanko } from './Zen'
 
 export default function Header() {
   const { lang, t, toggle } = useLanguage()
@@ -31,11 +32,13 @@ export default function Header() {
       <header className="header">
         <div className="container header-inner">
           <a href="#top" className="logo" onClick={close}>
-            {profile.name}
+            <Hanko size={32} />
+            <span className="logo-text">{profile.name}</span>
           </a>
           <nav id="main-nav" className={`nav ${open ? 'nav-open' : ''}`} aria-label="Navigation">
-            {links.map((l) => (
+            {links.map((l, i) => (
               <a key={l.href} href={l.href} onClick={close}>
+                <span className="nav-index">0{i + 1}</span>
                 {l.label}
               </a>
             ))}
@@ -54,7 +57,6 @@ export default function Header() {
               aria-controls="main-nav"
               aria-label={t.nav.menu}
             >
-              <span />
               <span />
               <span />
             </button>

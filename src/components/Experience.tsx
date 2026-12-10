@@ -7,7 +7,7 @@ export default function Experience() {
   return (
     <section className="section" id="experience">
       <div className="container">
-        <SectionHeading title={t.experience.title} subtitle={t.experience.subtitle} />
+        <SectionHeading index="04" title={t.experience.title} subtitle={t.experience.subtitle} />
         <div className="experience-layout">
           <ol className="timeline">
             {t.experience.items.map((e) => (

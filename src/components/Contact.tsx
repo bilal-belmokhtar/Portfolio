@@ -1,6 +1,8 @@
+import { ArrowRight } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
-import { DoodleRocket } from './Doodles'
+import SectionHeading from './SectionHeading'
+import { Enso } from './Zen'
 
 export default function Contact() {
   const { t } = useLanguage()
@@ -8,14 +10,16 @@ export default function Contact() {
     <section className="section" id="contact">
       <div className="container contact">
         <div className="contact-text">
-          <h2 className="script-title">{t.contact.title}</h2>
+          <SectionHeading index="05" title={t.contact.title} />
           <p>{t.contact.subtitle}</p>
-          <a className="btn btn-primary" href={`mailto:${profile.email}`}>{t.contact.cta}</a>
+          <a className="btn btn-primary" href={`mailto:${profile.email}`}>
+            {t.contact.cta} <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" />
+          </a>
           <p className="contact-email">
             {t.contact.emailLabel} <a href={`mailto:${profile.email}`}>{profile.email}</a>
           </p>
         </div>
-        <DoodleRocket className="contact-doodle" />
+        <Enso className="contact-enso" />
       </div>
     </section>
   )
