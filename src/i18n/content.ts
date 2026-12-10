@@ -258,7 +258,7 @@ const fr: Content = {
     subtitle: 'Parlez-moi de votre besoin : je vous réponds sous 48 h avec une première estimation, sans engagement.',
     emailLabel: 'Écrivez-moi :',
     cta: 'Envoyer un email',
-    area: "Basé en Charente-Maritime, j'interviens à La Rochelle, Rochefort, Saintes, Royan et alentours, et à distance partout en France.",
+    area: "Basé en Charente-Maritime, j'interviens à La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort et alentours, et à distance partout en France.",
   },
   ai: {
     title: 'Agents IA & automatisation',
@@ -515,7 +515,7 @@ const en: Content = {
     subtitle: "Tell me about your needs: I'll get back to you within 48 hours with a first estimate, no strings attached.",
     emailLabel: 'Write to me:',
     cta: 'Send an email',
-    area: 'Based in Charente-Maritime, France, I work on site in La Rochelle, Rochefort, Saintes, Royan and nearby, and remotely anywhere.',
+    area: 'Based in Charente-Maritime, France, I work on site in La Rochelle, Périgny, Aytré, Angoulins, Châtelaillon-Plage, Rochefort and nearby, and remotely anywhere.',
   },
   ai: {
     title: 'AI agents & automation',

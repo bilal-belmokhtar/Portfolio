@@ -7,17 +7,17 @@ import { INDEXED_PAGES, LANGS, pathFor, type PageId } from './routes'
 
 const SEO: Record<Lang, { title: string; description: string; jobTitle: string; locale: string; imageAlt: string }> = {
   fr: {
-    title: 'Développeur freelance Charente-Maritime : web, mobile & IA | Bilal Belmokhtar',
+    title: 'Développeur freelance La Rochelle, Charente-Maritime : web, mobile & IA | Bilal Belmokhtar',
     description:
-      "Développeur freelance en Charente-Maritime (La Rochelle, Rochefort, Saintes, Royan) : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 48 h.",
+      "Développeur freelance à La Rochelle, Périgny, Aytré, Châtelaillon et Rochefort : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 48 h.",
     jobTitle: 'Développeur full-stack freelance',
     locale: 'fr_FR',
     imageAlt: 'Bilal Belmokhtar, développeur freelance : applications web, mobile, desktop et IA',
   },
   en: {
-    title: 'Freelance developer in Charente-Maritime, France: web, mobile & AI | Bilal Belmokhtar',
+    title: 'Freelance developer in La Rochelle, France: web, mobile & AI | Bilal Belmokhtar',
     description:
-      'Freelance developer in Charente-Maritime, France, and remote: web and mobile apps, showcase websites, AI agents, token optimization and automation. Quote within 48 hours.',
+      'Freelance developer in La Rochelle and Rochefort (Charente-Maritime, France) and remote: web and mobile apps, websites, AI agents and automation. Quote within 48 hours.',
     jobTitle: 'Freelance full-stack developer',
     locale: 'en_US',
     imageAlt: 'Bilal Belmokhtar, freelance developer: web, mobile, desktop and AI applications',
