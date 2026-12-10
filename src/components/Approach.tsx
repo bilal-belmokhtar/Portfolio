@@ -30,6 +30,19 @@ export default function Approach() {
             ))}
           </div>
         </div>
+        <div className="process">
+          <h3 className="process-title">{t.approach.processTitle}</h3>
+          <p className="process-subtitle">{t.approach.processSubtitle}</p>
+          <ol className="process-steps">
+            {t.approach.process.map((s, i) => (
+              <li key={s.step}>
+                <span className="process-num">{String(i + 1).padStart(2, '0')}</span>
+                <strong>{s.step}</strong>
+                <p>{s.detail}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
       </div>
     </section>
   )
