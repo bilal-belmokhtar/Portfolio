@@ -6,8 +6,8 @@ export default function Services() {
   return (
     <section className="section" id="services">
       <div className="container">
-        <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
-        <div className="grid grid-services">
+        <SectionHeading title={t.services.title} subtitle={t.services.subtitle} swipe />
+        <div className="grid grid-services carousel">
           {t.services.items.map((s) => (
             <article key={s.title} className={`card${s.featured ? ' card-featured' : ''}`}>
               <div className="card-icon" aria-hidden="true">{s.icon}</div>

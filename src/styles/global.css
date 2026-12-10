@@ -484,38 +484,255 @@ h4 {
 }
 
 /* ---------- Responsive ---------- */
+.swipe-hint,
+.contact-fab,
+.nav-backdrop {
+  display: none;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+.menu-toggle span {
+  transition: transform 0.25s, opacity 0.2s;
+}
+
+.menu-toggle.is-open span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.menu-toggle.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.is-open span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
 @media (max-width: 860px) {
   .experience-layout {
     grid-template-columns: 1fr;
+    gap: 2.5rem;
   }
 
   .menu-toggle {
     display: flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lang-toggle {
+    min-height: 40px;
+    min-width: 44px;
   }
 
   .nav {
-    position: absolute;
+    position: fixed;
     top: 68px;
     left: 0;
     right: 0;
+    z-index: 11;
     flex-direction: column;
     gap: 0;
+    padding: 0.5rem 1.25rem 1.5rem;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
-    display: none;
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+    transform: translateY(-8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.2s, opacity 0.2s, visibility 0.2s;
   }
 
   .nav-open {
-    display: flex;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
   }
 
   .nav a {
-    padding: 1rem 1.25rem;
-    border-top: 1px solid var(--border);
+    padding: 1rem 0.25rem;
+    font-size: 1.1rem;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav .nav-contact {
+    margin-top: 1.25rem;
+    border: none;
+    text-align: center;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  }
+
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: 68px 0 0;
+    z-index: 9;
+    background: rgba(15, 23, 42, 0.4);
   }
 
   .logo-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
+  .hero {
+    padding: 2.25rem 0 2.75rem;
+  }
+
+  .hero h1 {
+    margin-top: 1rem;
+    font-size: 2.15rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+    margin: 1rem 0 1.5rem;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .hero-ctas .btn {
+    text-align: center;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .stats dt {
+    font-size: 1.5rem;
+  }
+
+  .stats dd {
+    font-size: 0.78rem;
+    line-height: 1.3;
+  }
+
+  .section {
+    padding: 3.25rem 0;
+  }
+
+  .section-heading {
+    margin-bottom: 1.5rem;
+  }
+
+  .section-heading p {
+    font-size: 0.98rem;
+  }
+
+  .swipe-hint {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary) !important;
+  }
+
+  .approach-intro {
+    margin-bottom: 2rem;
+  }
+
+  .approach-intro p {
+    font-size: 1rem;
+  }
+
+  .grid-pillars {
+    row-gap: 1.5rem;
+  }
+
+  /* Cartes en carrousel horizontal : on fait glisser au lieu de défiler 10 écrans. */
+  .carousel {
+    display: flex;
+    gap: 0.9rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: -1.25rem;
+    padding: 0.25rem 1.25rem 1rem;
+    scroll-padding-inline: 1.25rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .carousel::-webkit-scrollbar {
     display: none;
+  }
+
+  .carousel > * {
+    flex: 0 0 86%;
+    scroll-snap-align: start;
+  }
+
+  .card {
+    padding: 1.4rem;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+
+  .timeline li {
+    padding-bottom: 1.5rem;
+  }
+
+  .contact-card {
+    padding: 2.75rem 1.25rem;
+    border-radius: 20px;
+  }
+
+  .contact-card .btn {
+    display: block;
+  }
+
+  .contact-email {
+    font-size: 0.92rem;
+    word-break: break-word;
+  }
+
+  .footer {
+    padding-bottom: 5.5rem;
+  }
+
+  .contact-fab {
+    display: block;
+    position: fixed;
+    left: 50%;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+    z-index: 20;
+    padding: 0.9rem 1.6rem;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    background: linear-gradient(135deg, var(--primary), var(--primary-2));
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+    transform: translate(-50%, 160%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.25s, opacity 0.25s;
+  }
+
+  .contact-fab.is-visible {
+    transform: translate(-50%, 0);
+    opacity: 1;
+    pointer-events: auto;
   }
 }
 

@@ -6,8 +6,8 @@ export default function Projects() {
   return (
     <section className="section section-alt" id="projects">
       <div className="container">
-        <SectionHeading title={t.projects.title} subtitle={t.projects.subtitle} />
-        <div className="grid grid-projects">
+        <SectionHeading title={t.projects.title} subtitle={t.projects.subtitle} swipe />
+        <div className="grid grid-projects carousel">
           {t.projects.items.map((p) => (
             <article key={p.title} className="card project">
               <span className="project-type">{p.type}</span>

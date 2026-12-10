@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
 
@@ -10,28 +10,51 @@ export default function Header() {
     { href: '#services', label: t.nav.services },
     { href: '#projects', label: t.nav.projects },
     { href: '#experience', label: t.nav.experience },
-    { href: '#contact', label: t.nav.contact },
   ]
 
+  // Menu mobile : fermeture avec Échap et blocage du défilement de la page.
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
+    document.addEventListener('keydown', onKey)
+    document.body.classList.add('no-scroll')
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.body.classList.remove('no-scroll')
+    }
+  }, [open])
+
+  const close = () => setOpen(false)
+
   return (
+    <>
     <header className="header">
       <div className="container header-inner">
-        <a href="#top" className="logo" aria-label={profile.name}>
+        <a href="#top" className="logo" aria-label={profile.name} onClick={close}>
           <span className="logo-mark">{profile.initials}</span>
           <span className="logo-text">{profile.name}</span>
         </a>
-        <nav className={`nav ${open ? 'nav-open' : ''}`} aria-label="Navigation">
+        <nav id="main-nav" className={`nav ${open ? 'nav-open' : ''}`} aria-label="Navigation">
           {links.map((l) => (
-            <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
+            <a key={l.href} href={l.href} onClick={close}>
               {l.label}
             </a>
           ))}
+          <a href="#contact" className="nav-contact" onClick={close}>
+            {t.nav.contact}
+          </a>
         </nav>
         <div className="header-actions">
           <button className="lang-toggle" onClick={toggle} aria-label={lang === 'fr' ? 'Switch to English' : 'Passer en français'}>
             {lang === 'fr' ? 'EN' : 'FR'}
           </button>
-          <button className="menu-toggle" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-label="Menu">
+          <button
+            className={`menu-toggle ${open ? 'is-open' : ''}`}
+            onClick={() => setOpen((o) => !o)}
+            aria-expanded={open}
+            aria-controls="main-nav"
+            aria-label={t.nav.menu}
+          >
             <span />
             <span />
             <span />
@@ -39,5 +62,7 @@ export default function Header() {
         </div>
       </div>
     </header>
+    {open && <div className="nav-backdrop" onClick={close} aria-hidden="true" />}
+    </>
   )
 }
