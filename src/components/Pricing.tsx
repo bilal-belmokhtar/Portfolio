@@ -1,34 +1,46 @@
 import { ArrowRight } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
+import Icon from './Icon'
 import SectionHeading from './SectionHeading'
 
+const euros = (n: number, lang: string) => (lang === 'fr' ? `${n.toLocaleString('fr-FR')} €` : `€${n.toLocaleString('en-US')}`)
+
 export default function Pricing() {
-  const { t } = useLanguage()
+  const { lang, t } = useLanguage()
   const p = t.pricing
-  const { min, max } = profile.rates
   return (
     <section className="section section-alt" id="pricing">
       <div className="container">
         <SectionHeading index="04" title={p.title} subtitle={p.subtitle} />
-        <div className="pricing">
-          <div className="pricing-rate">
-            <p className="mono-label">{p.rangeLabel}</p>
-            <p className="pricing-amount">
-              {min} € <span className="pricing-dash">—</span> {max} €{p.unit && <span className="pricing-unit"> {p.unit}</span>}
-            </p>
-            <div className="pricing-scale" aria-hidden="true">
-              <span className="pricing-bar" />
-              <span className="pricing-scale-labels">
-                <span>{p.scaleLow}</span>
-                <span>{p.scaleHigh}</span>
+        <div className="price-grid">
+          {p.offers.map((o) => (
+            <article key={o.title} className={`price-card${o.featured ? ' is-featured' : ''}`}>
+              {o.featured && <span className="price-badge">{p.popular}</span>}
+              <span className="price-icon">
+                <Icon name={o.icon} size={22} />
               </span>
-            </div>
-            <a href="#contact" className="btn btn-primary">
-              {t.hero.ctaPrimary} <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" />
-            </a>
-            <p className="pricing-vat">{p.vat}</p>
-          </div>
+              <h3>{o.title}</h3>
+              <p className="price-amount">
+                {o.price ? (
+                  <>
+                    <span className="price-from">{p.from}</span>
+                    {euros(profile.prices[o.price], lang)}
+                  </>
+                ) : (
+                  p.onQuote
+                )}
+              </p>
+              <p className="price-desc">{o.description}</p>
+              <ul className="checklist">
+                {o.points.map((pt) => (
+                  <li key={pt}>{pt}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+        <div className="pricing-footer">
           <div className="pricing-details">
             <div>
               <h3>{p.factorsTitle}</h3>
@@ -46,6 +58,12 @@ export default function Pricing() {
                 ))}
               </ul>
             </div>
+          </div>
+          <div className="pricing-cta">
+            <a href="#contact" className="btn btn-primary">
+              {t.hero.ctaPrimary} <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" />
+            </a>
+            <p className="pricing-vat">{p.vat}</p>
           </div>
         </div>
       </div>

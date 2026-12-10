@@ -100,7 +100,7 @@ function structuredData(lang: Lang) {
           'Sites vitrines',
         ],
         availableLanguage: ['French', 'English'],
-        priceRange: `${profile.rates.min} € – ${profile.rates.max} €`,
+        priceRange: lang === 'fr' ? `À partir de ${profile.prices.small} €` : `From €${profile.prices.small}`,
         currenciesAccepted: 'EUR',
         telephone: profile.phoneIntl,
         ...(isReal(profile.email) ? { email: profile.email } : {}),
@@ -108,10 +108,23 @@ function structuredData(lang: Lang) {
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: t.services.title,
-          itemListElement: [...t.services.items, ...t.ai.items].map((s) => ({
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Service', name: s.title, description: s.description },
-          })),
+          itemListElement: [
+            ...t.pricing.offers
+              .filter((o) => o.price)
+              .map((o) => ({
+                '@type': 'Offer',
+                itemOffered: { '@type': 'Service', name: o.title, description: o.description },
+                priceSpecification: {
+                  '@type': 'PriceSpecification',
+                  minPrice: profile.prices[o.price!],
+                  priceCurrency: 'EUR',
+                },
+              })),
+            ...[...t.services.items, ...t.ai.items].map((s) => ({
+              '@type': 'Offer',
+              itemOffered: { '@type': 'Service', name: s.title, description: s.description },
+            })),
+          ],
         },
       },
       {
