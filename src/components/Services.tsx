@@ -1,0 +1,27 @@
+import { useLanguage } from '../i18n/LanguageContext'
+import SectionHeading from './SectionHeading'
+
+export default function Services() {
+  const { t } = useLanguage()
+  return (
+    <section className="section" id="services">
+      <div className="container">
+        <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
+        <div className="grid grid-services">
+          {t.services.items.map((s) => (
+            <article key={s.title} className="card">
+              <div className="card-icon" aria-hidden="true">{s.icon}</div>
+              <h3>{s.title}</h3>
+              <p>{s.description}</p>
+              <ul className="checklist">
+                {s.points.map((p) => (
+                  <li key={p}>{p}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
