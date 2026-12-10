@@ -1512,16 +1512,14 @@ h4 {
   }
 
   .contact-fab {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
     position: fixed;
     left: 50%;
     bottom: calc(1rem + env(safe-area-inset-bottom));
     z-index: 20;
-    border-radius: var(--radius);
-    background: var(--walnut);
-    border: 1px solid rgba(244, 240, 232, 0.35);
-    box-shadow: 0 10px 30px rgba(20, 12, 8, 0.35);
-    overflow: hidden;
+    width: min(calc(100% - 2rem), 24rem);
     transform: translate(-50%, 180%);
     opacity: 0;
     pointer-events: none;
@@ -1531,9 +1529,14 @@ h4 {
   .contact-fab a {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 0.45rem;
-    padding: 0.9rem 1.25rem;
+    padding: 0.9rem 0.6rem;
+    border-radius: var(--radius);
     color: var(--paper);
+    background: var(--walnut);
+    border: 1px solid rgba(244, 240, 232, 0.35);
+    box-shadow: 0 10px 30px rgba(20, 12, 8, 0.3);
     font-weight: 500;
     font-size: 0.9rem;
     text-decoration: none;
@@ -1541,7 +1544,9 @@ h4 {
   }
 
   .contact-fab a + a {
-    border-left: 1px solid rgba(244, 240, 232, 0.3);
+    color: var(--walnut);
+    background: var(--paper);
+    border-color: var(--walnut);
   }
 
   .contact-fab.is-visible {
