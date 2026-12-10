@@ -3,6 +3,7 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import App from './App'
 import { LanguageProvider } from './i18n/LanguageContext'
 import { matchPath, pathFor } from './routes'
+import { setupHashNav } from './hashNav'
 import '@fontsource/shippori-mincho/latin-500.css'
 import '@fontsource/shippori-mincho/latin-700.css'
 import '@fontsource/manrope/latin-300.css'
@@ -30,3 +31,5 @@ const root = document.getElementById('root')!
 // Les pages sont pré-générées au build : on « hydrate » le HTML existant.
 if (root.hasChildNodes()) hydrateRoot(root, app)
 else createRoot(root).render(app)
+
+setupHashNav()
