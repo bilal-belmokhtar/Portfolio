@@ -88,13 +88,12 @@ const fr: Record<LegalPageId, LegalPage> = {
         list: [
           'Lorsque vous m\'écrivez par email : votre nom, votre adresse email et les informations que vous choisissez de partager sur votre projet.',
           'Lors de votre visite : l\'hébergeur GitHub peut enregistrer des données techniques (adresse IP, navigateur) dans ses journaux de sécurité. Je n\'y ai pas accès.',
-          'Votre choix de langue (français ou anglais) est mémorisé dans votre navigateur (stockage local). Il ne quitte pas votre appareil et ne sert qu\'à afficher le site dans la bonne langue.',
         ],
       },
       {
         title: 'Ce que le site ne fait pas',
         list: [
-          'Aucun cookie, aucun traceur, aucun outil d\'analyse d\'audience.',
+          'Aucun cookie, aucun stockage dans votre navigateur, aucun traceur, aucun outil d\'analyse d\'audience.',
           'Aucun appel à des services tiers : les polices de caractères sont hébergées sur le site lui-même.',
           'Aucune revente ni cession de données.',
         ],
@@ -194,13 +193,12 @@ const en: Record<LegalPageId, LegalPage> = {
         list: [
           'When you email me: your name, your email address and whatever you choose to share about your project.',
           'When you visit: the host, GitHub, may record technical data (IP address, browser) in its security logs. I have no access to them.',
-          'Your language choice (French or English) is stored in your browser (local storage). It never leaves your device and is only used to display the site in the right language.',
         ],
       },
       {
         title: 'What this website does not do',
         list: [
-          'No cookies, no trackers, no analytics.',
+          'No cookies, no browser storage, no trackers, no analytics.',
           'No calls to third-party services: fonts are hosted on the site itself.',
           'No selling or sharing of data.',
         ],

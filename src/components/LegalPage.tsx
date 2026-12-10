@@ -1,8 +1,9 @@
-import { Fragment, useEffect } from 'react'
+import { Fragment } from 'react'
 import { ArrowLeft } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { legalContent, todoLabel, type LegalPageId } from '../i18n/legal'
 import { profile } from '../profile'
+import { pathFor } from '../routes'
 
 // Rend cliquables les URL et l'adresse email présentes dans un texte.
 function Linkify({ text }: { text: string }) {
@@ -34,17 +35,10 @@ export default function LegalPage({ page }: { page: LegalPageId }) {
   const { lang, t } = useLanguage()
   const c = legalContent[lang][page]
 
-  useEffect(() => {
-    document.title = `${c.title} — ${profile.name}`
-    return () => {
-      document.title = `${profile.name} — ${lang === 'fr' ? 'Développeur freelance' : 'Freelance developer'}`
-    }
-  }, [c.title, lang])
-
   return (
     <main className="legal">
       <div className="container legal-inner">
-        <a href="#top" className="legal-back">
+        <a href={pathFor(lang, 'home')} className="legal-back">
           <ArrowLeft size={16} strokeWidth={1.5} aria-hidden="true" /> {t.footer.back}
         </a>
         <h1>{c.title}</h1>

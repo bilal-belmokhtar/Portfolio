@@ -1,22 +1,24 @@
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
 import { Hanko } from './Zen'
+import { pathFor } from '../routes'
 
 export default function Footer() {
-  const { t } = useLanguage()
+  const { lang, t } = useLanguage()
+  const home = pathFor(lang, 'home')
   const nav = [
-    { href: '#approach', label: t.nav.approach },
-    { href: '#services', label: t.nav.services },
-    { href: '#pricing', label: t.nav.pricing },
-    { href: '#projects', label: t.nav.projects },
-    { href: '#experience', label: t.nav.experience },
-    { href: '#contact', label: t.nav.contact },
+    { href: `${home}#approach`, label: t.nav.approach },
+    { href: `${home}#services`, label: t.nav.services },
+    { href: `${home}#pricing`, label: t.nav.pricing },
+    { href: `${home}#projects`, label: t.nav.projects },
+    { href: `${home}#experience`, label: t.nav.experience },
+    { href: `${home}#contact`, label: t.nav.contact },
   ]
   const socials = [
     { label: 'LinkedIn', href: profile.links.linkedin },
     { label: 'GitHub', href: profile.links.github },
     { label: 'Malt', href: profile.links.malt },
-  ].filter((s) => s.href)
+  ].filter((s) => s.href && !s.href.endsWith('/in/'))
 
   return (
     <footer className="footer">
@@ -31,9 +33,9 @@ export default function Footer() {
                 © {new Date().getFullYear()} · {t.footer.rights}
               </p>
               <p className="footer-legal">
-                <a href="#/mentions-legales">{t.footer.legal}</a>
+                <a href={pathFor(lang, 'mentions-legales')}>{t.footer.legal}</a>
                 <span aria-hidden="true"> · </span>
-                <a href="#/confidentialite">{t.footer.privacy}</a>
+                <a href={pathFor(lang, 'confidentialite')}>{t.footer.privacy}</a>
               </p>
             </div>
           </div>

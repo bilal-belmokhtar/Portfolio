@@ -42,3 +42,14 @@ src/
 ### Nom de domaine personnalisé (optionnel)
 
 Ajoutez un fichier `public/CNAME` contenant votre domaine (ex. `www.mondomaine.fr`), puis configurez le DNS chez votre registrar (enregistrement `CNAME` vers `bilal-belmokhtar.github.io`). Seul le domaine est payant (~10 €/an).
+
+Pensez alors à mettre à jour :
+- `base` dans `vite.config.ts` : `'/'` au lieu de `'/Portfolio/'` ;
+- `siteOrigin` dans `src/profile.ts` : `'https://www.mondomaine.fr'`.
+
+## Référencement (SEO)
+
+- Au build, `scripts/prerender.mjs` génère le HTML complet de chaque page, en français (`/`) et en anglais (`/en/`), ainsi que `sitemap.xml`, `robots.txt` et la page `404.html`.
+- Les balises `<head>` (titre, description, liens de langue, aperçu réseaux sociaux, données structurées schema.org) sont définies dans `src/seo.ts`.
+- L'image d'aperçu des réseaux sociaux est `public/og-image.png` (1200 × 630).
+- Google Search Console : collez le code de vérification dans `googleSiteVerification` (`src/profile.ts`), puis soumettez `https://bilal-belmokhtar.github.io/Portfolio/sitemap.xml`.
