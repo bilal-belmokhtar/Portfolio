@@ -7,7 +7,7 @@ export const profile = {
   location: 'Charente-Maritime, France',
   // Zone d'intervention (référencement local)
   region: 'Charente-Maritime',
-  cities: ['La Rochelle', 'Rochefort', 'Saintes', 'Royan'],
+  cities: ['La Rochelle', 'Périgny', 'Aytré', 'Angoulins', 'Châtelaillon-Plage', 'Rochefort'],
   // Adresse publique du site (sans le chemin de base) : sert aux liens canoniques,
   // au sitemap et aux aperçus sur les réseaux sociaux.
   siteOrigin: 'https://bilal-belmokhtar.github.io',
