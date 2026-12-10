@@ -62,7 +62,7 @@ export interface Content {
 const fr: Content = {
   nav: { approach: 'Approche', services: 'Services', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
-    hello: 'Bonjour, je suis Bilal',
+    hello: 'Bonjour, je suis Bilal, développeur freelance',
     badge: 'Disponible pour de nouvelles missions',
     title: 'Je conçois des applications',
     highlight: 'fiables, testées et sur mesure.',
@@ -280,7 +280,7 @@ const fr: Content = {
 const en: Content = {
   nav: { approach: 'Approach', services: 'Services', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
-    hello: "Hello, I'm Bilal",
+    hello: "Hello, I'm Bilal, freelance developer",
     badge: 'Available for new projects',
     title: 'I build applications that are',
     highlight: 'reliable, tested and tailor-made.',

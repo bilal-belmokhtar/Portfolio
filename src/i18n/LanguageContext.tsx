@@ -1,31 +1,19 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useContext, type ReactNode } from 'react'
 import { content, type Content, type Lang } from './content'
+import type { PageId } from '../routes'
 
+// La langue et la page viennent de l'adresse (/ = français, /en/ = anglais) :
+// chaque version a sa propre URL, indexable par les moteurs de recherche.
 interface LanguageContextValue {
   lang: Lang
+  page: PageId
   t: Content
-  toggle: () => void
 }
 
 const LanguageContext = createContext<LanguageContextValue | null>(null)
 
-function initialLang(): Lang {
-  const saved = localStorage.getItem('lang')
-  if (saved === 'fr' || saved === 'en') return saved
-  return navigator.language.toLowerCase().startsWith('fr') ? 'fr' : 'en'
-}
-
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>(initialLang)
-
-  useEffect(() => {
-    localStorage.setItem('lang', lang)
-    document.documentElement.lang = lang
-  }, [lang])
-
-  const toggle = () => setLang((l) => (l === 'fr' ? 'en' : 'fr'))
-
-  return <LanguageContext.Provider value={{ lang, t: content[lang], toggle }}>{children}</LanguageContext.Provider>
+export function LanguageProvider({ lang, page, children }: { lang: Lang; page: PageId; children: ReactNode }) {
+  return <LanguageContext.Provider value={{ lang, page, t: content[lang] }}>{children}</LanguageContext.Provider>
 }
 
 export function useLanguage() {

@@ -2,16 +2,19 @@ import { useEffect, useState } from 'react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
 import { Hanko } from './Zen'
+import { pathFor } from '../routes'
 
 export default function Header() {
-  const { lang, t, toggle } = useLanguage()
+  const { lang, page, t } = useLanguage()
+  const home = pathFor(lang, 'home')
+  const other = lang === 'fr' ? 'en' : 'fr'
   const [open, setOpen] = useState(false)
   const links = [
-    { href: '#approach', label: t.nav.approach },
-    { href: '#services', label: t.nav.services },
-    { href: '#pricing', label: t.nav.pricing },
-    { href: '#projects', label: t.nav.projects },
-    { href: '#experience', label: t.nav.experience },
+    { href: `${home}#approach`, label: t.nav.approach },
+    { href: `${home}#services`, label: t.nav.services },
+    { href: `${home}#pricing`, label: t.nav.pricing },
+    { href: `${home}#projects`, label: t.nav.projects },
+    { href: `${home}#experience`, label: t.nav.experience },
   ]
 
   // Menu mobile : fermeture avec Échap et blocage du défilement de la page.
@@ -32,7 +35,7 @@ export default function Header() {
     <>
       <header className="header">
         <div className="container header-inner">
-          <a href="#top" className="logo" onClick={close}>
+          <a href={`${home}#top`} className="logo" onClick={close}>
             <Hanko size={32} />
             <span className="logo-text">{profile.name}</span>
           </a>
@@ -43,14 +46,20 @@ export default function Header() {
                 {l.label}
               </a>
             ))}
-            <a href="#contact" className="nav-contact" onClick={close}>
+            <a href={`${home}#contact`} className="nav-contact" onClick={close}>
               {t.nav.contact}
             </a>
           </nav>
           <div className="header-actions">
-            <button className="lang-toggle" onClick={toggle} aria-label={lang === 'fr' ? 'Switch to English' : 'Passer en français'}>
-              {lang === 'fr' ? 'EN' : 'FR'}
-            </button>
+            <a
+              className="lang-toggle"
+              href={pathFor(other, page)}
+              hrefLang={other}
+              lang={other}
+              aria-label={lang === 'fr' ? 'English version' : 'Version française'}
+            >
+              {other.toUpperCase()}
+            </a>
             <button
               className={`menu-toggle ${open ? 'is-open' : ''}`}
               onClick={() => setOpen((o) => !o)}

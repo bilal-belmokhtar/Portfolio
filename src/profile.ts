@@ -5,6 +5,11 @@ export const profile = {
   initials: 'BB',
   email: 'contact@example.com', // TODO : votre adresse pro
   location: 'France',
+  // Adresse publique du site (sans le chemin de base) : sert aux liens canoniques,
+  // au sitemap et aux aperçus sur les réseaux sociaux.
+  siteOrigin: 'https://bilal-belmokhtar.github.io',
+  // Code de vérification Google Search Console (balise meta « google-site-verification »).
+  googleSiteVerification: '', // TODO : à coller depuis Search Console
   // Informations légales de l'entreprise (mentions légales).
   // Laissez une valeur vide tant qu'elle n'est pas connue : elle s'affichera « à compléter ».
   legal: {
