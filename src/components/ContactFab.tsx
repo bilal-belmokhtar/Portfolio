@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Mail, Phone } from 'lucide-react'
 import { profile } from '../profile'
+import { mailHref } from '../mail'
 import { useLanguage } from '../i18n/LanguageContext'
 
-// Boutons « M'appeler » et « Me contacter » fixés en bas d'écran sur mobile, à portée de pouce.
+// Boutons « M'appeler » et « M'écrire » (nouveau message prérempli) fixés en bas d'écran sur mobile, à portée de pouce.
 // Il apparaît une fois l'accueil dépassé et disparaît quand la section Contact est visible.
 export default function ContactFab() {
   const { t } = useLanguage()
@@ -38,9 +39,9 @@ export default function ContactFab() {
         <Phone size={16} strokeWidth={2} aria-hidden="true" />
         {t.nav.call}
       </a>
-      <a href="#contact" tabIndex={visible ? 0 : -1}>
+      <a href={mailHref(t.contact.mailSubject, t.contact.mailBody)} tabIndex={visible ? 0 : -1}>
         <Mail size={16} strokeWidth={2} aria-hidden="true" />
-        {t.nav.cta}
+        {t.nav.write}
       </a>
     </div>
   )
