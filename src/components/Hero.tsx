@@ -26,7 +26,9 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero-art" aria-hidden="true">
-          <Enso />
+          <div className="wood-panel">
+            <Enso />
+          </div>
           <Hanko size={64} className="hero-hanko" />
         </div>
       </div>

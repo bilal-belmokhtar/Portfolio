@@ -6,7 +6,7 @@
    ========================================================= */
 :root {
   --paper: #f4f0e8;
-  --paper-alt: #ece6db;
+  --paper-alt: #ece2d3;
   --surface: #f9f6f0;
   --ink: #26241f;
   --muted: #6b665c;
@@ -15,6 +15,19 @@
   --sage: #7d8b75;
   --sage-soft: #dfe3d8;
   --vermilion: #b4472f;
+  --walnut: #5c3d2e;
+  --walnut-deep: #3b281e;
+  --walnut-light: #8a5d40;
+  --oak: #b98a5e;
+  --oak-soft: #e6d5bf;
+  /* Lattes de bois verticales (panneau ajouré façon Japandi) */
+  --slats:
+    repeating-linear-gradient(90deg, rgba(20, 12, 8, 0.38) 0 3px, transparent 3px 24px),
+    repeating-linear-gradient(91deg, rgba(255, 235, 210, 0.05) 0 1px, transparent 1px 6px),
+    linear-gradient(180deg, #6d4935 0%, #57392a 55%, #47301f 100%);
+  /* Veinage discret du bois clair */
+  --grain: repeating-linear-gradient(90deg, rgba(92, 61, 46, 0.03) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(90deg, rgba(92, 61, 46, 0.035) 0 2px, transparent 2px 23px);
   --radius: 4px;
   --serif: 'Shippori Mincho', 'Hiragino Mincho ProN', Georgia, serif;
   --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -154,14 +167,14 @@ h4 {
 
 .nav .nav-contact {
   padding: 0.5rem 1.1rem;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--walnut);
   border-radius: var(--radius);
-  color: var(--ink);
+  color: var(--walnut);
   transition: background 0.2s, color 0.2s;
 }
 
 .nav .nav-contact:hover {
-  background: var(--ink);
+  background: var(--walnut);
   color: var(--paper);
 }
 
@@ -227,13 +240,13 @@ h4 {
 }
 
 .btn-primary {
-  background: var(--ink);
+  background: var(--walnut);
   color: var(--paper);
-  border: 1px solid var(--ink);
+  border: 1px solid var(--walnut);
 }
 
 .btn-primary:hover {
-  background: #3a372f;
+  background: var(--walnut-deep);
   gap: 0.9rem;
 }
 
@@ -243,7 +256,7 @@ h4 {
 }
 
 .btn-ghost:hover {
-  border-color: var(--ink);
+  border-color: var(--walnut);
 }
 
 /* ---------- Hero ---------- */
@@ -276,7 +289,7 @@ h4 {
 .hero h1 em {
   font-style: normal;
   display: block;
-  color: var(--sage);
+  color: var(--walnut-light);
 }
 
 .lead {
@@ -296,8 +309,19 @@ h4 {
 .hero-art {
   position: relative;
   justify-self: center;
-  width: min(380px, 100%);
-  aspect-ratio: 1;
+  width: min(360px, 100%);
+  aspect-ratio: 3 / 4;
+}
+
+.wood-panel {
+  width: 100%;
+  height: 100%;
+  border-radius: 999px 999px var(--radius) var(--radius);
+  background: var(--slats);
+  box-shadow: inset 0 0 0 1px rgba(20, 12, 8, 0.25);
+  display: grid;
+  place-items: center;
+  padding: 16%;
 }
 
 .enso {
@@ -306,10 +330,14 @@ h4 {
   color: var(--ink);
 }
 
+.wood-panel .enso {
+  color: var(--paper);
+}
+
 .hero-hanko {
   position: absolute;
-  right: 8%;
-  bottom: 6%;
+  right: -22px;
+  bottom: 34px;
   transform: rotate(-4deg);
 }
 
@@ -330,6 +358,7 @@ h4 {
 }
 
 .stats dt {
+  color: var(--walnut);
   font-family: var(--serif);
   font-size: 2.4rem;
   font-weight: 500;
@@ -349,7 +378,7 @@ h4 {
 }
 
 .section-alt {
-  background: var(--paper-alt);
+  background: var(--grain), var(--paper-alt);
 }
 
 .section-heading {
@@ -423,7 +452,7 @@ h4 {
 }
 
 .card-icon {
-  color: var(--sage);
+  color: var(--walnut-light);
 }
 
 .card-num {
@@ -447,11 +476,11 @@ h4 {
 }
 
 .card-featured {
-  background: var(--sage-soft);
+  background: var(--grain), var(--oak-soft);
 }
 
 .card-featured:hover {
-  background: #d6dbcd;
+  background: var(--grain), #e0cdb3;
 }
 
 .card-featured .card-num {
@@ -549,7 +578,7 @@ h4 {
 
 .pillar-icon {
   flex: none;
-  color: var(--sage);
+  color: var(--walnut-light);
   padding-top: 0.2rem;
 }
 
@@ -580,6 +609,7 @@ h4 {
 
 .project-cover {
   position: relative;
+  background-image: var(--grain);
   aspect-ratio: 16 / 10;
   border-radius: var(--radius);
   display: grid;
@@ -689,7 +719,7 @@ h4 {
 }
 
 .timeline-company {
-  color: var(--sage);
+  color: var(--walnut-light);
   font-size: 0.9rem;
   font-weight: 500;
 }
@@ -759,15 +789,25 @@ h4 {
 .contact-enso {
   width: min(280px, 100%);
   justify-self: center;
-  color: var(--stone);
+  color: var(--oak);
   transform: rotate(140deg);
 }
 
 /* ---------- Footer ---------- */
 .footer {
-  background: var(--ink);
+  position: relative;
+  background: var(--grain), var(--walnut-deep);
   color: var(--paper);
   padding: 5rem 0 3rem;
+}
+
+/* Bandeau de lattes en haut du pied de page */
+.footer::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 14px;
+  background: var(--slats);
 }
 
 .footer-tagline {
@@ -792,7 +832,7 @@ h4 {
 }
 
 .footer-brand .hanko {
-  --paper: var(--ink);
+  --paper: var(--walnut-deep);
 }
 
 .footer-logo {
@@ -852,9 +892,32 @@ h4 {
     position: static;
   }
 
+  /* Sur mobile : un bandeau de lattes de noyer sous le texte */
   .hero-art {
-    display: none;
+    display: block;
+    width: 100%;
+    aspect-ratio: auto;
+    height: 150px;
+    margin-top: 0.5rem;
   }
+
+  .wood-panel {
+    border-radius: var(--radius);
+    padding: 0;
+  }
+
+  .wood-panel .enso {
+    width: 118px;
+    height: 118px;
+  }
+
+  .hero-hanko {
+    right: 14px;
+    bottom: -18px;
+    width: 46px;
+    height: 46px;
+  }
+
 
   .contact-enso {
     display: none;
@@ -915,7 +978,8 @@ h4 {
     text-align: center;
     font-family: var(--sans);
     font-size: 0.95rem;
-    background: var(--ink);
+    background: var(--walnut);
+    border-color: var(--walnut);
     color: var(--paper);
   }
 
@@ -966,21 +1030,6 @@ h4 {
     position: relative;
     overflow: hidden;
     padding: 3rem 0 2.5rem;
-  }
-
-  /* L'ensō reste présent sur mobile, discret, en filigrane */
-  .hero-art {
-    display: block;
-    position: absolute;
-    width: 220px;
-    right: -110px;
-    top: -60px;
-    opacity: 0.1;
-    pointer-events: none;
-  }
-
-  .hero-hanko {
-    display: none;
   }
 
   .hello {
@@ -1088,7 +1137,7 @@ h4 {
   }
 
   .grid-services .card-featured {
-    background: var(--sage-soft);
+    background: var(--grain), var(--oak-soft);
   }
 
   .grid-projects.carousel {
@@ -1136,7 +1185,7 @@ h4 {
     padding: 0.9rem 1.6rem;
     border-radius: var(--radius);
     color: var(--paper);
-    background: var(--ink);
+    background: var(--walnut);
     font-weight: 500;
     font-size: 0.9rem;
     text-decoration: none;
