@@ -352,10 +352,10 @@ const fr: Content = {
     offers: [
       {
         icon: 'zap',
-        title: 'Petite intervention',
+        title: 'Intervention ponctuelle / conseil',
         price: 'small',
-        description: 'Une correction ou une évolution ponctuelle sur un site ou un outil existant.',
-        points: ['Correction de bug', 'Mise à jour de contenu', 'Petit ajustement de design'],
+        description: 'Une correction, une évolution ou un conseil sur votre site, vos outils ou votre projet numérique.',
+        points: ['Correction de bug', 'Mise à jour de contenu ou de design', 'Conseil et avis technique'],
       },
       {
         icon: 'sparkles',
@@ -670,10 +670,10 @@ const en: Content = {
     offers: [
       {
         icon: 'zap',
-        title: 'Small job',
+        title: 'One-off job / advice',
         price: 'small',
-        description: 'A one-off fix or improvement to an existing website or tool.',
-        points: ['Bug fix', 'Content update', 'Small design adjustment'],
+        description: 'A fix, an improvement or advice on your website, your tools or your digital project.',
+        points: ['Bug fix', 'Content or design update', 'Technical advice and review'],
       },
       {
         icon: 'sparkles',
