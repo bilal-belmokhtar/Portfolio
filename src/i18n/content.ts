@@ -39,7 +39,7 @@ export interface Content {
   nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; write: string; backToTop: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
-  services: { title: string; subtitle: string; items: Service[] }
+  services: { title: string; subtitle: string; audienceTitle: string; audience: Pillar[]; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
   contact: { title: string; subtitle: string; emailLabel: string; phoneLabel: string; cta: string; call: string; area: string; mailSubject: string; mailBody: string }
@@ -72,10 +72,10 @@ const fr: Content = {
   hero: {
     hello: 'Bonjour, je suis Bilal, développeur freelance',
     badge: 'Disponible partout en France, à distance ou sur site',
-    title: 'Je conçois des applications',
-    highlight: 'fiables, testées et sur mesure.',
+    title: 'Sites vitrines, e‑commerce et applications',
+    highlight: 'pour les indépendants, TPE et PME.',
     subtitle:
-      "Développeur full-stack depuis 6 ans, basé en Charente-Maritime, j'accompagne partout en France entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, agents IA et automatisation, conseil et expertise technique.",
+      "Développeur full-stack depuis 6 ans, basé en Charente-Maritime, j'accompagne partout en France auto-entrepreneurs, artisans, commerçants, TPE et PME : création de site vitrine, boutique en ligne, applications web et mobile, agents IA et automatisation. Un site qui vous ressemble, visible sur Google, à un prix adapté aux petites structures.",
     ctaPrimary: 'Discutons de votre projet',
     ctaSecondary: 'Voir mes réalisations',
     stats: [
@@ -131,31 +131,52 @@ const fr: Content = {
   },
   services: {
     title: 'Services',
-    subtitle: 'Une offre complète pour donner vie à vos projets numériques.',
+    subtitle: 'Du premier site vitrine aux outils sur mesure : une offre pensée pour les indépendants, TPE et PME.',
+    audienceTitle: 'Pour qui ?',
+    audience: [
+      {
+        icon: 'user',
+        title: 'Auto-entrepreneurs & indépendants',
+        description: 'Lancer votre activité avec un site professionnel, rapide à mettre en ligne et facile à faire évoluer.',
+      },
+      {
+        icon: 'store',
+        title: 'TPE : artisans, commerçants, restaurants',
+        description: 'Être trouvé par les clients près de chez vous, présenter vos prestations, vendre en ligne.',
+      },
+      {
+        icon: 'building',
+        title: 'PME',
+        description: 'Moderniser vos outils, automatiser vos tâches répétitives et gagner du temps au quotidien.',
+      },
+    ],
     items: [
+      {
+        icon: 'sparkles',
+        title: 'Sites vitrines',
+        description:
+          'Un site professionnel qui présente votre activité, rassure vos clients et vous fait trouver sur Google.',
+        points: ['Design à votre image', 'Référencement local et SEO', 'Adapté au mobile', 'Hébergement à coût réduit'],
+      },
+      {
+        icon: 'cart',
+        title: 'Boutiques en ligne (e‑commerce)',
+        description:
+          'Vendez vos produits ou réservez vos prestations en ligne : catalogue, paiement sécurisé et gestion simple des commandes.',
+        points: ['Paiement sécurisé (Stripe, PayPal…)', 'Gestion des produits et des stocks', 'Click & collect, réservation en ligne'],
+      },
       {
         icon: 'globe',
         title: 'Applications web',
-        description: 'Applications métier, plateformes communautaires, tableaux de bord et API REST robustes.',
+        description: 'Outils de gestion, espaces clients, tableaux de bord et API robustes, adaptés à votre façon de travailler.',
         points: ['Vue.js / React', 'Spring Boot, FastAPI, Node.js', 'Authentification & sécurité'],
       },
       {
         icon: 'smartphone',
-        title: 'Applications mobiles',
-        description: 'Applications installables sur smartphone, utilisables hors-ligne, sans passer par les stores.',
-        points: ['Progressive Web Apps (PWA)', 'Interface responsive', 'Mode hors-ligne'],
-      },
-      {
-        icon: 'monitor',
-        title: 'Applications desktop',
-        description: 'Logiciels Windows, macOS et Linux livrés en un exécutable : rien à installer pour vos utilisateurs.',
-        points: ['Java embarqué (jpackage)', 'Python (NiceGUI / pywebview)', 'Données conservées sur le poste'],
-      },
-      {
-        icon: 'sparkles',
-        title: 'Sites vitrines',
-        description: 'Des sites rapides et bien référencés pour présenter votre activité.',
-        points: ['Design soigné', 'SEO optimisé', 'Hébergement à coût réduit'],
+        title: 'Applications mobiles & desktop',
+        description:
+          'Applications installables sur smartphone, utilisables hors-ligne, et logiciels Windows, macOS et Linux livrés en un seul fichier.',
+        points: ['Progressive Web Apps (PWA)', 'Mode hors-ligne', 'Logiciels prêts à l\'emploi'],
       },
       {
         icon: 'bot',
@@ -334,10 +355,10 @@ const en: Content = {
   hero: {
     hello: "Hello, I'm Bilal, freelance developer",
     badge: 'Available across France, remotely or on site',
-    title: 'I build applications that are',
-    highlight: 'reliable, tested and tailor-made.',
+    title: 'Websites, online stores and applications',
+    highlight: 'for freelancers and small businesses.',
     subtitle:
-      'A full-stack developer for 6 years, based in Charente-Maritime, I help companies across France and independents go from idea to production: web, mobile and desktop applications, showcase websites, AI agents and automation, consulting and technical expertise.',
+      'A full-stack developer for 6 years, based in Charente-Maritime, France, I help freelancers, craftspeople, shops and small to medium businesses: showcase websites, online stores, web and mobile apps, AI agents and automation. A website that fits you, found on Google, at a price suited to small businesses.',
     ctaPrimary: "Let's talk about your project",
     ctaSecondary: 'See my work',
     stats: [
@@ -393,31 +414,49 @@ const en: Content = {
   },
   services: {
     title: 'Services',
-    subtitle: 'A complete offer to bring your digital projects to life.',
+    subtitle: 'From a first showcase website to custom tools: an offer designed for freelancers and small businesses.',
+    audienceTitle: 'Who is it for?',
+    audience: [
+      {
+        icon: 'user',
+        title: 'Freelancers & sole traders',
+        description: 'Launch your business with a professional website, quick to put online and easy to grow.',
+      },
+      {
+        icon: 'store',
+        title: 'Small businesses: crafts, shops, restaurants',
+        description: 'Get found by local customers, present your services, sell online.',
+      },
+      {
+        icon: 'building',
+        title: 'SMEs',
+        description: 'Modernize your tools, automate repetitive tasks and save time every day.',
+      },
+    ],
     items: [
+      {
+        icon: 'sparkles',
+        title: 'Showcase websites',
+        description: 'A professional website that presents your business, reassures your customers and gets you found on Google.',
+        points: ['Design that reflects you', 'Local SEO', 'Mobile-friendly', 'Low-cost hosting'],
+      },
+      {
+        icon: 'cart',
+        title: 'Online stores (e‑commerce)',
+        description: 'Sell your products or take bookings online: catalog, secure payment and simple order management.',
+        points: ['Secure payment (Stripe, PayPal…)', 'Product and stock management', 'Click & collect, online booking'],
+      },
       {
         icon: 'globe',
         title: 'Web applications',
-        description: 'Business apps, community platforms, dashboards and robust REST APIs.',
+        description: 'Management tools, customer portals, dashboards and robust APIs, built around the way you work.',
         points: ['Vue.js / React', 'Spring Boot, FastAPI, Node.js', 'Authentication & security'],
       },
       {
         icon: 'smartphone',
-        title: 'Mobile applications',
-        description: 'Apps your users install on their phone and use offline, without going through the stores.',
-        points: ['Progressive Web Apps (PWA)', 'Responsive interface', 'Offline support'],
-      },
-      {
-        icon: 'monitor',
-        title: 'Desktop applications',
-        description: 'Windows, macOS and Linux software shipped as a single executable: nothing for your users to install.',
-        points: ['Bundled Java runtime (jpackage)', 'Python (NiceGUI / pywebview)', 'Data stays on the machine'],
-      },
-      {
-        icon: 'sparkles',
-        title: 'Showcase websites',
-        description: 'Fast, well-ranked websites to present your business.',
-        points: ['Polished design', 'SEO-optimized', 'Low-cost hosting'],
+        title: 'Mobile & desktop applications',
+        description: 'Apps installed on smartphones that work offline, and Windows, macOS and Linux software shipped as a single file.',
+        points: ['Progressive Web Apps (PWA)', 'Offline support', 'Ready-to-use software'],
       },
       {
         icon: 'bot',

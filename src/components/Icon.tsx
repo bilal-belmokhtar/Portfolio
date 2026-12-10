@@ -1,4 +1,4 @@
-import { Blocks, Bot, Coins, Compass, Gamepad2, Globe, Handshake, Layers, Monitor, Palette, PiggyBank, Search, ShieldCheck, Smartphone, Sparkles, Target, Trees, Workflow, Zap, type LucideIcon } from 'lucide-react'
+import { Blocks, Bot, Building2, ShoppingCart, Store, User, Coins, Compass, Gamepad2, Globe, Handshake, Layers, Monitor, Palette, PiggyBank, Search, ShieldCheck, Smartphone, Sparkles, Target, Trees, Workflow, Zap, type LucideIcon } from 'lucide-react'
 
 const icons: Record<string, LucideIcon> = {
   palette: Palette,
@@ -19,6 +19,10 @@ const icons: Record<string, LucideIcon> = {
   trees: Trees,
   gamepad: Gamepad2,
   piggy: PiggyBank,
+  user: User,
+  store: Store,
+  building: Building2,
+  cart: ShoppingCart,
   layers: Layers,
 }
 

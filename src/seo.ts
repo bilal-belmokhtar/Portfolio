@@ -7,20 +7,20 @@ import { INDEXED_PAGES, LANGS, pathFor, type PageId } from './routes'
 
 const SEO: Record<Lang, { title: string; description: string; jobTitle: string; locale: string; imageAlt: string }> = {
   fr: {
-    title: 'Développeur freelance en France et à La Rochelle : web, mobile & IA | Bilal Belmokhtar',
+    title: 'Création de site vitrine et e-commerce pour TPE/PME, freelance La Rochelle | Bilal Belmokhtar',
     description:
-      "Développeur freelance partout en France, à distance ou sur site depuis La Rochelle : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 24 h.",
+      "Développeur freelance pour auto-entrepreneurs, TPE et PME partout en France, basé à La Rochelle : création de sites vitrines, boutiques en ligne, applications web et mobile, agents IA. Devis sous 24 h.",
     jobTitle: 'Développeur full-stack freelance',
     locale: 'fr_FR',
-    imageAlt: 'Bilal Belmokhtar, développeur freelance : applications web, mobile, desktop et IA',
+    imageAlt: 'Bilal Belmokhtar, développeur freelance : sites vitrines, e-commerce et applications pour TPE et PME',
   },
   en: {
-    title: 'Freelance developer in France (La Rochelle): web, mobile & AI | Bilal Belmokhtar',
+    title: 'Websites & online stores for small businesses, freelance developer in France | Bilal Belmokhtar',
     description:
-      'Freelance developer working across France and remotely, based near La Rochelle: web and mobile apps, websites, AI agents and automation. Quote within 24 hours.',
+      'Freelance developer for freelancers and small businesses across France, based near La Rochelle: showcase websites, online stores, web and mobile apps, AI agents. Quote within 24 hours.',
     jobTitle: 'Freelance full-stack developer',
     locale: 'en_US',
-    imageAlt: 'Bilal Belmokhtar, freelance developer: web, mobile, desktop and AI applications',
+    imageAlt: 'Bilal Belmokhtar, freelance developer: websites, online stores and applications for small businesses',
   },
 }
 
@@ -81,7 +81,14 @@ function structuredData(lang: Lang) {
           ...profile.cities.map((name) => ({ '@type': 'City', name })),
         ],
         address: { '@type': 'PostalAddress', addressRegion: profile.region, addressCountry: 'FR' },
+        audience: {
+          '@type': 'BusinessAudience',
+          name: lang === 'fr' ? 'Auto-entrepreneurs, indépendants, TPE et PME' : 'Freelancers, small and medium businesses',
+        },
         knowsAbout: [
+          'Création de site vitrine',
+          'E-commerce',
+          'Boutique en ligne',
           'Agents IA',
           'AI agents',
           'Optimisation des tokens',
