@@ -36,7 +36,7 @@ export interface Pillar {
 }
 
 export interface Content {
-  nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; write: string; swipeHint: string; menu: string }
+  nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; write: string; backToTop: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
@@ -68,7 +68,7 @@ export interface Content {
 }
 
 const fr: Content = {
-  nav: { approach: 'Approche', services: 'Services', ai: 'IA', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', call: "M'appeler", write: "M'écrire", swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
+  nav: { approach: 'Approche', services: 'Services', ai: 'IA', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', call: "M'appeler", write: "M'écrire", backToTop: 'Revenir en haut', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
     hello: 'Bonjour, je suis Bilal, développeur freelance',
     badge: 'Disponible partout en France, à distance ou sur site',
@@ -330,7 +330,7 @@ const fr: Content = {
 }
 
 const en: Content = {
-  nav: { approach: 'Approach', services: 'Services', ai: 'AI', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', call: 'Call me', write: 'Email me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
+  nav: { approach: 'Approach', services: 'Services', ai: 'AI', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', call: 'Call me', write: 'Email me', backToTop: 'Back to top', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
     hello: "Hello, I'm Bilal, freelance developer",
     badge: 'Available across France, remotely or on site',
