@@ -34,7 +34,7 @@ export interface Pillar {
 }
 
 export interface Content {
-  nav: { approach: string; services: string; projects: string; experience: string; contact: string }
+  nav: { approach: string; services: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
   hero: { badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
@@ -45,7 +45,7 @@ export interface Content {
 }
 
 const fr: Content = {
-  nav: { approach: 'Approche', services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact' },
+  nav: { approach: 'Approche', services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
     badge: 'Disponible pour de nouvelles missions',
     title: 'Je conçois des applications',
@@ -231,7 +231,7 @@ const fr: Content = {
 }
 
 const en: Content = {
-  nav: { approach: 'Approach', services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact' },
+  nav: { approach: 'Approach', services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
     badge: 'Available for new projects',
     title: 'I build applications that are',
