@@ -135,6 +135,18 @@ const fr: Content = {
         highlights: ['Déploiement GitOps sur Kubernetes (ArgoCD)', 'Tests de bout en bout Playwright', 'Seuils de couverture bloquants en CI'],
         stack: ['Spring Boot 4', 'Java 21', 'PostgreSQL', 'Vue 3', 'Vuetify', 'ArgoCD'],
       },
+      {
+        title: "Socle d'applications",
+        type: 'Industrialisation',
+        description:
+          "Squelette prêt pour la production à partir duquel je démarre chaque projet : en une commande, on obtient une application qui compile, testée, documentée et déployable.",
+        highlights: [
+          'Authentification JWT, rôles, sécurité testée',
+          '200+ tests automatisés, CI/CD et analyse Sonar',
+          'Kubernetes dev/prod, secrets scellés',
+        ],
+        stack: ['Spring Boot', 'Vue 3', 'GitHub Actions', 'Kustomize', 'ArgoCD', 'SonarQube'],
+      },
     ],
   },
   experience: {
@@ -263,6 +275,18 @@ const en: Content = {
           'Personal budgeting: income, fixed and variable expenses, and a projection of the remaining budget over the coming months.',
         highlights: ['GitOps deployment on Kubernetes (ArgoCD)', 'Playwright end-to-end tests', 'Blocking coverage thresholds in CI'],
         stack: ['Spring Boot 4', 'Java 21', 'PostgreSQL', 'Vue 3', 'Vuetify', 'ArgoCD'],
+      },
+      {
+        title: 'Application foundation',
+        type: 'Industrialization',
+        description:
+          'A production-ready skeleton I start every project from: one command gives an application that compiles, is tested, documented and deployable.',
+        highlights: [
+          'JWT authentication, roles, tested security',
+          '200+ automated tests, CI/CD and Sonar analysis',
+          'Kubernetes dev/prod, sealed secrets',
+        ],
+        stack: ['Spring Boot', 'Vue 3', 'GitHub Actions', 'Kustomize', 'ArgoCD', 'SonarQube'],
       },
     ],
   },
