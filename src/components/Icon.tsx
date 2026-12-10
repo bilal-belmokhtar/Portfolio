@@ -1,0 +1,25 @@
+import { Blocks, Bot, Compass, Gamepad2, Globe, Handshake, Layers, Monitor, Palette, PiggyBank, Search, ShieldCheck, Smartphone, Sparkles, Trees, Zap, type LucideIcon } from 'lucide-react'
+
+const icons: Record<string, LucideIcon> = {
+  palette: Palette,
+  search: Search,
+  blocks: Blocks,
+  shield: ShieldCheck,
+  zap: Zap,
+  handshake: Handshake,
+  globe: Globe,
+  smartphone: Smartphone,
+  monitor: Monitor,
+  sparkles: Sparkles,
+  bot: Bot,
+  compass: Compass,
+  trees: Trees,
+  gamepad: Gamepad2,
+  piggy: PiggyBank,
+  layers: Layers,
+}
+
+export default function Icon({ name, size = 24 }: { name: string; size?: number }) {
+  const Cmp = icons[name] ?? Sparkles
+  return <Cmp size={size} strokeWidth={1.6} aria-hidden="true" />
+}
