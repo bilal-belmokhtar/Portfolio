@@ -12,11 +12,11 @@ export default function Projects() {
           {t.projects.items.map((p, i) => (
             <article key={p.title} className="project">
               <div className="project-cover" style={{ backgroundColor: p.cover }}>
+                <span className="project-cover-icon">
+                  <Icon name={p.icon} size={34} />
+                </span>
                 <span className="project-type">{p.type}</span>
                 <span className="project-num">{String(i + 1).padStart(2, '0')}</span>
-                <span className="project-cover-icon">
-                  <Icon name={p.icon} size={56} />
-                </span>
               </div>
               <div className="project-body">
                 <h3>{p.title}</h3>
