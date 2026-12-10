@@ -26,8 +26,8 @@ export const profile = {
     phone: '06 51 82 61 79',
     mediator: '', // TODO : nom et site du médiateur de la consommation choisi
   },
-  // Prix « à partir de » d'une prestation complète (en euros, TVA non applicable)
-  prices: { small: 15, showcase: 290, shop: 690 },
+  // Prix de lancement « à partir de » d'une prestation complète (en euros, TVA non applicable)
+  prices: { small: 15, showcase: 49, shop: 290 },
   links: {
     github: 'https://github.com/bilal-belmokhtar',
     linkedin: 'https://www.linkedin.com/in/', // TODO

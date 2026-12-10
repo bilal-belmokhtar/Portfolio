@@ -48,7 +48,7 @@ export interface PriceOffer {
 export interface Content {
   nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; write: string; backToTop: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
-  approach: { title: string; intro: string[]; items: Pillar[] }
+  approach: { title: string; intro: string[]; items: Pillar[]; processTitle: string; processSubtitle: string; process: { step: string; detail: string }[] }
   services: { title: string; subtitle: string; audienceTitle: string; audience: Pillar[]; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
@@ -85,7 +85,7 @@ const fr: Content = {
     title: 'Sites vitrines, e‑commerce et applications',
     highlight: 'pour les indépendants, TPE et PME.',
     subtitle:
-      "Développeur full-stack depuis 6 ans, basé en Charente-Maritime, j'accompagne partout en France auto-entrepreneurs, artisans, commerçants, TPE et PME : création de site vitrine, boutique en ligne, applications web et mobile, agents IA et automatisation. Un site qui vous ressemble, visible sur Google, à un prix adapté aux petites structures.",
+      "Développeur full-stack depuis 6 ans, basé en Charente-Maritime, j'accompagne partout en France auto-entrepreneurs, artisans, commerçants, TPE et PME : création de site vitrine, boutique en ligne, applications web et mobile, agents IA et automatisation. Un accompagnement complet, de la maquette à la mise en ligne, à un prix adapté aux petites structures.",
     ctaPrimary: 'Discutons de votre projet',
     ctaSecondary: 'Voir mes réalisations',
     stats: [
@@ -137,6 +137,15 @@ const fr: Content = {
         description:
           'Un interlocuteur unique et réactif, avec une réponse sous 24 h, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
       },
+    ],
+    processTitle: 'Un accompagnement complet, de la maquette à la livraison',
+    processSubtitle: "Vous n'avez rien à gérer seul : je vous guide à chaque étape, avec un seul interlocuteur du premier appel à la mise en ligne, et après.",
+    process: [
+      { step: 'Échange', detail: 'Un premier appel gratuit pour comprendre votre activité, vos clients et vos objectifs.' },
+      { step: 'Maquette', detail: 'Une maquette de votre site à valider ensemble avant la moindre ligne de code.' },
+      { step: 'Réalisation', detail: 'Développement avec des points réguliers : vous voyez votre site avancer.' },
+      { step: 'Mise en ligne', detail: 'Nom de domaine, hébergement, référencement Google : je m\'occupe de tout.' },
+      { step: 'Suivi', detail: 'Prise en main, ajustements et conseils après la livraison.' },
     ],
   },
   services: {
@@ -336,7 +345,7 @@ const fr: Content = {
   },
   pricing: {
     title: 'Tarifs',
-    subtitle: 'Des prix clairs et adaptés aux petites structures : un prix global pour l\'ensemble de la prestation, toujours annoncé avant de commencer.',
+    subtitle: 'Des tarifs de lancement, clairs et adaptés aux petites structures : un prix global pour l\'ensemble de la prestation, de la maquette à la mise en ligne, toujours annoncé avant de commencer.',
     from: 'À partir de',
     onQuote: 'Sur devis',
     popular: 'Le plus demandé',
@@ -353,7 +362,7 @@ const fr: Content = {
         title: 'Site vitrine',
         price: 'showcase',
         description: 'Un site professionnel pour présenter votre activité et être trouvé sur Google.',
-        points: ["Jusqu'à 5 pages", 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales'],
+        points: ["Jusqu'à 5 pages", 'Maquette validée avec vous', 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales'],
         featured: true,
       },
       {
@@ -379,6 +388,7 @@ const fr: Content = {
     ],
     includedTitle: 'Dans tous les cas',
     included: [
+      'Accompagnement complet, de la maquette à la mise en ligne',
       'Devis gratuit et détaillé sous 24 h',
       'Prix validé ensemble avant le moindre travail',
       'Un prix global et fixe : pas de facturation à l\'heure',
@@ -397,7 +407,7 @@ const en: Content = {
     title: 'Websites, online stores and applications',
     highlight: 'for freelancers and small businesses.',
     subtitle:
-      'A full-stack developer for 6 years, based in Charente-Maritime, France, I help freelancers, craftspeople, shops and small to medium businesses: showcase websites, online stores, web and mobile apps, AI agents and automation. A website that fits you, found on Google, at a price suited to small businesses.',
+      'A full-stack developer for 6 years, based in Charente-Maritime, France, I help freelancers, craftspeople, shops and small to medium businesses: showcase websites, online stores, web and mobile apps, AI agents and automation. End-to-end support, from mockup to launch, at a price suited to small businesses.',
     ctaPrimary: "Let's talk about your project",
     ctaSecondary: 'See my work',
     stats: [
@@ -449,6 +459,15 @@ const en: Content = {
         description:
           'A single, responsive point of contact, with a reply within 24 hours, who takes the time to understand your business and supports you over time.',
       },
+    ],
+    processTitle: 'End-to-end support, from mockup to delivery',
+    processSubtitle: 'You never have to figure it out alone: I guide you through every step, as your single point of contact from the first call to launch, and beyond.',
+    process: [
+      { step: 'Discovery', detail: 'A free first call to understand your business, your customers and your goals.' },
+      { step: 'Mockup', detail: 'A mockup of your website to approve together before any code is written.' },
+      { step: 'Build', detail: 'Development with regular check-ins: you see your website take shape.' },
+      { step: 'Launch', detail: 'Domain name, hosting, Google listing: I take care of everything.' },
+      { step: 'Follow-up', detail: 'Hand-over, adjustments and advice after delivery.' },
     ],
   },
   services: {
@@ -644,7 +663,7 @@ const en: Content = {
   },
   pricing: {
     title: 'Pricing',
-    subtitle: 'Clear prices suited to small businesses: one all-in price for the whole job, always agreed before any work starts.',
+    subtitle: 'Clear launch prices suited to small businesses: one all-in price for the whole job, from mockup to launch, always agreed before any work starts.',
     from: 'From',
     onQuote: 'Custom quote',
     popular: 'Most popular',
@@ -661,7 +680,7 @@ const en: Content = {
         title: 'Showcase website',
         price: 'showcase',
         description: 'A professional website to present your business and get found on Google.',
-        points: ['Up to 5 pages', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice'],
+        points: ['Up to 5 pages', 'Mockup approved with you', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice'],
         featured: true,
       },
       {
@@ -687,6 +706,7 @@ const en: Content = {
     ],
     includedTitle: 'Always included',
     included: [
+      'End-to-end support, from mockup to launch',
       'Free, detailed quote within 24 hours',
       'Price agreed together before any work starts',
       'One fixed, all-in price: no hourly billing',
