@@ -5,9 +5,9 @@ import SectionHeading from './SectionHeading'
 export default function Experience() {
   const { t } = useLanguage()
   return (
-    <section className="section" id="experience">
+    <section className="section section-alt" id="experience">
       <div className="container">
-        <SectionHeading index="04" title={t.experience.title} subtitle={t.experience.subtitle} />
+        <SectionHeading index="05" title={t.experience.title} subtitle={t.experience.subtitle} />
         <div className="experience-layout">
           <ol className="timeline">
             {t.experience.items.map((e) => (
