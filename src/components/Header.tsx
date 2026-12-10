@@ -9,6 +9,7 @@ export default function Header() {
   const links = [
     { href: '#approach', label: t.nav.approach },
     { href: '#services', label: t.nav.services },
+    { href: '#pricing', label: t.nav.pricing },
     { href: '#projects', label: t.nav.projects },
     { href: '#experience', label: t.nav.experience },
   ]

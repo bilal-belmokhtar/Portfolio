@@ -661,6 +661,192 @@ h4 {
   border-bottom: 1px solid var(--ink);
 }
 
+/* ---------- Tarifs ---------- */
+.pricing {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.pricing-rate {
+  padding: 2.4rem 2.2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.pricing-amount {
+  margin: 0.9rem 0 1.6rem;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--walnut);
+}
+
+.pricing-dash {
+  color: var(--stone);
+}
+
+.pricing-unit {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.pricing-scale {
+  display: block;
+  margin-bottom: 2rem;
+}
+
+.pricing-bar {
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--oak-soft), var(--oak) 55%, var(--walnut));
+}
+
+.pricing-scale-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.6rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.pricing-vat {
+  margin: 1.2rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.pricing-details {
+  display: grid;
+  gap: 2.4rem;
+  padding-top: 0.6rem;
+}
+
+.pricing-details h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.pricing-details .checklist {
+  font-size: 0.97rem;
+  gap: 0.7rem;
+}
+
+/* ---------- Pages légales ---------- */
+.legal {
+  padding: 4rem 0 6rem;
+}
+
+.legal-inner {
+  max-width: 760px;
+}
+
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  font-size: 0.9rem;
+  color: var(--walnut);
+  text-decoration: none;
+}
+
+.legal h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-top: 1.5rem;
+}
+
+.legal-updated {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin: 0.8rem 0 0;
+}
+
+.legal-intro {
+  margin: 2rem 0 0;
+  font-size: 1.02rem;
+}
+
+.legal-section {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-section h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.3rem;
+  margin-bottom: 0.9rem;
+}
+
+.legal-section p {
+  color: var(--muted);
+  margin: 0 0 0.8rem;
+}
+
+.legal-section .checklist {
+  color: var(--muted);
+  font-size: 0.95rem;
+  gap: 0.6rem;
+}
+
+.legal-section a {
+  color: var(--walnut);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.legal-rows {
+  margin: 0;
+  display: grid;
+}
+
+.legal-rows > div {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.legal-rows > div:first-child {
+  border-top: none;
+}
+
+.legal-rows dt {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  padding-top: 0.2rem;
+}
+
+.legal-rows dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.legal-todo {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--vermilion);
+  background: rgba(180, 71, 47, 0.08);
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius);
+}
+
 /* ---------- Parcours ---------- */
 .experience-layout {
   display: grid;
@@ -857,6 +1043,20 @@ h4 {
   display: none;
 }
 
+.footer-legal {
+  margin: 0.8rem 0 0;
+  font-size: 0.82rem;
+}
+
+.footer-legal a {
+  opacity: 0.8;
+  text-underline-offset: 3px;
+}
+
+.footer-legal a:hover {
+  opacity: 1;
+}
+
 /* ---------- Tablette ---------- */
 @media (max-width: 960px) {
   .approach-layout,
@@ -868,6 +1068,11 @@ h4 {
 
   .approach-intro {
     position: static;
+  }
+
+  .pricing {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
   }
 
   .contact-enso {
@@ -1171,6 +1376,30 @@ h4 {
     transform: translate(-50%, 0);
     opacity: 1;
     pointer-events: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .pricing-rate {
+    padding: 1.8rem 1.4rem;
+  }
+
+  .pricing-rate .btn {
+    width: 100%;
+  }
+
+  .legal {
+    padding: 2rem 0 4rem;
+  }
+
+  .legal-rows > div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  .footer-legal a {
+    display: inline-block;
+    padding: 0.5rem 0;
   }
 }
 

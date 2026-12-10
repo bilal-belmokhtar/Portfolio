@@ -5,6 +5,18 @@ export const profile = {
   initials: 'BB',
   email: 'contact@example.com', // TODO : votre adresse pro
   location: 'France',
+  // Informations légales de l'entreprise (mentions légales).
+  // Laissez une valeur vide tant qu'elle n'est pas connue : elle s'affichera « à compléter ».
+  legal: {
+    status: 'Entrepreneur individuel (EI), régime de la micro-entreprise',
+    statusEn: 'Sole proprietorship (French "micro-entreprise" scheme)',
+    siret: '', // TODO : n° SIRET reçu après l'immatriculation
+    address: '', // TODO : adresse professionnelle (ou de domiciliation)
+    phone: '', // TODO : numéro de téléphone professionnel
+    mediator: '', // TODO : nom et site du médiateur de la consommation choisi
+  },
+  // Tarifs horaires (en euros, TVA non applicable)
+  rates: { min: 15, max: 50 },
   links: {
     github: 'https://github.com/bilal-belmokhtar',
     linkedin: 'https://www.linkedin.com/in/', // TODO

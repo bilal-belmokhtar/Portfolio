@@ -36,18 +36,31 @@ export interface Pillar {
 }
 
 export interface Content {
-  nav: { approach: string; services: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
+  nav: { approach: string; services: string; pricing: string; projects: string; experience: string; contact: string; cta: string; swipeHint: string; menu: string }
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[] }
   services: { title: string; subtitle: string; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
   contact: { title: string; subtitle: string; emailLabel: string; cta: string }
-  footer: { rights: string; tagline: string; navTitle: string; followTitle: string }
+  pricing: {
+    title: string
+    subtitle: string
+    rangeLabel: string
+    unit: string
+    scaleLow: string
+    scaleHigh: string
+    factorsTitle: string
+    factors: string[]
+    includedTitle: string
+    included: string[]
+    vat: string
+  }
+  footer: { rights: string; tagline: string; navTitle: string; followTitle: string; legal: string; privacy: string; back: string }
 }
 
 const fr: Content = {
-  nav: { approach: 'Approche', services: 'Services', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
+  nav: { approach: 'Approche', services: 'Services', pricing: 'Tarifs', projects: 'Réalisations', experience: 'Parcours', contact: 'Contact', cta: 'Me contacter', swipeHint: 'Faites glisser pour voir la suite →', menu: 'Menu' },
   hero: {
     hello: 'Bonjour, je suis Bilal',
     badge: 'Disponible pour de nouvelles missions',
@@ -238,11 +251,34 @@ const fr: Content = {
     emailLabel: 'Écrivez-moi :',
     cta: 'Envoyer un email',
   },
-  footer: { rights: 'Tous droits réservés.', tagline: 'Construisons ensemble votre projet.', navTitle: 'Navigation', followTitle: 'Me suivre' },
+  pricing: {
+    title: 'Tarifs',
+    subtitle: 'Un tarif horaire juste, adapté à l\'ampleur de votre demande, et toujours annoncé avant de commencer.',
+    rangeLabel: 'Tarif horaire',
+    unit: '/ heure',
+    scaleLow: 'Demande simple',
+    scaleHigh: 'Projet complexe',
+    factorsTitle: 'Ce qui fait varier le tarif',
+    factors: [
+      'L\'ampleur et la complexité technique du projet',
+      'Le niveau d\'expertise requis (architecture, sécurité, agents IA…)',
+      'Les délais souhaités',
+      'Le suivi et la maintenance après livraison',
+    ],
+    includedTitle: 'Dans tous les cas',
+    included: [
+      'Devis gratuit et détaillé sous 48 h',
+      'Prix validé ensemble avant le moindre travail',
+      'Au temps passé ou au forfait, selon ce qui vous convient',
+      'Pas de frais cachés',
+    ],
+    vat: 'TVA non applicable, art. 293 B du CGI.',
+  },
+  footer: { rights: 'Tous droits réservés.', tagline: 'Construisons ensemble votre projet.', navTitle: 'Navigation', followTitle: 'Me suivre', legal: 'Mentions légales', privacy: 'Confidentialité', back: 'Retour à l\'accueil' },
 }
 
 const en: Content = {
-  nav: { approach: 'Approach', services: 'Services', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
+  nav: { approach: 'Approach', services: 'Services', pricing: 'Pricing', projects: 'Work', experience: 'Background', contact: 'Contact', cta: 'Contact me', swipeHint: 'Swipe to see more →', menu: 'Menu' },
   hero: {
     hello: "Hello, I'm Bilal",
     badge: 'Available for new projects',
@@ -432,7 +468,30 @@ const en: Content = {
     emailLabel: 'Write to me:',
     cta: 'Send an email',
   },
-  footer: { rights: 'All rights reserved.', tagline: "Let's build your project together.", navTitle: 'Navigation', followTitle: 'Follow me' },
+  pricing: {
+    title: 'Pricing',
+    subtitle: 'A fair hourly rate, matched to the scope of your request, and always agreed before any work starts.',
+    rangeLabel: 'Hourly rate',
+    unit: '/ hour',
+    scaleLow: 'Simple request',
+    scaleHigh: 'Complex project',
+    factorsTitle: 'What the rate depends on',
+    factors: [
+      'The scope and technical complexity of the project',
+      'The expertise required (architecture, security, AI agents…)',
+      'Your deadlines',
+      'Follow-up and maintenance after delivery',
+    ],
+    includedTitle: 'Always included',
+    included: [
+      'Free, detailed quote within 48 hours',
+      'Price agreed together before any work starts',
+      'Time-based or fixed price, whichever suits you',
+      'No hidden fees',
+    ],
+    vat: 'VAT not applicable, article 293 B of the French tax code.',
+  },
+  footer: { rights: 'All rights reserved.', tagline: "Let's build your project together.", navTitle: 'Navigation', followTitle: 'Follow me', legal: 'Legal notice', privacy: 'Privacy', back: 'Back to home' },
 }
 
 export const content: Record<Lang, Content> = { fr, en }

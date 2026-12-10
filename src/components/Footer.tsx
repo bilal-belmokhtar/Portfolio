@@ -7,6 +7,7 @@ export default function Footer() {
   const nav = [
     { href: '#approach', label: t.nav.approach },
     { href: '#services', label: t.nav.services },
+    { href: '#pricing', label: t.nav.pricing },
     { href: '#projects', label: t.nav.projects },
     { href: '#experience', label: t.nav.experience },
     { href: '#contact', label: t.nav.contact },
@@ -28,6 +29,11 @@ export default function Footer() {
               <p className="footer-logo">{profile.name}</p>
               <p className="footer-copy">
                 © {new Date().getFullYear()} · {t.footer.rights}
+              </p>
+              <p className="footer-legal">
+                <a href="#/mentions-legales">{t.footer.legal}</a>
+                <span aria-hidden="true"> · </span>
+                <a href="#/confidentialite">{t.footer.privacy}</a>
               </p>
             </div>
           </div>
