@@ -81,7 +81,7 @@ const fr: Content = {
     stats: [
       { value: '6+', label: "années d'expérience" },
       { value: '80 %', label: 'de couverture de tests minimum' },
-      { value: '48 h', label: 'pour vous répondre, au maximum' },
+      { value: '24 h', label: 'pour vous répondre, au maximum' },
     ],
   },
   approach: {
@@ -125,7 +125,7 @@ const fr: Content = {
         icon: 'handshake',
         title: 'Un accompagnement de proximité',
         description:
-          'Un interlocuteur unique et réactif, avec une réponse sous 48 h, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
+          'Un interlocuteur unique et réactif, avec une réponse sous 24 h, qui prend le temps de comprendre votre activité et vous accompagne dans la durée.',
       },
     ],
   },
@@ -255,7 +255,7 @@ const fr: Content = {
   },
   contact: {
     title: 'Un projet en tête ?',
-    subtitle: 'Parlez-moi de votre besoin, par téléphone ou par email : je vous réponds sous 48 h avec une première estimation, sans engagement.',
+    subtitle: 'Parlez-moi de votre besoin, par téléphone ou par email : je vous réponds sous 24 h avec une première estimation, sans engagement.',
     emailLabel: 'Écrivez-moi :',
     phoneLabel: 'Appelez-moi :',
     cta: 'Envoyer un email',
@@ -319,7 +319,7 @@ const fr: Content = {
     ],
     includedTitle: 'Dans tous les cas',
     included: [
-      'Devis gratuit et détaillé sous 48 h',
+      'Devis gratuit et détaillé sous 24 h',
       'Prix validé ensemble avant le moindre travail',
       'Un prix global et fixe : pas de facturation à l\'heure',
       'Pas de frais cachés',
@@ -343,7 +343,7 @@ const en: Content = {
     stats: [
       { value: '6+', label: 'years of experience' },
       { value: '80%', label: 'minimum test coverage' },
-      { value: '48h', label: 'maximum response time' },
+      { value: '24h', label: 'maximum response time' },
     ],
   },
   approach: {
@@ -387,7 +387,7 @@ const en: Content = {
         icon: 'handshake',
         title: 'Close, personal support',
         description:
-          'A single, responsive point of contact, with a reply within 48 hours, who takes the time to understand your business and supports you over time.',
+          'A single, responsive point of contact, with a reply within 24 hours, who takes the time to understand your business and supports you over time.',
       },
     ],
   },
@@ -516,7 +516,7 @@ const en: Content = {
   },
   contact: {
     title: 'Have a project in mind?',
-    subtitle: "Tell me about your needs, by phone or email: I'll get back to you within 48 hours with a first estimate, no strings attached.",
+    subtitle: "Tell me about your needs, by phone or email: I'll get back to you within 24 hours with a first estimate, no strings attached.",
     emailLabel: 'Write to me:',
     phoneLabel: 'Call me:',
     cta: 'Send an email',
@@ -580,7 +580,7 @@ const en: Content = {
     ],
     includedTitle: 'Always included',
     included: [
-      'Free, detailed quote within 48 hours',
+      'Free, detailed quote within 24 hours',
       'Price agreed together before any work starts',
       'One fixed, all-in price: no hourly billing',
       'No hidden fees',

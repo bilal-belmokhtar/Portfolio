@@ -9,7 +9,7 @@ const SEO: Record<Lang, { title: string; description: string; jobTitle: string; 
   fr: {
     title: 'Développeur freelance en France et à La Rochelle : web, mobile & IA | Bilal Belmokhtar',
     description:
-      "Développeur freelance partout en France, à distance ou sur site depuis La Rochelle : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 48 h.",
+      "Développeur freelance partout en France, à distance ou sur site depuis La Rochelle : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 24 h.",
     jobTitle: 'Développeur full-stack freelance',
     locale: 'fr_FR',
     imageAlt: 'Bilal Belmokhtar, développeur freelance : applications web, mobile, desktop et IA',
@@ -17,7 +17,7 @@ const SEO: Record<Lang, { title: string; description: string; jobTitle: string; 
   en: {
     title: 'Freelance developer in France (La Rochelle): web, mobile & AI | Bilal Belmokhtar',
     description:
-      'Freelance developer working across France and remotely, based near La Rochelle: web and mobile apps, websites, AI agents and automation. Quote within 48 hours.',
+      'Freelance developer working across France and remotely, based near La Rochelle: web and mobile apps, websites, AI agents and automation. Quote within 24 hours.',
     jobTitle: 'Freelance full-stack developer',
     locale: 'en_US',
     imageAlt: 'Bilal Belmokhtar, freelance developer: web, mobile, desktop and AI applications',
