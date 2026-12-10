@@ -12,10 +12,12 @@ export const profile = {
   },
   // Compétences, regroupées par catégorie (affichées telles quelles).
   skills: {
-    Frontend: ['React', 'TypeScript', 'Next.js', 'HTML / CSS', 'Tailwind'],
-    Mobile: ['React Native', 'Flutter'],
-    Desktop: ['Electron', 'Tauri', '.NET / WPF'],
-    Backend: ['Node.js', 'C# / ASP.NET', 'Python', 'REST / GraphQL'],
-    'Data & DevOps': ['PostgreSQL', 'MongoDB', 'Docker', 'CI/CD', 'Cloud (Azure / AWS)'],
+    Backend: ['Java 21', 'Spring Boot', 'Python', 'FastAPI', 'Node.js', 'REST / OpenAPI'],
+    Frontend: ['Vue 3', 'Vuetify', 'Pinia', 'React', 'TypeScript', 'Vite', 'PWA'],
+    Desktop: ['jpackage / jlink', 'NiceGUI', 'pywebview'],
+    Data: ['PostgreSQL', 'Flyway', 'Excel / openpyxl'],
+    DevOps: ['Docker', 'Kubernetes (K3s)', 'ArgoCD / GitOps', 'GitHub Actions', 'SonarQube'],
+    Tests: ['JUnit', 'Vitest', 'Playwright', 'pytest'],
+    'IA / AI': ['Claude API', 'Multi-agents', 'RAG'],
   } as Record<string, string[]>,
 }

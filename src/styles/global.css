@@ -527,3 +527,14 @@ h4 {
     transition: none !important;
   }
 }
+
+.project {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-highlights {
+  margin-bottom: 1.25rem;
+  flex: 1;
+  align-content: start;
+}

@@ -13,6 +13,11 @@ export default function Projects() {
               <span className="project-type">{p.type}</span>
               <h3>{p.title}</h3>
               <p>{p.description}</p>
+              <ul className="checklist project-highlights">
+                {p.highlights.map((h) => (
+                  <li key={h}>{h}</li>
+                ))}
+              </ul>
               <ul className="tags">
                 {p.stack.map((s) => (
                   <li key={s}>{s}</li>

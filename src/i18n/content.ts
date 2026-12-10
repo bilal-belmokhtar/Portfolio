@@ -14,6 +14,7 @@ export interface Project {
   title: string
   type: string
   description: string
+  highlights: string[]
   stack: string[]
   link?: string
 }
@@ -40,15 +41,15 @@ const fr: Content = {
   hero: {
     badge: 'Disponible pour de nouvelles missions',
     title: 'Je conçois des applications',
-    highlight: 'fiables, rapides et sur mesure.',
+    highlight: 'fiables, testées et sur mesure.',
     subtitle:
-      "Développeur depuis 6 ans, j'accompagne entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, conseil et expertise technique.",
+      "Développeur full-stack depuis 6 ans, j'accompagne entreprises et indépendants de l'idée à la mise en production : applications web, mobile et desktop, sites vitrines, conseil et expertise technique.",
     ctaPrimary: 'Discutons de votre projet',
     ctaSecondary: 'Voir mes réalisations',
     stats: [
       { value: '6+', label: "années d'expérience" },
-      { value: '4', label: 'types de plateformes' },
-      { value: '100 %', label: 'sur mesure' },
+      { value: '80 %', label: 'de couverture de tests minimum' },
+      { value: '3', label: 'OS livrés : Windows, macOS, Linux' },
     ],
   },
   services: {
@@ -58,20 +59,20 @@ const fr: Content = {
       {
         icon: '🌐',
         title: 'Applications web',
-        description: 'Applications métier, SaaS, tableaux de bord et API performantes.',
-        points: ['React / Next.js', 'Back-end & API', 'Responsive & accessible'],
+        description: 'Applications métier, plateformes communautaires, tableaux de bord et API REST robustes.',
+        points: ['Vue.js / React', 'Spring Boot, FastAPI, Node.js', 'Authentification & sécurité'],
       },
       {
         icon: '📱',
         title: 'Applications mobiles',
-        description: 'Applications iOS et Android multiplateformes, du prototype à la publication.',
-        points: ['React Native / Flutter', 'Publication sur les stores', 'Mode hors-ligne'],
+        description: 'Applications installables sur smartphone, utilisables hors-ligne, sans passer par les stores.',
+        points: ['Progressive Web Apps (PWA)', 'Interface responsive', 'Mode hors-ligne'],
       },
       {
         icon: '🖥️',
         title: 'Applications desktop',
-        description: 'Logiciels Windows, macOS et Linux modernes, connectés à vos outils.',
-        points: ['Electron / Tauri / .NET', 'Intégration système', 'Mises à jour automatiques'],
+        description: 'Logiciels Windows, macOS et Linux livrés en un exécutable : rien à installer pour vos utilisateurs.',
+        points: ['Java embarqué (jpackage)', 'Python (NiceGUI / pywebview)', 'Données conservées sur le poste'],
       },
       {
         icon: '✨',
@@ -82,34 +83,63 @@ const fr: Content = {
       {
         icon: '🧭',
         title: 'Conseil & expertise',
-        description: "Audit de code, choix d'architecture, accompagnement d'équipes techniques.",
-        points: ['Audit & recommandations', 'Architecture logicielle', 'Revue de code & mentorat'],
+        description: "Architecture, qualité logicielle, industrialisation des projets et intégration de l'IA.",
+        points: ['Architecture & audit de code', 'Tests, CI/CD, Docker, Kubernetes', 'Agents IA & automatisation'],
       },
     ],
   },
   projects: {
     title: 'Réalisations',
-    subtitle: 'Quelques projets représentatifs de mon travail.',
+    subtitle: 'Une sélection de projets personnels, conçus avec les mêmes exigences que pour un client.',
     viewProject: 'Voir le projet',
-    // TODO : remplacez ces exemples par vos vrais projets.
     items: [
       {
-        title: 'Plateforme de gestion interne',
-        type: 'Application web',
-        description: "Exemple — Application métier pour digitaliser les processus d'une PME : suivi des commandes, tableaux de bord, gestion des droits.",
-        stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL'],
-      },
-      {
-        title: 'Application de réservation',
-        type: 'Application mobile',
-        description: 'Exemple — Application iOS/Android de prise de rendez-vous avec notifications et paiement en ligne.',
-        stack: ['React Native', 'Firebase', 'Stripe'],
-      },
-      {
-        title: 'Outil de production',
+        title: 'Groot',
         type: 'Application desktop',
-        description: "Exemple — Logiciel desktop connecté à des équipements industriels pour le suivi qualité en temps réel.",
-        stack: ['.NET', 'WPF', 'SQL Server'],
+        description:
+          "Outil de prospection pour l'immobilier commercial : il produit un annuaire Excel d'enseignes qualifiées (identité légale, interlocuteur, coordonnées), à partir de sources publiques gratuites.",
+        highlights: [
+          'Livré en exécutable autonome pour Windows, macOS et Linux',
+          'Migration progressive d\'une première version Python',
+          'Conformité RGPD : sources tracées, liste d\'opposition',
+        ],
+        stack: ['Java 21', 'Spring Boot 4', 'Vue 3', 'Vuetify', 'jpackage', 'Python'],
+      },
+      {
+        title: 'CheckPoint',
+        type: 'Application web',
+        description:
+          'Plateforme communautaire de critiques de jeux vidéo : notes, backlog, abonnements entre joueurs, forum, articles et calendrier des sorties.',
+        highlights: ["Intégration de l'API IGDB", 'API REST entièrement documentée', 'Couverture de tests ≥ 80 %, 0 code smell'],
+        stack: ['Spring Boot', 'PostgreSQL', 'Vue 3', 'Pinia', 'Docker', 'Kubernetes'],
+      },
+      {
+        title: 'Picsou',
+        type: 'Application web',
+        description:
+          'Gestion budgétaire personnelle : revenus, charges fixes et variables, projection du reste à vivre sur les mois à venir.',
+        highlights: ['Déploiement GitOps sur Kubernetes (ArgoCD)', 'Tests de bout en bout Playwright', 'Seuils de couverture bloquants en CI'],
+        stack: ['Spring Boot 4', 'Java 21', 'PostgreSQL', 'Vue 3', 'Vuetify', 'ArgoCD'],
+      },
+      {
+        title: "Socle d'applications",
+        type: 'Industrialisation',
+        description:
+          "Squelette prêt pour la production à partir duquel je démarre chaque projet : en une commande, on obtient une application qui compile, testée, documentée et déployable.",
+        highlights: [
+          'Authentification JWT, rôles, sécurité testée',
+          '200+ tests automatisés, CI/CD et analyse Sonar',
+          'Kubernetes dev/prod, secrets scellés',
+        ],
+        stack: ['Spring Boot', 'Vue 3', 'GitHub Actions', 'Kustomize', 'ArgoCD', 'SonarQube'],
+      },
+      {
+        title: 'AI Dev Team',
+        type: 'Intelligence artificielle',
+        description:
+          "Équipe de développement virtuelle : un orchestrateur pilote des agents IA spécialisés (architecte, back-end, front-end, tests, sécurité, DevOps, revue de code) pour transformer un besoin en application.",
+        highlights: ['Architecture multi-agents', 'Outils Git, GitHub et shell pour les agents', 'Organisation en sprints'],
+        stack: ['Python', 'Claude API', 'Pydantic', 'GitHub API'],
       },
     ],
   },
@@ -117,19 +147,19 @@ const fr: Content = {
     title: 'Parcours',
     subtitle: "6 ans d'expérience dans le développement logiciel.",
     skillsTitle: 'Compétences',
-    // TODO : renseignez votre véritable parcours.
+    // TODO : renseignez votre véritable parcours (à partir de votre CV).
     items: [
       {
-        period: '2026 — aujourd\'hui',
+        period: "2026 — aujourd'hui",
         role: 'Développeur freelance',
         company: 'Indépendant',
-        description: 'Création d\'applications web, mobile et desktop, sites vitrines, conseil et expertise.',
+        description: "Création d'applications web, mobile et desktop, sites vitrines, conseil et expertise.",
       },
       {
         period: '2020 — 2026',
         role: 'Développeur logiciel',
         company: 'Entreprise (à compléter)',
-        description: 'Conception et développement d\'applications, participation aux choix d\'architecture, encadrement technique.',
+        description: "Conception et développement d'applications, participation aux choix d'architecture, encadrement technique.",
       },
     ],
   },
@@ -147,15 +177,15 @@ const en: Content = {
   hero: {
     badge: 'Available for new projects',
     title: 'I build applications that are',
-    highlight: 'reliable, fast and tailor-made.',
+    highlight: 'reliable, tested and tailor-made.',
     subtitle:
-      'A developer for 6 years, I help companies and independents go from idea to production: web, mobile and desktop applications, showcase websites, consulting and technical expertise.',
+      'A full-stack developer for 6 years, I help companies and independents go from idea to production: web, mobile and desktop applications, showcase websites, consulting and technical expertise.',
     ctaPrimary: "Let's talk about your project",
     ctaSecondary: 'See my work',
     stats: [
       { value: '6+', label: 'years of experience' },
-      { value: '4', label: 'platform types' },
-      { value: '100%', label: 'tailor-made' },
+      { value: '80%', label: 'minimum test coverage' },
+      { value: '3', label: 'OSes shipped: Windows, macOS, Linux' },
     ],
   },
   services: {
@@ -165,20 +195,20 @@ const en: Content = {
       {
         icon: '🌐',
         title: 'Web applications',
-        description: 'Business apps, SaaS, dashboards and high-performance APIs.',
-        points: ['React / Next.js', 'Back-end & APIs', 'Responsive & accessible'],
+        description: 'Business apps, community platforms, dashboards and robust REST APIs.',
+        points: ['Vue.js / React', 'Spring Boot, FastAPI, Node.js', 'Authentication & security'],
       },
       {
         icon: '📱',
         title: 'Mobile applications',
-        description: 'Cross-platform iOS and Android apps, from prototype to store release.',
-        points: ['React Native / Flutter', 'App Store & Play Store', 'Offline support'],
+        description: 'Apps your users install on their phone and use offline, without going through the stores.',
+        points: ['Progressive Web Apps (PWA)', 'Responsive interface', 'Offline support'],
       },
       {
         icon: '🖥️',
         title: 'Desktop applications',
-        description: 'Modern Windows, macOS and Linux software, connected to your tools.',
-        points: ['Electron / Tauri / .NET', 'System integration', 'Auto-updates'],
+        description: 'Windows, macOS and Linux software shipped as a single executable: nothing for your users to install.',
+        points: ['Bundled Java runtime (jpackage)', 'Python (NiceGUI / pywebview)', 'Data stays on the machine'],
       },
       {
         icon: '✨',
@@ -189,33 +219,63 @@ const en: Content = {
       {
         icon: '🧭',
         title: 'Consulting & expertise',
-        description: 'Code audits, architecture choices, support for technical teams.',
-        points: ['Audit & recommendations', 'Software architecture', 'Code review & mentoring'],
+        description: 'Architecture, software quality, project industrialization and AI integration.',
+        points: ['Architecture & code audits', 'Testing, CI/CD, Docker, Kubernetes', 'AI agents & automation'],
       },
     ],
   },
   projects: {
     title: 'Selected work',
-    subtitle: 'A few projects representative of my work.',
+    subtitle: 'A selection of personal projects, built to the same standards as client work.',
     viewProject: 'View project',
     items: [
       {
-        title: 'Internal management platform',
-        type: 'Web application',
-        description: "Example — Business application digitizing an SME's processes: order tracking, dashboards, access management.",
-        stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL'],
-      },
-      {
-        title: 'Booking app',
-        type: 'Mobile application',
-        description: 'Example — iOS/Android appointment booking app with notifications and online payment.',
-        stack: ['React Native', 'Firebase', 'Stripe'],
-      },
-      {
-        title: 'Production tool',
+        title: 'Groot',
         type: 'Desktop application',
-        description: 'Example — Desktop software connected to industrial equipment for real-time quality monitoring.',
-        stack: ['.NET', 'WPF', 'SQL Server'],
+        description:
+          'Prospecting tool for commercial real estate: it produces an Excel directory of qualified retail brands (legal identity, contact person, contact details) from free public data sources.',
+        highlights: [
+          'Shipped as a standalone executable for Windows, macOS and Linux',
+          'Progressive migration from a first Python version',
+          'GDPR compliance: traced sources, opt-out list',
+        ],
+        stack: ['Java 21', 'Spring Boot 4', 'Vue 3', 'Vuetify', 'jpackage', 'Python'],
+      },
+      {
+        title: 'CheckPoint',
+        type: 'Web application',
+        description:
+          'Community platform for video game reviews: ratings, backlog, following other players, forum, editorial articles and release calendar.',
+        highlights: ['IGDB API integration', 'Fully documented REST API', 'Test coverage ≥ 80%, zero code smells'],
+        stack: ['Spring Boot', 'PostgreSQL', 'Vue 3', 'Pinia', 'Docker', 'Kubernetes'],
+      },
+      {
+        title: 'Picsou',
+        type: 'Web application',
+        description:
+          'Personal budgeting: income, fixed and variable expenses, and a projection of the remaining budget over the coming months.',
+        highlights: ['GitOps deployment on Kubernetes (ArgoCD)', 'Playwright end-to-end tests', 'Blocking coverage thresholds in CI'],
+        stack: ['Spring Boot 4', 'Java 21', 'PostgreSQL', 'Vue 3', 'Vuetify', 'ArgoCD'],
+      },
+      {
+        title: 'Application foundation',
+        type: 'Industrialization',
+        description:
+          'A production-ready skeleton I start every project from: one command gives an application that compiles, is tested, documented and deployable.',
+        highlights: [
+          'JWT authentication, roles, tested security',
+          '200+ automated tests, CI/CD and Sonar analysis',
+          'Kubernetes dev/prod, sealed secrets',
+        ],
+        stack: ['Spring Boot', 'Vue 3', 'GitHub Actions', 'Kustomize', 'ArgoCD', 'SonarQube'],
+      },
+      {
+        title: 'AI Dev Team',
+        type: 'Artificial intelligence',
+        description:
+          'A virtual development team: an orchestrator drives specialized AI agents (architect, back-end, front-end, testing, security, DevOps, code review) to turn a request into an application.',
+        highlights: ['Multi-agent architecture', 'Git, GitHub and shell tools for agents', 'Sprint-based organization'],
+        stack: ['Python', 'Claude API', 'Pydantic', 'GitHub API'],
       },
     ],
   },
