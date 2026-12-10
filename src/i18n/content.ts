@@ -178,7 +178,7 @@ const fr: Content = {
       },
       {
         title: 'CheckPoint',
-        cover: '#D9D3C9',
+        cover: '#D2B48F',
         icon: 'gamepad',
         type: 'Application web',
         description:
@@ -188,7 +188,7 @@ const fr: Content = {
       },
       {
         title: 'Picsou',
-        cover: '#E7DCC8',
+        cover: '#E6D5BF',
         icon: 'piggy',
         type: 'Application web',
         description:
@@ -198,7 +198,7 @@ const fr: Content = {
       },
       {
         title: "Socle d'applications",
-        cover: '#DCC9B8',
+        cover: '#B98A5E',
         icon: 'layers',
         type: 'Industrialisation',
         description:
@@ -373,7 +373,7 @@ const en: Content = {
       },
       {
         title: 'CheckPoint',
-        cover: '#D9D3C9',
+        cover: '#D2B48F',
         icon: 'gamepad',
         type: 'Web application',
         description:
@@ -383,7 +383,7 @@ const en: Content = {
       },
       {
         title: 'Picsou',
-        cover: '#E7DCC8',
+        cover: '#E6D5BF',
         icon: 'piggy',
         type: 'Web application',
         description:
@@ -393,7 +393,7 @@ const en: Content = {
       },
       {
         title: 'Application foundation',
-        cover: '#DCC9B8',
+        cover: '#B98A5E',
         icon: 'layers',
         type: 'Industrialization',
         description:
