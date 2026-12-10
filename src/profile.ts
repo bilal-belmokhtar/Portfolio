@@ -4,7 +4,10 @@ export const profile = {
   name: 'Bilal Belmokhtar',
   initials: 'BB',
   email: 'contact@example.com', // TODO : votre adresse pro
-  location: 'France',
+  location: 'Charente-Maritime, France',
+  // Zone d'intervention (référencement local)
+  region: 'Charente-Maritime',
+  cities: ['La Rochelle', 'Rochefort', 'Saintes', 'Royan'],
   // Adresse publique du site (sans le chemin de base) : sert aux liens canoniques,
   // au sitemap et aux aperçus sur les réseaux sociaux.
   siteOrigin: 'https://bilal-belmokhtar.github.io',
@@ -35,6 +38,6 @@ export const profile = {
     Data: ['PostgreSQL', 'Flyway', 'Excel / openpyxl'],
     DevOps: ['Docker', 'Kubernetes (K3s)', 'ArgoCD / GitOps', 'GitHub Actions', 'SonarQube'],
     Tests: ['JUnit', 'Vitest', 'Playwright', 'pytest'],
-    'IA / AI': ['Claude API', 'Multi-agents', 'RAG'],
+    'IA / AI': ['LLM agents', 'Multi-agents', 'RAG', 'Prompt caching', 'Tool use', 'Claude API', 'Workflows'],
   } as Record<string, string[]>,
 }

@@ -7,17 +7,17 @@ import { INDEXED_PAGES, LANGS, pathFor, type PageId } from './routes'
 
 const SEO: Record<Lang, { title: string; description: string; jobTitle: string; locale: string; imageAlt: string }> = {
   fr: {
-    title: 'Développeur freelance web, mobile & IA | Bilal Belmokhtar',
+    title: 'Développeur freelance Charente-Maritime : web, mobile & IA | Bilal Belmokhtar',
     description:
-      "Développeur full-stack freelance avec 6 ans d'expérience : applications web, mobile et desktop, sites vitrines, agents IA et conseil technique. Devis gratuit sous 48 h.",
+      "Développeur freelance en Charente-Maritime (La Rochelle, Rochefort, Saintes, Royan) : applications web et mobile, sites vitrines, agents IA et automatisation. Devis sous 48 h.",
     jobTitle: 'Développeur full-stack freelance',
     locale: 'fr_FR',
     imageAlt: 'Bilal Belmokhtar, développeur freelance : applications web, mobile, desktop et IA',
   },
   en: {
-    title: 'Freelance web, mobile & AI developer | Bilal Belmokhtar',
+    title: 'Freelance developer in Charente-Maritime, France: web, mobile & AI | Bilal Belmokhtar',
     description:
-      'Freelance full-stack developer with 6 years of experience: web, mobile and desktop applications, showcase websites, AI agents and technical consulting. Free quote within 48 hours.',
+      'Freelance developer in Charente-Maritime, France, and remote: web and mobile apps, showcase websites, AI agents, token optimization and automation. Quote within 48 hours.',
     jobTitle: 'Freelance full-stack developer',
     locale: 'en_US',
     imageAlt: 'Bilal Belmokhtar, freelance developer: web, mobile, desktop and AI applications',
@@ -64,6 +64,7 @@ function structuredData(lang: Lang) {
         sameAs,
         knowsAbout: skills,
         knowsLanguage: ['fr', 'en'],
+        homeLocation: { '@type': 'AdministrativeArea', name: profile.region },
         ...(isReal(profile.email) ? { email: `mailto:${profile.email}` } : {}),
       },
       {
@@ -74,7 +75,23 @@ function structuredData(lang: Lang) {
         url: home,
         image: absolute(`${pathFor('fr', 'home')}og-image.png`),
         founder: { '@id': `${root}#person` },
-        areaServed: { '@type': 'Country', name: 'France' },
+        areaServed: [
+          { '@type': 'AdministrativeArea', name: profile.region },
+          ...profile.cities.map((name) => ({ '@type': 'City', name })),
+          { '@type': 'Country', name: 'France' },
+        ],
+        address: { '@type': 'PostalAddress', addressRegion: profile.region, addressCountry: 'FR' },
+        knowsAbout: [
+          'Agents IA',
+          'AI agents',
+          'Optimisation des tokens',
+          'LLM token optimization',
+          'Automatisation',
+          'RAG',
+          'Développement web',
+          'Applications mobiles',
+          'Sites vitrines',
+        ],
         availableLanguage: ['French', 'English'],
         priceRange: `${profile.rates.min} € – ${profile.rates.max} €`,
         currenciesAccepted: 'EUR',
@@ -84,7 +101,7 @@ function structuredData(lang: Lang) {
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: t.services.title,
-          itemListElement: t.services.items.map((s) => ({
+          itemListElement: [...t.services.items, ...t.ai.items].map((s) => ({
             '@type': 'Offer',
             itemOffered: { '@type': 'Service', name: s.title, description: s.description },
           })),
