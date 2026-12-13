@@ -25,9 +25,9 @@ export default function App() {
             <Hero />
             <Services />
             <Pricing />
+            <Projects />
             <Approach />
             <AiSection />
-            <Projects />
             <Experience />
             <Contact />
           </main>
