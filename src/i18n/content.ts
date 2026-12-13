@@ -20,6 +20,8 @@ export interface Project {
   cover: string
   icon: string
   link?: string
+  // Capture d'écran du site (chemin dans public/), affichée en tête de carte
+  image?: string
 }
 
 export interface Experience {
@@ -224,9 +226,25 @@ const fr: Content = {
   },
   projects: {
     title: 'Réalisations',
-    subtitle: 'Une sélection de projets personnels, conçus avec les mêmes exigences que pour un client.',
-    viewProject: 'Voir le projet',
+    subtitle: 'Un site réalisé pour une professionnelle, et une sélection de projets personnels conçus avec les mêmes exigences.',
+    viewProject: 'Voir le site',
     items: [
+      {
+        title: 'Pauline Charlot, réflexologue',
+        cover: '#C9D3C6',
+        icon: 'globe',
+        type: 'Site vitrine',
+        image: 'realisations/pauline-charlot.webp',
+        link: 'https://pauline-charlot-reflexologue.fr/',
+        description:
+          "Site vitrine d'une réflexologue installée à Périgny, près de La Rochelle : présentation de la pratique, des séances et des tarifs, avec réservation en ligne.",
+        highlights: [
+          'Design sur mesure, sobre et apaisant, adapté au mobile',
+          'Réservation en ligne et appel en un clic',
+          'Référencement local (Périgny, La Rochelle), domaine et hébergement au nom de la cliente',
+        ],
+        stack: ['HTML', 'CSS', 'JavaScript', 'SEO local', 'Données structurées'],
+      },
       {
         title: 'Groot',
         cover: '#CDD3C4',
@@ -563,9 +581,25 @@ const en: Content = {
   },
   projects: {
     title: 'Selected work',
-    subtitle: 'A selection of personal projects, built to the same standards as client work.',
-    viewProject: 'View project',
+    subtitle: 'A website built for a local practitioner, and a selection of personal projects built to the same standards.',
+    viewProject: 'Visit the site',
     items: [
+      {
+        title: 'Pauline Charlot, reflexologist',
+        cover: '#C9D3C6',
+        icon: 'globe',
+        type: 'Showcase website',
+        image: 'realisations/pauline-charlot.webp',
+        link: 'https://pauline-charlot-reflexologue.fr/',
+        description:
+          'Showcase website for a reflexologist based in Périgny, near La Rochelle: her practice, sessions and prices, with online booking.',
+        highlights: [
+          'Custom, calm design, mobile-friendly',
+          'Online booking and one-tap calling',
+          'Local SEO (Périgny, La Rochelle), domain and hosting in her own name',
+        ],
+        stack: ['HTML', 'CSS', 'JavaScript', 'Local SEO', 'Structured data'],
+      },
       {
         title: 'Groot',
         cover: '#CDD3C4',
