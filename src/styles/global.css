@@ -939,6 +939,66 @@ h4 {
 }
 
 /* ---------- Tarifs ---------- */
+.flash-offer {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin: 0 0 2.4rem;
+  padding: 1.1rem 1.4rem;
+  border: 1px dashed var(--walnut);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.flash-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: var(--walnut);
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.flash-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--walnut);
+}
+
+.flash-text {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.price-was {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .flash-offer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+    padding: 1rem 1.1rem;
+  }
+}
+
 .price-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
