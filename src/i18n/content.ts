@@ -67,6 +67,7 @@ export interface Content {
     from: string
     onQuote: string
     popular: string
+    flash: { badge: string; title: string; text: string; was: string; quote: string }
     offers: PriceOffer[]
     factorsTitle: string
     factors: string[]
@@ -345,10 +346,17 @@ const fr: Content = {
   },
   pricing: {
     title: 'Tarifs',
-    subtitle: 'Des tarifs de lancement, clairs et adaptés aux petites structures : un prix global pour l\'ensemble de la prestation, de la maquette à la mise en ligne, toujours annoncé avant de commencer.',
+    subtitle: 'Des tarifs clairs, adaptés aux petites structures : un prix global pour l\'ensemble de la prestation, de la maquette à la mise en ligne, toujours annoncé avant de commencer.',
     from: 'À partir de',
     onQuote: 'Sur devis',
     popular: 'Le plus demandé',
+    flash: {
+      badge: 'Offre flash',
+      title: '−{n}\u00a0% sur toutes les offres pour mes premiers clients',
+      text: 'Pour lancer mon activité, je réserve une remise de {n}\u00a0% à mes premiers clients, sur chacune des prestations ci-dessous, devis sur mesure compris.',
+      was: 'au lieu de',
+      quote: '−{n}\u00a0% sur le devis',
+    },
     offers: [
       {
         icon: 'zap',
@@ -663,10 +671,17 @@ const en: Content = {
   },
   pricing: {
     title: 'Pricing',
-    subtitle: 'Clear launch prices suited to small businesses: one all-in price for the whole job, from mockup to launch, always agreed before any work starts.',
+    subtitle: 'Clear prices suited to small businesses: one all-in price for the whole job, from mockup to launch, always agreed before any work starts.',
     from: 'From',
     onQuote: 'Custom quote',
     popular: 'Most popular',
+    flash: {
+      badge: 'Flash offer',
+      title: '{n}% off every offer for my first clients',
+      text: 'To launch my business, my first clients get {n}% off each of the services below, custom quotes included.',
+      was: 'instead of',
+      quote: '{n}% off the quote',
+    },
     offers: [
       {
         icon: 'zap',

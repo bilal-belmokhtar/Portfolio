@@ -27,7 +27,9 @@ export const profile = {
     mediator: '', // TODO : nom et site du médiateur de la consommation choisi
   },
   // Prix de lancement « à partir de » d'une prestation complète (en euros, TVA non applicable)
-  prices: { small: 15, showcase: 49, shop: 290 },
+  prices: { small: 150, showcase: 1250, shop: 3000 },
+  // Offre flash de lancement : remise en % appliquée aux premiers clients, sur toutes les offres
+  flashDiscount: 20,
   links: {
     github: 'https://github.com/bilal-belmokhtar',
     linkedin: 'https://www.linkedin.com/in/', // TODO
