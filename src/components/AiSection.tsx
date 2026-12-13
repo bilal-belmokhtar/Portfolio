@@ -11,7 +11,7 @@ export default function AiSection() {
   return (
     <section className="section section-ai" id="ai">
       <div className="container">
-        <SectionHeading index="04" title={ai.title} subtitle={ai.subtitle} />
+        <SectionHeading index="05" title={ai.title} subtitle={ai.subtitle} />
         <div className="ai-layout">
           <div className="ai-grid">
             {ai.items.map((item) => (
