@@ -5,11 +5,11 @@ import SectionHeading from './SectionHeading'
 export default function Approach() {
   const { t } = useLanguage()
   return (
-    <section className="section section-alt" id="approach">
+    <section className="section" id="approach">
       <div className="container">
         <div className="approach-layout">
           <div className="approach-intro">
-            <SectionHeading index="01" title={t.approach.title} />
+            <SectionHeading index="03" title={t.approach.title} />
             {t.approach.intro.map((p, i) => (
               <p key={i} className={i === t.approach.intro.length - 1 ? 'approach-promise' : undefined}>
                 {p}

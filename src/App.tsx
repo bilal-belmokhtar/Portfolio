@@ -23,10 +23,10 @@ export default function App() {
         <>
           <main>
             <Hero />
-            <Approach />
             <Services />
-            <AiSection />
             <Pricing />
+            <Approach />
+            <AiSection />
             <Projects />
             <Experience />
             <Contact />

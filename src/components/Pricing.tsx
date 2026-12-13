@@ -15,7 +15,7 @@ export default function Pricing() {
   return (
     <section className="section section-alt" id="pricing">
       <div className="container">
-        <SectionHeading index="04" title={p.title} subtitle={p.subtitle} />
+        <SectionHeading index="02" title={p.title} subtitle={p.subtitle} />
         <div className="flash-offer">
           <span className="flash-badge">
             <Zap size={14} strokeWidth={1.8} aria-hidden="true" /> {p.flash.badge}

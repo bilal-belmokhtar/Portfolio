@@ -10,10 +10,10 @@ export default function Header() {
   const other = lang === 'fr' ? 'en' : 'fr'
   const [open, setOpen] = useState(false)
   const links = [
-    { href: `${home}#approach`, label: t.nav.approach },
     { href: `${home}#services`, label: t.nav.services },
-    { href: `${home}#ai`, label: t.nav.ai },
     { href: `${home}#pricing`, label: t.nav.pricing },
+    { href: `${home}#approach`, label: t.nav.approach },
+    { href: `${home}#ai`, label: t.nav.ai },
     { href: `${home}#projects`, label: t.nav.projects },
     { href: `${home}#experience`, label: t.nav.experience },
   ]
