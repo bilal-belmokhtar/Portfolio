@@ -1,4 +1,4 @@
-import { ArrowRight, Zap } from 'lucide-react'
+import { ArrowRight, LifeBuoy, Zap } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../profile'
 import Icon from './Icon'
@@ -57,6 +57,24 @@ export default function Pricing() {
               </ul>
             </article>
           ))}
+        </div>
+        <div className="maintenance">
+          <div className="maintenance-main">
+            <p className="maintenance-label">
+              <LifeBuoy size={16} strokeWidth={1.6} aria-hidden="true" /> {p.maintenance.label}
+            </p>
+            <h3>{p.maintenance.title.replace('{m}', String(profile.maintenance.freeMonths))}</h3>
+            <p className="maintenance-text">{p.maintenance.text}</p>
+            <p className="maintenance-price">
+              <span className="price-from">{p.maintenance.then}</span>
+              {euros(profile.maintenance.monthly, lang)} <small>{p.maintenance.perMonth}</small>
+            </p>
+          </div>
+          <ul className="checklist">
+            {p.maintenance.points.map((pt) => (
+              <li key={pt}>{pt}</li>
+            ))}
+          </ul>
         </div>
         <div className="pricing-footer">
           <div className="pricing-details">
