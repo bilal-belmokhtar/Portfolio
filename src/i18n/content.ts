@@ -373,7 +373,7 @@ const fr: Content = {
         title: 'Site vitrine',
         price: 'showcase',
         description: 'Un site professionnel pour présenter votre activité et être trouvé sur Google.',
-        points: ["Jusqu'à 5 pages", 'Maquette validée avec vous', 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales', 'Mise en place du nom de domaine et de l\'hébergement'],
+        points: ["Jusqu'à 5 pages", 'Maquette validée avec vous', 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales', 'Mise en place du nom de domaine et de l\'hébergement', 'En ligne en 1 semaine environ'],
         featured: true,
       },
       {
@@ -381,7 +381,7 @@ const fr: Content = {
         title: 'Boutique en ligne',
         price: 'shop',
         description: 'Vendre vos produits ou prendre des réservations en ligne, simplement.',
-        points: ['Catalogue produits', 'Paiement sécurisé', 'Gestion des commandes et des stocks', 'Click & collect ou réservation', 'Mise en place du nom de domaine et de l\'hébergement'],
+        points: ['Catalogue produits', 'Paiement sécurisé', 'Gestion des commandes et des stocks', 'Click & collect ou réservation', 'Mise en place du nom de domaine et de l\'hébergement', 'En ligne en 2 à 3 semaines'],
       },
       {
         icon: 'bot',
@@ -412,6 +412,8 @@ const fr: Content = {
       'Prix validé ensemble avant le moindre travail',
       'Un prix global et fixe : pas de facturation à l\'heure',
       'Nom de domaine et hébergement à votre nom : je m\'occupe de toute la mise en place',
+      'Paiement en 3, 4 ou 12 fois, ou comptant avec seulement 10\u00a0% d\'acompte',
+      'Rédaction de vos textes possible, et photos libres de droits sélectionnées si besoin',
       'Pas de frais cachés',
     ],
     vat: 'TVA non applicable, art. 293 B du CGI.',
@@ -709,7 +711,7 @@ const en: Content = {
         title: 'Showcase website',
         price: 'showcase',
         description: 'A professional website to present your business and get found on Google.',
-        points: ['Up to 5 pages', 'Mockup approved with you', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice', 'Domain name and hosting setup'],
+        points: ['Up to 5 pages', 'Mockup approved with you', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice', 'Domain name and hosting setup', 'Live in about 1 week'],
         featured: true,
       },
       {
@@ -717,7 +719,7 @@ const en: Content = {
         title: 'Online store',
         price: 'shop',
         description: 'Sell your products or take bookings online, simply.',
-        points: ['Product catalog', 'Secure payment', 'Order and stock management', 'Click & collect or booking', 'Domain name and hosting setup'],
+        points: ['Product catalog', 'Secure payment', 'Order and stock management', 'Click & collect or booking', 'Domain name and hosting setup', 'Live in 2 to 3 weeks'],
       },
       {
         icon: 'bot',
@@ -748,6 +750,8 @@ const en: Content = {
       'Price agreed together before any work starts',
       'One fixed, all-in price: no hourly billing',
       'Domain name and hosting in your name: I handle the whole setup',
+      'Pay in 3, 4 or 12 instalments, or upfront with only a 10\u00a0% deposit',
+      'I can write your copy, and pick royalty-free photos if needed',
       'No hidden fees',
     ],
     vat: 'VAT not applicable, article 293 B of the French tax code.',
