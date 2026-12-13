@@ -27,6 +27,7 @@ const { legal, name, email } = profile
 const GITHUB_HOST = 'GitHub, Inc. — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — https://github.com'
 const GITHUB_HOST_EN = 'GitHub, Inc. — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States — https://github.com'
 const GITHUB_PRIVACY = 'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement'
+const APPLE_PRIVACY = 'https://www.apple.com/legal/privacy/'
 
 const fr: Record<LegalPageId, LegalPage> = {
   'mentions-legales': {
@@ -119,6 +120,7 @@ const fr: Record<LegalPageId, LegalPage> = {
         paragraphs: [
           'Vos données ne sont accessibles qu\'à moi et à mes prestataires techniques strictement nécessaires (messagerie, hébergement).',
           `GitHub, Inc. est situé aux États-Unis et adhère au Data Privacy Framework UE–États-Unis, qui encadre ces transferts. Sa politique de confidentialité : ${GITHUB_PRIVACY}`,
+          `Messagerie : les emails sont reçus et stockés par Mail iCloud d'Apple (Apple Distribution International Ltd., Cork, Irlande ; groupe Apple Inc., qui adhère aussi au Data Privacy Framework). Sa politique de confidentialité : ${APPLE_PRIVACY}`,
         ],
       },
       {
@@ -224,6 +226,7 @@ const en: Record<LegalPageId, LegalPage> = {
         paragraphs: [
           'Your data is only accessible to me and to the technical providers strictly required (email, hosting).',
           `GitHub, Inc. is based in the United States and participates in the EU–US Data Privacy Framework, which governs these transfers. Its privacy statement: ${GITHUB_PRIVACY}`,
+          `Email: messages are received and stored by Apple's iCloud Mail (Apple Distribution International Ltd., Cork, Ireland; part of Apple Inc., which also participates in the Data Privacy Framework). Its privacy policy: ${APPLE_PRIVACY}`,
         ],
       },
       {
