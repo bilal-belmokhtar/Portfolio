@@ -30,6 +30,8 @@ export const profile = {
   prices: { small: 150, showcase: 400, shop: 1250 },
   // Offre flash de lancement : remise en % appliquée aux premiers clients, sur toutes les offres
   flashDiscount: 20,
+  // Maintenance + formation : offertes les premiers mois, puis abonnement mensuel facultatif
+  maintenance: { freeMonths: 3, monthly: 15 },
   links: {
     github: 'https://github.com/bilal-belmokhtar',
     linkedin: 'https://www.linkedin.com/in/', // TODO

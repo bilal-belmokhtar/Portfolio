@@ -69,6 +69,7 @@ export interface Content {
     popular: string
     flash: { badge: string; title: string; text: string; was: string; quote: string }
     offers: PriceOffer[]
+    maintenance: { label: string; title: string; text: string; then: string; perMonth: string; points: string[] }
     factorsTitle: string
     factors: string[]
     includedTitle: string
@@ -355,7 +356,7 @@ const fr: Content = {
     flash: {
       badge: 'Offre flash',
       title: '−{n}\u00a0% sur toutes les offres pour mes premiers clients',
-      text: 'Pour lancer mon activité, je réserve une remise de {n}\u00a0% à mes premiers clients, sur chacune des prestations ci-dessous, devis sur mesure compris.',
+      text: 'Pour lancer mon activité, je réserve une remise de {n}\u00a0% à mes premiers clients, sur chacune des quatre offres ci-dessous, devis sur mesure compris.',
       was: 'au lieu de',
       quote: '−{n}\u00a0% sur le devis',
     },
@@ -389,6 +390,14 @@ const fr: Content = {
         points: ['Étude de votre besoin', 'Chiffrage détaillé et gratuit', 'Livraison par étapes'],
       },
     ],
+    maintenance: {
+      label: 'Après la mise en ligne',
+      title: 'Maintenance et formation offertes pendant {m} mois',
+      text: 'Je vous forme à la gestion de votre site et je veille à son bon fonctionnement. Ensuite, si vous le souhaitez, je continue de m\'en occuper pour vous.',
+      then: 'puis, si vous le souhaitez',
+      perMonth: '/ mois',
+      points: ['Formation à la prise en main de votre site', 'Mises à jour et sécurité', 'Sauvegardes et surveillance', 'Petites modifications de contenu', 'Sans engagement, résiliable à tout moment'],
+    },
     factorsTitle: 'Ce qui fait varier le prix',
     factors: [
       'L\'ampleur et la complexité technique du projet',
@@ -402,6 +411,7 @@ const fr: Content = {
       'Devis gratuit et détaillé sous 24 h',
       'Prix validé ensemble avant le moindre travail',
       'Un prix global et fixe : pas de facturation à l\'heure',
+      'Nom de domaine et hébergement à votre nom : je m\'occupe de toute la mise en place',
       'Pas de frais cachés',
     ],
     vat: 'TVA non applicable, art. 293 B du CGI.',
@@ -682,7 +692,7 @@ const en: Content = {
     flash: {
       badge: 'Flash offer',
       title: '{n}% off every offer for my first clients',
-      text: 'To launch my business, my first clients get {n}% off each of the services below, custom quotes included.',
+      text: 'To launch my business, my first clients get {n}% off each of the four offers below, custom quotes included.',
       was: 'instead of',
       quote: '{n}% off the quote',
     },
@@ -716,6 +726,14 @@ const en: Content = {
         points: ['Needs analysis', 'Free, detailed estimate', 'Delivered in stages'],
       },
     ],
+    maintenance: {
+      label: 'After launch',
+      title: 'Maintenance and training free for {m} months',
+      text: 'I train you to manage your website and make sure it keeps running smoothly. After that, if you wish, I keep looking after it for you.',
+      then: 'then, if you wish',
+      perMonth: '/ month',
+      points: ['Training to manage your website', 'Updates and security', 'Backups and monitoring', 'Small content changes', 'No commitment, cancel anytime'],
+    },
     factorsTitle: 'What the price depends on',
     factors: [
       'The scope and technical complexity of the project',
@@ -729,6 +747,7 @@ const en: Content = {
       'Free, detailed quote within 24 hours',
       'Price agreed together before any work starts',
       'One fixed, all-in price: no hourly billing',
+      'Domain name and hosting in your name: I handle the whole setup',
       'No hidden fees',
     ],
     vat: 'VAT not applicable, article 293 B of the French tax code.',
