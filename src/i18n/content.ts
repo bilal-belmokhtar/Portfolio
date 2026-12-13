@@ -47,7 +47,7 @@ export interface PriceOffer {
 
 export interface Content {
   nav: { approach: string; services: string; ai: string; pricing: string; projects: string; experience: string; contact: string; cta: string; call: string; write: string; backToTop: string; swipeHint: string; menu: string }
-  hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
+  hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; points: string[]; flash: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[]; processTitle: string; processSubtitle: string; process: { step: string; detail: string }[] }
   services: { title: string; subtitle: string; audienceTitle: string; audience: Pillar[]; items: Service[] }
   projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
@@ -83,16 +83,18 @@ const fr: Content = {
   hero: {
     hello: 'Bonjour, je suis Bilal, développeur freelance',
     badge: 'Disponible partout en France, à distance ou sur site',
-    title: 'Sites vitrines, e‑commerce et applications',
-    highlight: 'pour les indépendants, TPE et PME.',
+    title: 'Votre site professionnel,',
+    highlight: 'clé en main, dès\u00a0{price}.',
     subtitle:
-      "Développeur full-stack depuis 6 ans, basé en Charente-Maritime, j'accompagne partout en France auto-entrepreneurs, artisans, commerçants, TPE et PME : création de site vitrine, boutique en ligne, applications web et mobile, agents IA et automatisation. Un accompagnement complet, de la maquette à la mise en ligne, à un prix adapté aux petites structures.",
-    ctaPrimary: 'Discutons de votre projet',
+      "Site vitrine, boutique en ligne ou application : je m'occupe de tout, de la maquette à la mise en ligne. Pour les indépendants, TPE et PME, partout en France.",
+    points: ['Devis gratuit sous 24 h', 'Prix fixe, annoncé avant de commencer', 'Adapté au mobile et visible sur Google', 'Un seul interlocuteur, du début à la fin'],
+    flash: 'Offre flash : −{n}\u00a0% pour mes premiers clients',
+    ctaPrimary: 'Demander mon devis gratuit',
     ctaSecondary: 'Voir mes réalisations',
     stats: [
       { value: '6+', label: "années d'expérience" },
-      { value: '80 %', label: 'de couverture de tests minimum' },
       { value: '24 h', label: 'pour vous répondre, au maximum' },
+      { value: '−{n}\u00a0%', label: 'pour mes premiers clients' },
     ],
   },
   approach: {
@@ -412,16 +414,18 @@ const en: Content = {
   hero: {
     hello: "Hello, I'm Bilal, freelance developer",
     badge: 'Available across France, remotely or on site',
-    title: 'Websites, online stores and applications',
-    highlight: 'for freelancers and small businesses.',
+    title: 'Your professional website,',
+    highlight: 'done for you, from\u00a0{price}.',
     subtitle:
-      'A full-stack developer for 6 years, based in Charente-Maritime, France, I help freelancers, craftspeople, shops and small to medium businesses: showcase websites, online stores, web and mobile apps, AI agents and automation. End-to-end support, from mockup to launch, at a price suited to small businesses.',
-    ctaPrimary: "Let's talk about your project",
+      'Showcase website, online store or app: I handle everything, from mockup to launch. For freelancers and small businesses, anywhere in France.',
+    points: ['Free quote within 24 hours', 'Fixed price, agreed before any work', 'Mobile-friendly and found on Google', 'One point of contact, start to finish'],
+    flash: 'Flash offer: {n}% off for my first clients',
+    ctaPrimary: 'Get my free quote',
     ctaSecondary: 'See my work',
     stats: [
       { value: '6+', label: 'years of experience' },
-      { value: '80%', label: 'minimum test coverage' },
-      { value: '24h', label: 'maximum response time' },
+      { value: '24 h', label: 'to get back to you, at most' },
+      { value: '-{n}%', label: 'for my first clients' },
     ],
   },
   approach: {
