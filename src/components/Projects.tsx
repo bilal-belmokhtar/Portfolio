@@ -1,6 +1,7 @@
 import { useLanguage } from '../i18n/LanguageContext'
 import Icon from './Icon'
 import SectionHeading from './SectionHeading'
+import ProjectShots from './ProjectShots'
 
 export default function Projects() {
   const { t } = useLanguage()
@@ -18,17 +19,7 @@ export default function Projects() {
                 <span className="project-type">{p.type}</span>
                 <span className="project-num">{String(i + 1).padStart(2, '0')}</span>
               </div>
-              {p.image && (
-                <img
-                  className="project-shot"
-                  src={`${import.meta.env.BASE_URL}${p.image}`}
-                  alt={p.title}
-                  width={1200}
-                  height={750}
-                  loading="lazy"
-                  decoding="async"
-                />
-              )}
+              {p.images && p.images.length > 0 && <ProjectShots images={p.images} label={t.projects.shotLabel} />}
               <div className="project-body">
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>

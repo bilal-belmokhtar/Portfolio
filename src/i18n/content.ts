@@ -20,8 +20,8 @@ export interface Project {
   cover: string
   icon: string
   link?: string
-  // Capture d'écran du site (chemin dans public/), affichée en tête de carte
-  image?: string
+  // Captures d'écran du site (chemins dans public/), affichées en tête de carte
+  images?: { src: string; alt: string }[]
 }
 
 export interface Experience {
@@ -52,7 +52,7 @@ export interface Content {
   hero: { hello: string; badge: string; title: string; highlight: string; subtitle: string; points: string[]; flash: string; ctaPrimary: string; ctaSecondary: string; stats: { value: string; label: string }[] }
   approach: { title: string; intro: string[]; items: Pillar[]; processTitle: string; processSubtitle: string; process: { step: string; detail: string }[] }
   services: { title: string; subtitle: string; audienceTitle: string; audience: Pillar[]; items: Service[] }
-  projects: { title: string; subtitle: string; items: Project[]; viewProject: string }
+  projects: { title: string; subtitle: string; items: Project[]; viewProject: string; shotLabel: string }
   experience: { title: string; subtitle: string; skillsTitle: string; items: Experience[] }
   contact: { title: string; subtitle: string; emailLabel: string; phoneLabel: string; cta: string; call: string; area: string; mailSubject: string; mailBody: string }
   ai: {
@@ -228,13 +228,17 @@ const fr: Content = {
     title: 'Réalisations',
     subtitle: 'Un site réalisé pour une professionnelle, et une sélection de projets personnels conçus avec les mêmes exigences.',
     viewProject: 'Voir le site',
+    shotLabel: 'Afficher la capture',
     items: [
       {
         title: 'Pauline Charlot, réflexologue',
         cover: '#C9D3C6',
         icon: 'globe',
         type: 'Site vitrine',
-        image: 'realisations/pauline-charlot.webp',
+        images: [
+          { src: 'realisations/pauline-charlot.webp', alt: "Page d'accueil du site de Pauline Charlot" },
+          { src: 'realisations/pauline-charlot-tarifs.webp', alt: 'Section des soins et tarifs du site de Pauline Charlot' },
+        ],
         link: 'https://pauline-charlot-reflexologue.fr/',
         description:
           "Site vitrine d'une réflexologue installée à Périgny, près de La Rochelle : présentation de la pratique, des séances et des tarifs, avec réservation en ligne.",
@@ -583,13 +587,17 @@ const en: Content = {
     title: 'Selected work',
     subtitle: 'A website built for a local practitioner, and a selection of personal projects built to the same standards.',
     viewProject: 'Visit the site',
+    shotLabel: 'Show screenshot',
     items: [
       {
         title: 'Pauline Charlot, reflexologist',
         cover: '#C9D3C6',
         icon: 'globe',
         type: 'Showcase website',
-        image: 'realisations/pauline-charlot.webp',
+        images: [
+          { src: 'realisations/pauline-charlot.webp', alt: "Home page of Pauline Charlot's website" },
+          { src: 'realisations/pauline-charlot-tarifs.webp', alt: "Treatments and prices section of Pauline Charlot's website" },
+        ],
         link: 'https://pauline-charlot-reflexologue.fr/',
         description:
           'Showcase website for a reflexologist based in Périgny, near La Rochelle: her practice, sessions and prices, with online booking.',

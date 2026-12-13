@@ -688,14 +688,83 @@ h4 {
 }
 
 /* Capture d'écran d'un site client, sous le bandeau */
+.project-shots {
+  position: relative;
+  border-bottom: 1px solid rgba(38, 36, 31, 0.08);
+}
+
+.project-shots-frame {
+  display: grid;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
 .project-shot {
+  grid-area: 1 / 1;
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 10;
+  height: 100%;
   object-fit: cover;
   object-position: top;
-  border-bottom: 1px solid rgba(38, 36, 31, 0.08);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.project-shot.is-active {
+  opacity: 1;
+}
+
+.project-shots-frame:has(.project-shot + .project-shot) {
+  cursor: pointer;
+}
+
+.project-shots-dots {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: flex;
+  gap: 2px;
+  padding: 2px 4px;
+  border-radius: 999px;
+  background: rgba(38, 36, 31, 0.45);
+}
+
+/* Zone tactile de 28 px autour d'un point de 8 px */
+.project-shots-dots button {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.project-shots-dots button::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.project-shots-dots button.is-active::before {
+  background: #fff;
+  transform: scale(1.25);
+}
+
+.project-shots-dots button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-shot {
+    transition: none;
+  }
 }
 
 /* Bandeau coloré en tête de carte, relié au texte par le cadre */
