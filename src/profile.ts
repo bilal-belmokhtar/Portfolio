@@ -3,7 +3,7 @@
 export const profile = {
   name: 'Bilal Belmokhtar',
   initials: 'BB',
-  email: 'contact@example.com', // TODO : votre adresse pro
+  email: 'contact@bilal-belmokhtar.fr',
   // Téléphone : affiché tel quel, et au format international pour les liens « tel: »
   phone: '06 51 82 61 79',
   phoneIntl: '+33651826179',
@@ -13,7 +13,7 @@ export const profile = {
   cities: ['La Rochelle', 'Périgny', 'Aytré', 'Angoulins', 'Châtelaillon-Plage', 'Rochefort'],
   // Adresse publique du site (sans le chemin de base) : sert aux liens canoniques,
   // au sitemap et aux aperçus sur les réseaux sociaux.
-  siteOrigin: 'https://bilal-belmokhtar.github.io',
+  siteOrigin: 'https://bilal-belmokhtar.fr',
   // Code de vérification Google Search Console (balise meta « google-site-verification »).
   googleSiteVerification: '', // TODO : à coller depuis Search Console
   // Informations légales de l'entreprise (mentions légales).
