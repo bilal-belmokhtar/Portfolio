@@ -687,6 +687,17 @@ h4 {
   border-color: var(--stone);
 }
 
+/* Capture d'écran d'un site client, sous le bandeau */
+.project-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid rgba(38, 36, 31, 0.08);
+}
+
 /* Bandeau coloré en tête de carte, relié au texte par le cadre */
 .project-cover {
   position: relative;
