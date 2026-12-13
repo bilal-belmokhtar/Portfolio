@@ -373,7 +373,7 @@ const fr: Content = {
         title: 'Site vitrine',
         price: 'showcase',
         description: 'Un site professionnel pour présenter votre activité et être trouvé sur Google.',
-        points: ["Jusqu'à 5 pages", 'Maquette validée avec vous', 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales'],
+        points: ["Jusqu'à 5 pages", 'Maquette validée avec vous', 'Design à votre image, adapté au mobile', 'Référencement local et SEO', 'Formulaire de contact et mentions légales', 'Mise en place du nom de domaine et de l\'hébergement'],
         featured: true,
       },
       {
@@ -381,7 +381,7 @@ const fr: Content = {
         title: 'Boutique en ligne',
         price: 'shop',
         description: 'Vendre vos produits ou prendre des réservations en ligne, simplement.',
-        points: ['Catalogue produits', 'Paiement sécurisé', 'Gestion des commandes et des stocks', 'Click & collect ou réservation'],
+        points: ['Catalogue produits', 'Paiement sécurisé', 'Gestion des commandes et des stocks', 'Click & collect ou réservation', 'Mise en place du nom de domaine et de l\'hébergement'],
       },
       {
         icon: 'bot',
@@ -396,7 +396,7 @@ const fr: Content = {
       text: 'Je vous forme à la gestion de votre site et je veille à son bon fonctionnement. Ensuite, si vous le souhaitez, je continue de m\'en occuper pour vous.',
       then: 'puis, si vous le souhaitez',
       perMonth: '/ mois',
-      points: ['Formation à la prise en main de votre site', 'Mises à jour et sécurité', 'Sauvegardes et surveillance', 'Petites modifications de contenu', 'Sans engagement, résiliable à tout moment'],
+      points: ['Formation à la prise en main de votre site', 'Mises à jour et sécurité', 'Sauvegardes et surveillance', 'Petites modifications de contenu', 'Renouvellement du domaine et de l\'hébergement suivi pour vous', 'Sans engagement, résiliable à tout moment'],
     },
     factorsTitle: 'Ce qui fait varier le prix',
     factors: [
@@ -709,7 +709,7 @@ const en: Content = {
         title: 'Showcase website',
         price: 'showcase',
         description: 'A professional website to present your business and get found on Google.',
-        points: ['Up to 5 pages', 'Mockup approved with you', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice'],
+        points: ['Up to 5 pages', 'Mockup approved with you', 'Design that reflects you, mobile-friendly', 'Local SEO', 'Contact form and legal notice', 'Domain name and hosting setup'],
         featured: true,
       },
       {
@@ -717,7 +717,7 @@ const en: Content = {
         title: 'Online store',
         price: 'shop',
         description: 'Sell your products or take bookings online, simply.',
-        points: ['Product catalog', 'Secure payment', 'Order and stock management', 'Click & collect or booking'],
+        points: ['Product catalog', 'Secure payment', 'Order and stock management', 'Click & collect or booking', 'Domain name and hosting setup'],
       },
       {
         icon: 'bot',
@@ -732,7 +732,7 @@ const en: Content = {
       text: 'I train you to manage your website and make sure it keeps running smoothly. After that, if you wish, I keep looking after it for you.',
       then: 'then, if you wish',
       perMonth: '/ month',
-      points: ['Training to manage your website', 'Updates and security', 'Backups and monitoring', 'Small content changes', 'No commitment, cancel anytime'],
+      points: ['Training to manage your website', 'Updates and security', 'Backups and monitoring', 'Small content changes', 'Domain and hosting renewals tracked for you', 'No commitment, cancel anytime'],
     },
     factorsTitle: 'What the price depends on',
     factors: [
