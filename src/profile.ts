@@ -23,7 +23,7 @@ export const profile = {
     statusEn: 'Sole proprietorship (French "micro-entreprise" scheme)',
     siren: '134 191 337',
     siret: '134 191 337 00010',
-    address: '', // TODO : adresse professionnelle (ou de domiciliation)
+    address: '9 rue Colette Besson, 17340 Châtelaillon-Plage',
     phone: '06 51 82 61 79',
     mediator: '', // TODO : nom et site du médiateur de la consommation choisi
   },
