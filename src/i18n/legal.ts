@@ -62,11 +62,10 @@ const fr: Record<LegalPageId, LegalPage> = {
         ],
       },
       {
-        title: 'Médiation de la consommation',
+        title: 'Clientèle professionnelle',
         paragraphs: [
-          'Conformément aux articles L. 611-1 et suivants du Code de la consommation, le client consommateur peut recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d\'un litige, après avoir tenté de le résoudre directement par écrit.',
+          'Les prestations présentées sur ce site sont réservées aux professionnels : entreprises, indépendants, commerçants, artisans, professions libérales et associations, pour les besoins de leur activité. Elles ne sont pas proposées aux consommateurs ; le dispositif de médiation de la consommation (articles L. 611-1 et suivants du Code de la consommation) ne s\'applique donc pas.',
         ],
-        rows: [['Médiateur', v(legal.mediator)]],
       },
       {
         title: 'Données personnelles',
@@ -168,11 +167,10 @@ const en: Record<LegalPageId, LegalPage> = {
         ],
       },
       {
-        title: 'Consumer mediation',
+        title: 'Business clients only',
         paragraphs: [
-          'In accordance with articles L. 611-1 et seq. of the French Consumer Code, consumer clients may use a consumer mediator free of charge to settle a dispute amicably, after first trying to resolve it directly in writing.',
+          'The services presented on this site are reserved for professionals: companies, freelancers, shops, craftspeople, independent practitioners and associations, for the needs of their business. They are not offered to consumers, so the French consumer mediation scheme (articles L. 611-1 et seq. of the French Consumer Code) does not apply.',
         ],
-        rows: [['Mediator', v(legal.mediator)]],
       },
       {
         title: 'Personal data',
