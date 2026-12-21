@@ -25,7 +25,6 @@ export const profile = {
     siret: '134 191 337 00010',
     address: '9 rue Colette Besson, 17340 Châtelaillon-Plage',
     phone: '06 51 82 61 79',
-    mediator: '', // TODO : nom et site du médiateur de la consommation choisi
   },
   // Prix de lancement « à partir de » d'une prestation complète (en euros, TVA non applicable)
   prices: { small: 150, showcase: 400, shop: 1250 },
