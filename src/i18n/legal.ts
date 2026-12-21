@@ -32,14 +32,14 @@ const APPLE_PRIVACY = 'https://www.apple.com/legal/privacy/'
 const fr: Record<LegalPageId, LegalPage> = {
   'mentions-legales': {
     title: 'Mentions légales',
-    updated: 'Dernière mise à jour : 10 décembre 2026',
+    updated: 'Dernière mise à jour : 21 décembre 2026',
     sections: [
       {
         title: 'Éditeur du site',
         rows: [
           ['Nom', `${name} EI`],
           ['Statut', legal.status],
-          ['SIRET', legal.siret || 'En cours d\'immatriculation'],
+          [legal.siret ? 'SIRET' : 'SIREN', legal.siret || legal.siren || 'En cours d\'immatriculation'],
           ['Adresse', v(legal.address)],
           ['Téléphone', v(legal.phone)],
           ['Email', email],
@@ -137,7 +137,7 @@ const fr: Record<LegalPageId, LegalPage> = {
 const en: Record<LegalPageId, LegalPage> = {
   'mentions-legales': {
     title: 'Legal notice',
-    updated: 'Last updated: December 10, 2026',
+    updated: 'Last updated: December 21, 2026',
     intro: 'The French version of this page is the legally binding one.',
     sections: [
       {
@@ -145,7 +145,7 @@ const en: Record<LegalPageId, LegalPage> = {
         rows: [
           ['Name', `${name} EI`],
           ['Status', legal.statusEn],
-          ['SIRET', legal.siret || 'Registration in progress'],
+          [legal.siret ? 'SIRET' : 'SIREN', legal.siret || legal.siren || 'Registration in progress'],
           ['Address', v(legal.address)],
           ['Phone', v(legal.phone)],
           ['Email', email],

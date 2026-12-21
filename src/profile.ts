@@ -21,7 +21,8 @@ export const profile = {
   legal: {
     status: 'Entrepreneur individuel (EI), régime de la micro-entreprise',
     statusEn: 'Sole proprietorship (French "micro-entreprise" scheme)',
-    siret: '', // TODO : n° SIRET reçu après l'immatriculation
+    siren: '134 191 337',
+    siret: '', // TODO : n° SIRET (SIREN + 5 chiffres), sur l'avis de situation Sirene de l'INSEE
     address: '', // TODO : adresse professionnelle (ou de domiciliation)
     phone: '06 51 82 61 79',
     mediator: '', // TODO : nom et site du médiateur de la consommation choisi
